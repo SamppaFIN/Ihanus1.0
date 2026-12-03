@@ -3,7 +3,7 @@
 //   - poissaolot: Valioliiga Fantasy Premier Leaguen JSON, muut sarjat FotMobin joukkuesivut
 // Ei API-avaimia. Kaikki lähteet ovat "paras yritys": puuttuva osa jätetään pois ja merkitään huomautuksiin.
 //
-// Käyttö: npm run scrape:insights [-- --id <kuponki>]   (ilman --id: kaikki kupongit joissa on kertoimet ja avoimia otteluita)
+// Käyttö: npm run scrape:insights [-- --id <kuponki>]   (ilman --id: tämän päivän ja tulevat kupongit joille sarja tiedetään)
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -98,7 +98,8 @@ async function main() {
         .filter((id) => {
           const c = JSON.parse(readFileSync(join(dir, `${id}.json`), 'utf8')) as Coupon;
           if (!existsSync(join(root, 'data/odds', `${id}.json`)) && !COUPON_LEAGUES.some((l) => l.re.test(c.label))) return false;
-          return c.matches.some((m) => !m.result);
+          // vain tulevat/tämän päivän kierrokset: vanhoille ei haeta taustatietoja uudelleen
+          return c.date >= new Date().toISOString().slice(0, 10) && c.matches.some((m) => !m.result);
         });
   if (!ids.length) {
     console.log('Ei kuponkeja joille taustatiedot haetaan.');
