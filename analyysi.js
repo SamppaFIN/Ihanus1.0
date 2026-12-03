@@ -20,7 +20,7 @@ function fmtTime(iso) {
 function render() {
   const r = cur();
   const ins = r.insights;
-  renderChips(A.data.rounds.filter((x) => x.insights));
+  renderChips(orderedRounds(A.data.rounds.filter((x) => x.insights)));
   $('#a-title').textContent = `Vakioveikkausanalyysi: ${r.label}`;
   $('#a-intro').innerHTML = `<p class="legend">${dateFi(r.date)}${r.closesAt ? ` · sulkeutuu ${esc(fmtTime(r.closesAt))}` : ''} · ${r.matches.length} kohdetta · tiedot haettu ${new Date(ins.fetchedAt).toLocaleString('fi-FI', { dateStyle: 'short', timeStyle: 'short' })}. <a href="index.html?round=${encodeURIComponent(r.id)}">← Kierroksen pääsivu</a></p>`;
 
@@ -88,7 +88,7 @@ async function main() {
     return;
   }
   const asked = new URLSearchParams(location.search).get('round');
-  const first = withIns.find((r) => r.id === asked) || nextRound(withIns, null) || withIns.find((r) => r.status === 'open') || withIns[0];
+  const first = withIns.find((r) => r.id === asked) || defaultRound(withIns) || withIns.find((r) => r.status === 'open') || withIns[0];
   A.roundId = first.id;
   render();
   jump();

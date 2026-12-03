@@ -32,7 +32,7 @@ function selectRound(id) {
 /* ---------- Kierroschipit ---------- */
 function renderRounds() {
   const el = $('#rounds');
-  el.innerHTML = state.data.rounds.map((r) => `<button class="chip" role="tab" aria-selected="${r.id === state.roundId}" data-id="${esc(r.id)}">
+  el.innerHTML = orderedRounds(state.data.rounds).map((r) => `<button class="chip" role="tab" aria-selected="${r.id === state.roundId}" data-id="${esc(r.id)}">
       ${esc(r.label)}<span class="badge ${r.status}">${statusLabel[r.status]}</span><small>${dateFi(r.date)}</small></button>`).join('');
   el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => selectRound(b.dataset.id)));
   const sel = el.querySelector('.chip[aria-selected="true"]');
@@ -321,7 +321,7 @@ async function main() {
   }
   const rs = state.data.rounds;
   const asked = new URLSearchParams(location.search).get('round');
-  const first = (asked && rs.find((r) => r.id === asked)) || nextRound(rs, null) || rs.find((r) => r.status === 'open' && r.path.length) || rs.find((r) => r.status === 'open') || rs.find((r) => r.path.length && r.status !== 'played') || rs.find((r) => r.path.length) || rs[0];
+  const first = (asked && rs.find((r) => r.id === asked)) || defaultRound(rs) || rs.find((r) => r.status === 'open' && r.path.length) || rs.find((r) => r.status === 'open') || rs.find((r) => r.path.length && r.status !== 'played') || rs.find((r) => r.path.length) || rs[0];
   state.roundId = first.id; state.step = defaultStep(first);
   renderAbout(); render();
   jumpToHash();
