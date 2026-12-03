@@ -166,7 +166,7 @@ function last5Table(t, title) {
   if (!t) return '';
   const rows = t.last10.slice(0, 5).map((l) => {
     const ven = l.oppVenue === 'K' ? 'koti' : 'vieras';
-    return `<tr><td class="dt">${esc(fdate(l.date))} <b>${l.venue}</b></td><td class="opp">${l.url ? link(l.url, l.opp) : esc(l.opp)}</td><td class="sc"><span class="res ${l.res}">${l.res}</span> ${l.gf}–${l.ga}</td><td class="num">${ord(l.oppPos)}</td><td class="num" title="Vastustajan ${ven}taulukon sija ja sen ${ven}maalit">${ord(l.oppVenuePos)} <small>${l.oppVenueGf}–${l.oppVenueGa}</small></td></tr>`;
+    return `<tr><td class="dt">${esc(fdate(l.date))} <b>${l.venue}</b></td><td class="opp">${l.url ? link(l.url, l.opp) : esc(l.opp)}</td><td class="sc"><span class="res ${l.res}">${l.res}</span> ${l.gf}–${l.ga}${l.ot ? ' <small title="Ratkesi jatkoajalla tai rangaistuslaukauksilla">JA</small>' : ''}</td><td class="num">${ord(l.oppPos)}</td><td class="num" title="Vastustajan ${ven}taulukon sija ja sen ${ven}maalit">${ord(l.oppVenuePos)} <small>${l.oppVenueGf}–${l.oppVenueGa}</small></td></tr>`;
   }).join('');
   return `<div class="ins-team"><h5>${esc(title)} <span class="muted">· ${t.pos}. sija${t.venue ? `, ${t.venue.kind === 'home' ? 'kotona' : 'vieraissa'} ${t.venue.pos}.` : ''} · kunto <b>${t.formPts}/${t.formMax}</b> p</span></h5>
     <div class="tbl-wrap"><table class="l5"><thead><tr><th>Pvm · K/V</th><th>Vastustaja</th><th>Tulos</th><th title="Vastustajan sija sarjassa">Sija</th><th title="Vastustajan sija ja maalit omassa kenttäpaikassaan (kotipeli: vierastaulukko, vieraspeli: kotitaulukko)">Paikan sija · maalit</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
@@ -176,7 +176,7 @@ function predBlock(t, title) {
   if (!t) return '';
   const rows = t.last10.map((l) => {
     const [txt, tone] = CLS_FI[l.cls];
-    return `<tr><td class="dt">${esc(fdate(l.date))} <b>${l.venue}</b></td><td class="opp">${esc(l.opp)} <small>${ord(l.oppPos)}</small></td><td class="sc"><span class="res ${l.res}">${l.res}</span> ${l.gf}–${l.ga}</td><td><span class="q-tag ${tone}">${esc(txt)}</span></td></tr>`;
+    return `<tr><td class="dt">${esc(fdate(l.date))} <b>${l.venue}</b></td><td class="opp">${esc(l.opp)} <small>${ord(l.oppPos)}</small></td><td class="sc"><span class="res ${l.res}">${l.res}</span> ${l.gf}–${l.ga}${l.ot ? ' <small title="Ratkesi jatkoajalla tai rangaistuslaukauksilla">JA</small>' : ''}</td><td><span class="q-tag ${tone}">${esc(txt)}</span></td></tr>`;
   }).join('');
   return `<div class="ins-team"><h5>${esc(title)} <span class="muted">· ${t.last10.length} viimeistä sarjaottelua</span></h5>
     <p class="pred-sum">Odotettuja tuloksia <b>${t.expected}/10</b>, yllätyksiä <b>${t.surprises}</b>, tasapelejä heikomman kanssa <b>${t.drawsWeaker}</b>. Ennustettavuus <b>${sgn(t.predictability)}</b>, ailahtelevuus <b>${num1(t.volatility)}</b>.</p>
@@ -228,7 +228,10 @@ function renderAnalysis(r) {
   const ins = r.insights;
   const tabs = `<div class="tabs" role="tablist" aria-label="Näkymä">${VIEWS.map(([k, t]) => `<button class="tab" role="tab" type="button" data-v="${k}" aria-selected="${state.view === k}">${t}</button>`).join('')}</div>`;
   let body = '';
-  if (state.view === 'abs') {
+  const anyAbs = r.matches.some((m) => { const x = insOf(r, m); return x && (x.homeAbsences || x.awayAbsences); });
+  if (state.view === 'abs' && !anyAbs) {
+    body = '<div class="glass"><p>Tälle sarjalle ei ole poissaololähdettä: loukkaantumisia ja pelikieltoja ei saada julkisesti ilman maksullista rajapintaa. Ennustettavuus- ja ailahtelevuusnäkymät toimivat silti.</p></div>';
+  } else if (state.view === 'abs') {
     body = r.matches.map((m) => {
       const x = insOf(r, m);
       if (!x) return '';
@@ -250,6 +253,7 @@ function renderAnalysis(r) {
       <li><strong>Yllätysvoitto</strong>: voitto ylempänä olevasta. <strong>Yllätystappio</strong>: tappio alempana olevalle.</li>
       <li><strong>Tasapeli heikomman kanssa</strong>: tasapeli alempana olevan kanssa (ei odotettu eikä yllätys, mutta vähentää ennustettavuutta).</li></ul>
       <p>Ennustettavuus = odotetut − yllätykset − tasapelit heikomman kanssa. Ailahtelevuus = yllätykset + 0,5 × yllätykset joissa sijaero on vähintään 5 + 1 jos joukkue on yllättänyt sekä voitolla että tappiolla.</p>
+      ${ins.matches.some((x) => x.home && x.home.last10.some((l) => l.ot)) ? '<p>Jääkiekossa jatkoaikaan tai rangaistuslaukauksiin menneet ottelut lasketaan tasapeleiksi, koska Vakio pelataan varsinaisella peliajalla (60 min). Tulos näytetään lopputuloksena, merkintä JA = ratkesi jatkoajalla.</p>' : ''}
       <p>Tämä on laskentasääntö, ei ennuste: pienikin otos (10 ottelua) heiluu paljon.</p></div></details>`;
   const src = ins.sources && ins.sources.length ? `<p class="links">Lähteet: ${ins.sources.map((s) => link(s.url, s.label)).join(' · ')} · haettu ${new Date(ins.fetchedAt).toLocaleString('fi-FI', { dateStyle: 'short', timeStyle: 'short' })}</p>` : '';
   const notes = ins.notes && ins.notes.length ? `<ul class="ins-notes">${ins.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : '';
