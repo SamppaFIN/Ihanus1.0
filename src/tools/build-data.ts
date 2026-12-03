@@ -24,10 +24,11 @@ const rounds = couponFiles.map((f) => {
   const c = readJson<Coupon>(join(root, 'data/coupons', f))!;
   const sheet = readJson<SheetFile>(join(root, 'data/sheets', f));
   const odds = readJson<OddsFile>(join(root, 'data/odds', f));
+  const insights = readJson<unknown>(join(root, 'data/insights', f));
   const t0 = Date.now();
   const r = buildRound(c, sheet, odds, { today, budgetEur });
   console.log(`${c.id}: ${r.status}, edge=${r.hasEdge}, polku=${r.path.length} askelta (${Date.now() - t0} ms)${r.noPathReason ? ' — ' + r.noPathReason : ''}`);
-  return { ...r, oddsFetchedAt: odds?.fetchedAt ?? null };
+  return { ...r, oddsFetchedAt: odds?.fetchedAt ?? null, insights };
 });
 
 mkdirSync(join(root, 'web/data'), { recursive: true });

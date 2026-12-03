@@ -6,6 +6,8 @@ const ALIASES: Record<string, string> = {
   spurs: 'tottenham hotspur',
   tottenham: 'tottenham hotspur',
   'man utd': 'manchester united',
+  'manchester utd': 'manchester united',
+  'oxford utd': 'oxford united',
   'man city': 'manchester city',
   'nottm forest': 'nottingham forest',
   qpr: 'queens park rangers',

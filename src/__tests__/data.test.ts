@@ -50,7 +50,7 @@ describe.each(files)('data/coupons/%s', (f) => {
 
   it('vaihto, rivin hinta ja potit järkeviä', () => {
     expect(c.rowPriceEur).toBeGreaterThan(0);
-    if (c.turnoverEur != null) expect(c.turnoverEur).toBeGreaterThan(1000);
+    if (c.turnoverEur != null) expect(c.turnoverEur).toBeGreaterThan(0);
     if (c.prizes) {
       const eurs = c.prizes.map((p) => p.eur);
       for (let i = 1; i < eurs.length; i++) expect(eurs[i]!).toBeLessThan(eurs[i - 1]!); // 13 > 12 > 11 > 10

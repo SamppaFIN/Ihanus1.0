@@ -7,6 +7,7 @@
   "scripts": {
     "scrape:percent": "tsx src/tools/scrape-percent.ts",
     "scrape:odds": "tsx src/tools/scrape-odds.ts",
+    "scrape:insights": "tsx src/tools/scrape-insights.ts",
     "build:data": "tsx src/tools/build-data.ts",
     "backtest": "tsx src/tools/backtest.ts",
     "serve": "tsx src/tools/serve.ts",
