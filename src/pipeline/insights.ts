@@ -22,6 +22,8 @@ export interface MatchLine {
   gf: number;
   ga: number;
   res: Res;
+  /** ratkesi jatkoajalla/rangaistuksilla: varsinaisella peliajalla tasan (res = T) */
+  ot?: true;
   oppPos: number;
   /** vastustajan sija sen omassa koti- (K) tai vierastaulukossa (V), sen mukaan missä ottelu pelattiin */
   oppVenue: 'K' | 'V';
@@ -97,7 +99,7 @@ export function teamLines(team: string, results: readonly ResultRow[], t: League
     if (!o) return;
     const gf = isHome ? r.hg : r.ag;
     const ga = isHome ? r.ag : r.hg;
-    const res: Res = gf > ga ? 'V' : gf < ga ? 'H' : 'T';
+    const res: Res = r.ot ? 'T' : gf > ga ? 'V' : gf < ga ? 'H' : 'T';
     const ov = by(isHome ? t.away : t.home, opp); // vastustaja pelasi kotijoukkueen vastakkaisella paikalla
     lines.push({
       date: r.date,
@@ -106,6 +108,7 @@ export function teamLines(team: string, results: readonly ResultRow[], t: League
       gf,
       ga,
       res,
+      ...(r.ot ? { ot: true as const } : {}),
       oppPos: o.rank,
       oppVenue: isHome ? 'V' : 'K',
       oppVenuePos: ov?.rank ?? 0,

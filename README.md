@@ -37,11 +37,11 @@ Järjestelmä kasvatetaan ahneesti: lisätään merkki jolla ΔEV/Δeuro on suur
 
 ```
 src/engine/     prob (devig, fuse) · poisson · sheet (paperimalli) · prize (potit) · ev (tarkka EV) · optimize
-src/scrape/     yle-vakio (Teksti-TV 479 -jäsennin, alasivut, sulkeutumisaika, rivihinta) · names (sumea joukkuenimien täsmäytys) · odds-table (BetExplorer-rivien tulkinta)
-src/pipeline/   merge-coupon (Yle → kuponki, kierroksen tunnistus) · build-round (kuponki → UI-näkymä) · explain (selkokielinen ottelukohtainen selitys + lähdelinkit) · cron-plan/cron-run (milloin päivitetään, GitHub-dispatch)
-src/tools/      scrape-percent · scrape-odds (päiväsivu) · build-data · serve
+src/scrape/     be-standings (BetExplorerin sarjataulukot + tulokset) · absences (FPL + FotMob) · http · yle-vakio (Teksti-TV 479 -jäsennin, alasivut, sulkeutumisaika, rivihinta) · names (sumea joukkuenimien täsmäytys) · odds-table (BetExplorer-rivien tulkinta)
+src/pipeline/   insights (viimeiset ottelut, ennustettavuus, ailahtelevuus) · merge-coupon (Yle → kuponki, kierroksen tunnistus) · build-round (kuponki → UI-näkymä) · explain (selkokielinen ottelukohtainen selitys + lähdelinkit) · cron-plan/cron-run (milloin päivitetään, GitHub-dispatch)
+src/tools/      scrape-percent · scrape-odds (päiväsivu) · scrape-insights (taustatiedot) · build-data · serve
 workers/cron/   Cloudflare Worker: scheduled-tikki 10 min välein + GET /status (dry-run)
-data/           coupons/ (kierrokset) · sheets/ (käsin täytetyt taulukot) · odds/ · crowd-history/
+data/           coupons/ (kierrokset) · sheets/ (käsin täytetyt taulukot) · odds/ · insights/ (taustatiedot) · crowd-history/
 fixtures/       oikeat Teksti-TV-sivut testeihin
 web/            UI (index.html, styles.css, app.js, data/rounds.json)
 .github/        ci · pages-deploy · odds-morning (05:30 UTC) · percent-hourly (Workerin dispatch + varmistus: tunnin välein joka päivä)
@@ -53,6 +53,7 @@ web/            UI (index.html, styles.css, app.js, data/rounds.json)
 2. `odds-morning` (ja Workerin laukaisema ajo) hakee kertoimet `data/odds/<id>.json`:iin (tai kirjoita ne käsin samaan muotoon: `{fetchedAt, source, matches:[{n, odds:[1,X,2]}]}`).
 3. Käsintäytetty taulukko: `data/sheets/<id>.json` (muoto: katso `2026-10-24-lauantaivakio.json`).
    Taulukon voi täyttää myös lähteistä (esim. `2026-11-10-futisvakio-6.json`: Sports Molen sarjataulukot, kotona/vieraissa). Valinnainen `tier` (3 = League One, 4 = League Two …) lisää eri sarjoissa pelaavien joukkueiden väliin oletuksen 0,5 maalia/ottelu/taso (`SHEET_DEFAULTS.tierGap`, ei validoitu); ilman `tier`-kenttää mikään ei muutu. Lähteet ja puuttuvat kentät kirjataan taulukon `note`-kenttään.
+3b. `npm run scrape:insights` hakee jokaiselle ottelulle taustatiedot → `data/insights/<id>.json`: sarjataulukot (kokonais/koti/vieras) ja kauden tulokset BetExplorerista, poissaolot Valioliigalle Fantasy Premier Leaguen julkisesta JSONista (pelipaikka, syy, tieto lisätty, tärkeys pelatuista minuuteista) ja muille Englannin sarjoille FotMobin joukkuesivuilta. Kupongeille ilman kerroinaineistoa (Liiga-Vakio) sarja päätellään kupongin nimestä. UI näyttää tiedot ottelun sisällä (poissaolot, 5 viimeistä, 10 ottelun luokitus) ja Analyysi-osiossa (Poissaolot / Ennustettavimmat / Ailahtelevimmat sarjoittain). Aamun workflow ajaa haun kahdesti päivässä.
 4. `build-data` yhdistää kaiken → `web/data/rounds.json` → UI.
 5. Pelin jälkeen lisää tulokset (`result: "1"|"X"|"2"` otteluille) ja halutessasi voitonjako (`prizes`) kuponkitiedostoon; Teksti-TV 478 näyttää molemmat.
 
@@ -87,6 +88,7 @@ Data on avaimetonta (scraperit), mutta workflow'n käynnistäminen Cloudflaresta
 | Cloudflare-cron | Worker ajettu paikallisesti (`wrangler dev --test-scheduled`) feikkipalvelinta vasten: Teksti-TV → ikkuna → GitHub-dispatch toimii. Oikeaa Cloudflare-deployta ei ole ajettu |
 | 12 ottelun kierros (Sunnuntaivakio, Futisvakio) | jäsennetään ja selitetään ottelu kerrallaan, mutta riviä/pottia ei lasketa — palkintoluokkia ei tunneta |
 | Käsin kerätyt taustatiedot (`facts` kuponkitiedostossa) | jokaisella lauseella on oma lähdelinkki; poimittu käsin hakutuloksista, eli lukuvirhe on mahdollinen — tarkista linkistä. Futisvakio 6:n kertoimet on vain yhdelle ottelulle (yksi ennakkoteksti), muille BetExplorer-haku täydentää |
+| Taustatiedot (insights) | luokitus on **laskentasääntö, ei ennuste**: vastustajan vahvuus = sen *nykyinen* sarjasija, otos 10 ottelua. Jääkiekossa jatkoaika/rangaistuslaukaukset = tasapeli (Vakio = varsinainen peliaika). Poissaolojen "tieto lisätty" -päivä on lähteen päivä, ei vamman todellinen alkupäivä. Tärkeys 1–10 lasketaan pelatuista minuuteista vain Valioliigalle (FPL); FotMobista ei saa peliaikaa → tärkeyttä ei ole, vain "joukkueen top-3" -merkintä. Liigalle ei ole poissaololähdettä. FotMobin sivurakenne ja FPL:n kentät voivat muuttua: virhe kirjataan tiedoston `notes`-kenttään eikä kaada ajoa |
 | Muiden pelaajien riippumattomuus | virheellinen: rivit kasautuvat (24.10. toteutui 32 kpl 12 oikein vs ~15 mallin mukaan). `crowdScale` kalibroitava; varovainen arvio käyttää ×1,5 |
 | Mallin toimivuus | **ei todistettu.** Takautuvia kierroksia on kaksi (24.10., 7.11.), ja 7.11. ei ole omaa dataa. Yksi kierros on anekdootti |
 

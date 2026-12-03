@@ -21,12 +21,16 @@ const arg = (name: string) => {
 };
 
 const LEAGUE_LABEL: Record<string, string> = {
+  'hockey/finland/liiga': 'Liiga',
   'england/premier-league': 'Valioliiga',
   'england/championship': 'Championship',
   'england/league-one': 'League One',
   'england/league-two': 'League Two',
 };
 const labelOf = (league: string) => LEAGUE_LABEL[league] ?? league;
+
+/** Kupongit joilla ei ole kerroinaineistoa: sarja päätellään kupongin nimestä, joukkueet otetaan kupongilta. */
+const COUPON_LEAGUES: Array<{ re: RegExp; league: string }> = [{ re: /(?<!\p{L})liiga-vakio/iu, league: 'hockey/finland/liiga' }];
 
 interface OddsMatch {
   n: number;
@@ -92,8 +96,8 @@ async function main() {
         .filter((f) => f.endsWith('.json'))
         .map((f) => f.replace(/\.json$/, ''))
         .filter((id) => {
-          if (!existsSync(join(root, 'data/odds', `${id}.json`))) return false;
           const c = JSON.parse(readFileSync(join(dir, `${id}.json`), 'utf8')) as Coupon;
+          if (!existsSync(join(root, 'data/odds', `${id}.json`)) && !COUPON_LEAGUES.some((l) => l.re.test(c.label))) return false;
           return c.matches.some((m) => !m.result);
         });
   if (!ids.length) {
@@ -109,11 +113,17 @@ async function main() {
 
   for (const id of ids) {
     const oddsPath = join(root, 'data/odds', `${id}.json`);
-    if (!existsSync(oddsPath)) {
-      console.log(`${id}: ei kerroinaineistoa (sarja ja joukkueet tulevat siitä) — ohitetaan`);
+    const coupon = JSON.parse(readFileSync(join(dir, `${id}.json`), 'utf8')) as Coupon;
+    const rule = COUPON_LEAGUES.find((l) => l.re.test(coupon.label));
+    let odds: OddsMatch[];
+    if (existsSync(oddsPath)) {
+      odds = (JSON.parse(readFileSync(oddsPath, 'utf8')) as { matches: OddsMatch[] }).matches;
+    } else if (rule) {
+      odds = coupon.matches.map((m) => ({ n: m.n, event: `${m.home} - ${m.away}`, league: rule.league }));
+    } else {
+      console.log(`${id}: ei kerroinaineistoa eikä sarjasääntöä (sarja ja joukkueet tulevat siitä) — ohitetaan`);
       continue;
     }
-    const odds = (JSON.parse(readFileSync(oddsPath, 'utf8')) as { matches: OddsMatch[] }).matches;
     const notes: string[] = [];
     const sources: InsightsFile['sources'] = [];
     const matches: MatchInsight[] = [];
@@ -195,7 +205,7 @@ async function main() {
         homeAbs = await abs(home?.name ?? hName);
         awayAbs = await abs(away?.name ?? aName);
       } else {
-        notes.push(`${labelOf(om.league)}: poissaolojen lähdettä ei ole määritetty`);
+        notes.push(`${labelOf(om.league)}: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)`);
       }
       matches.push({ n: om.n, league: om.league, leagueLabel: labelOf(om.league), home, away, homeAbsences: homeAbs, awayAbsences: awayAbs });
     }

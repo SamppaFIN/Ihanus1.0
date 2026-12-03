@@ -27,6 +27,17 @@ describe('BetExplorer-parserit', () => {
   it('kausi jatkuu tammikuuhun: kuukaudet 1–6 kuuluvat seuraavaan vuoteen', () => {
     expect(parseResults(resultsHtml.replace('29.11.', '05.02.'), 2026)[0]!.date).toBe('2027-02-05');
   });
+  it('tulokset: "Yesterday"/"Today" ja jatkoaikamerkintä (AET) luetaan', () => {
+    const html = `<table><tr><td class="h-text-left"><a href="/hockey/finland/liiga/a-b/x1/" class="in-match"><span>Assat</span> - <span>JYP</span></a></td><td class="h-text-center"><a href="/hockey/finland/liiga/a-b/x1/">2:3 <span title="After Extra Time">AET</span></a></td><td class="h-text-right h-text-no-wrap">Yesterday</td></tr>
+<tr><td class="h-text-left"><a href="/hockey/finland/liiga/c-d/x2/" class="in-match"><span>Lukko</span> - <span>Ilves</span></a></td><td class="h-text-center"><a href="/hockey/finland/liiga/c-d/x2/">4:1</a></td><td class="h-text-right h-text-no-wrap">Today</td></tr></table>`;
+    const r = parseResults(html, 2026, new Date('2026-12-03T09:00:00Z'));
+    expect(r[0]).toMatchObject({ date: '2026-12-02', hg: 2, ag: 3, ot: true });
+    expect(r[1]).toMatchObject({ date: '2026-12-03', hg: 4, ag: 1, ot: false });
+  });
+  it('jääkiekon taulukko: ei tasapelisaraketta → jatkoaikavoitot + -tappiot', () => {
+    const html = `<table><tr class="x glib-participant-y"><td class="rank col_rank">1.</td><td class="col_name"><span class="team_name_span"><a>Lukko</a></span></td><td class="matches_played col_matches_played">27</td><td class="wins_regular col_wins_regular">18</td><td class="wins_ot col_wins_ot">3</td><td class="losses_ot col_losses_ot">1</td><td class="losses_regular col_losses_regular">5</td><td class="goals col_goals">86:55</td><td class="points col_points">61</td></tr></table>`;
+    expect(parseStandings(html)[0]).toMatchObject({ name: 'Lukko', w: 18, d: 4, l: 5, gf: 86, ga: 55, pts: 61 });
+  });
   it('sarjataulukko: pistevähennyslinkki ei estä rivin lukua', () => {
     const [row] = parseStandings(standingsHtml);
     expect(row).toEqual({ name: 'Southampton', rank: 6, played: 18, w: 10, d: 5, l: 3, gf: 34, ga: 16, pts: 31 });
@@ -49,7 +60,7 @@ describe('luokitus ja ennustettavuus', () => {
 
   const tb = (names: string[]): StandingRow[] => names.map((name, i) => ({ name, rank: i + 1, played: 10, w: 5, d: 3, l: 2, gf: 15 - i, ga: 8 + i, pts: 18 - i }));
   const t: LeagueTables = { overall: tb(['A', 'B', 'C', 'D']), home: tb(['B', 'A', 'C', 'D']), away: tb(['A', 'C', 'B', 'D']) };
-  const g = (date: string, home: string, away: string, hg: number, ag: number): ResultRow => ({ round: null, date, home, away, hg, ag, url: '' });
+  const g = (date: string, home: string, away: string, hg: number, ag: number, ot = false): ResultRow => ({ round: null, date, home, away, hg, ag, ot, url: '' });
   // C (3. sija): voittaa D:n (odotettu), häviää A:lle (odotettu), voittaa B:n (yllätys), häviää D:lle (yllätys), tasapeli D:n kanssa
   const results = [g('2026-11-05', 'C', 'D', 1, 1), g('2026-11-04', 'D', 'C', 2, 1), g('2026-11-03', 'C', 'B', 2, 0), g('2026-11-02', 'A', 'C', 3, 0), g('2026-11-01', 'C', 'D', 2, 0)];
 
@@ -60,6 +71,13 @@ describe('luokitus ja ennustettavuus', () => {
     expect(lines[1]).toMatchObject({ venue: 'V', gf: 1, ga: 2, res: 'H', cls: 'upset_loss', oppVenue: 'K' });
     // C kotona B:tä vastaan → verrataan B:n vierastaulukon sijaan (2.) ja sen maaleihin
     expect(lines[2]).toMatchObject({ opp: 'B', oppVenue: 'V', oppVenuePos: 3, cls: 'upset_win' });
+  });
+
+  it('jatkoaikaottelu on tasapeli varsinaisella peliajalla (lätkä)', () => {
+    const r = [g('2026-11-05', 'C', 'D', 3, 2, true), g('2026-11-04', 'A', 'C', 3, 2, true)];
+    const lines = teamLines('C', r, t);
+    expect(lines[0]).toMatchObject({ res: 'T', ot: true, gf: 3, ga: 2, cls: 'draw_weaker' });
+    expect(lines[1]).toMatchObject({ res: 'T', ot: true, cls: 'draw_stronger' });
   });
 
   it('kuntopisteet, odotetut, yllätykset ja pisteet', () => {

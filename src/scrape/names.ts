@@ -19,6 +19,10 @@ const ALIASES: Record<string, string> = {
   milan: 'ac milan',
   inter: 'inter milan',
   mvv: 'maastricht',
+  // Liiga (jääkiekko): Ylen lyhenteet → BetExplorerin nimet
+  hpk: 'hameenlinna',
+  hifk: 'ifk helsinki',
+  'k espoo': 'kiekko espoo',
   // Ylen katkaistut Lauantaivakion nimet
   'mk dons': 'milton keynes dons',
   'burto albio': 'burton',

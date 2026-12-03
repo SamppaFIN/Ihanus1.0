@@ -1,6 +1,6 @@
 {
   "couponId": "2026-12-05-lauantaivakio-1",
-  "fetchedAt": "2026-12-03T13:05:56.487Z",
+  "fetchedAt": "2026-12-03T13:10:02.258Z",
   "sources": [
     {
       "label": "BetExplorer — Valioliiga (taulukot, tulokset)",
@@ -59,6 +59,21 @@
         "formPts": 10,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-02",
+            "venue": "K",
+            "opp": "Arsenal",
+            "gf": 1,
+            "ga": 1,
+            "res": "T",
+            "oppPos": 1,
+            "oppVenue": "V",
+            "oppVenuePos": 2,
+            "oppVenueGf": 8,
+            "oppVenueGa": 6,
+            "cls": "draw_stronger",
+            "url": "https://www.betexplorer.com/football/england/premier-league/brentford-arsenal/vJGhFUA4/"
+          },
           {
             "date": "2026-11-28",
             "venue": "V",
@@ -193,28 +208,13 @@
             "oppVenueGa": 4,
             "cls": "draw_stronger",
             "url": "https://www.betexplorer.com/football/england/premier-league/bournemouth-brentford/GnzE2NjI/"
-          },
-          {
-            "date": "2026-09-05",
-            "venue": "K",
-            "opp": "Sunderland",
-            "gf": 1,
-            "ga": 1,
-            "res": "T",
-            "oppPos": 18,
-            "oppVenue": "V",
-            "oppVenuePos": 20,
-            "oppVenueGf": 7,
-            "oppVenueGa": 15,
-            "cls": "draw_weaker",
-            "url": "https://www.betexplorer.com/football/england/premier-league/brentford-sunderland/25c1yohJ/"
           }
         ],
         "expected": 6,
         "surprises": 0,
-        "drawsWeaker": 3,
-        "drawsStronger": 1,
-        "predictability": 3,
+        "drawsWeaker": 2,
+        "drawsStronger": 2,
+        "predictability": 4,
         "volatility": 0
       },
       "away": {
@@ -238,9 +238,24 @@
           "ga": 8,
           "pts": 10
         },
-        "formPts": 2,
+        "formPts": 5,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-02",
+            "venue": "K",
+            "opp": "Leeds",
+            "gf": 2,
+            "ga": 0,
+            "res": "V",
+            "oppPos": 7,
+            "oppVenue": "V",
+            "oppVenuePos": 9,
+            "oppVenueGf": 7,
+            "oppVenueGa": 8,
+            "cls": "expected_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/manchester-city-leeds/zsEXR7fA/"
+          },
           {
             "date": "2026-11-29",
             "venue": "V",
@@ -375,21 +390,6 @@
             "oppVenueGa": 15,
             "cls": "expected_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/manchester-united-manchester-city/0YOA44w3/"
-          },
-          {
-            "date": "2026-09-05",
-            "venue": "K",
-            "opp": "Coventry",
-            "gf": 1,
-            "ga": 0,
-            "res": "V",
-            "oppPos": 14,
-            "oppVenue": "V",
-            "oppVenuePos": 19,
-            "oppVenueGf": 3,
-            "oppVenueGa": 13,
-            "cls": "expected_win",
-            "url": "https://www.betexplorer.com/football/england/premier-league/manchester-city-coventry/2sLj8RMt/"
           }
         ],
         "expected": 5,
@@ -516,6 +516,21 @@
         "formPts": 7,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-02",
+            "venue": "V",
+            "opp": "Hull",
+            "gf": 1,
+            "ga": 1,
+            "res": "T",
+            "oppPos": 10,
+            "oppVenue": "K",
+            "oppVenuePos": 9,
+            "oppVenueGf": 10,
+            "oppVenueGa": 6,
+            "cls": "draw_stronger",
+            "url": "https://www.betexplorer.com/football/england/premier-league/hull-city-nottingham/zNNw6QXj/"
+          },
           {
             "date": "2026-11-27",
             "venue": "K",
@@ -650,21 +665,6 @@
             "oppVenueGa": 8,
             "cls": "upset_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/aston-villa-nottingham/Mo2opFzi/"
-          },
-          {
-            "date": "2026-09-05",
-            "venue": "K",
-            "opp": "Tottenham",
-            "gf": 0,
-            "ga": 0,
-            "res": "T",
-            "oppPos": 11,
-            "oppVenue": "V",
-            "oppVenuePos": 8,
-            "oppVenueGf": 5,
-            "oppVenueGa": 5,
-            "cls": "draw_stronger",
-            "url": "https://www.betexplorer.com/football/england/premier-league/nottingham-tottenham/rLM64qM5/"
           }
         ],
         "expected": 4,
@@ -695,9 +695,24 @@
           "ga": 8,
           "pts": 10
         },
-        "formPts": 6,
+        "formPts": 7,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-02",
+            "venue": "V",
+            "opp": "Bournemouth",
+            "gf": 0,
+            "ga": 0,
+            "res": "T",
+            "oppPos": 5,
+            "oppVenue": "K",
+            "oppVenuePos": 7,
+            "oppVenueGf": 9,
+            "oppVenueGa": 4,
+            "cls": "draw_weaker",
+            "url": "https://www.betexplorer.com/football/england/premier-league/bournemouth-brighton/8GZSb9QN/"
+          },
           {
             "date": "2026-11-29",
             "venue": "K",
@@ -832,21 +847,6 @@
             "oppVenueGa": 11,
             "cls": "expected_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/coventry-brighton/OYvwj5O9/"
-          },
-          {
-            "date": "2026-09-05",
-            "venue": "K",
-            "opp": "Leeds",
-            "gf": 1,
-            "ga": 1,
-            "res": "T",
-            "oppPos": 7,
-            "oppVenue": "V",
-            "oppVenuePos": 9,
-            "oppVenueGf": 7,
-            "oppVenueGa": 8,
-            "cls": "draw_weaker",
-            "url": "https://www.betexplorer.com/football/england/premier-league/brighton-leeds/UBkmalpQ/"
           }
         ],
         "expected": 5,
@@ -1046,6 +1046,21 @@
         "formMax": 15,
         "last10": [
           {
+            "date": "2026-12-02",
+            "venue": "V",
+            "opp": "Newcastle",
+            "gf": 1,
+            "ga": 2,
+            "res": "H",
+            "oppPos": 9,
+            "oppVenue": "K",
+            "oppVenuePos": 13,
+            "oppVenueGf": 10,
+            "oppVenueGa": 10,
+            "cls": "expected_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/newcastle-utd-manchester-united/McCuQoPM/"
+          },
+          {
             "date": "2026-11-28",
             "venue": "K",
             "opp": "Brentford",
@@ -1179,28 +1194,13 @@
             "oppVenueGa": 8,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/manchester-united-manchester-city/0YOA44w3/"
-          },
-          {
-            "date": "2026-09-06",
-            "venue": "V",
-            "opp": "Everton",
-            "gf": 2,
-            "ga": 2,
-            "res": "T",
-            "oppPos": 13,
-            "oppVenue": "K",
-            "oppVenuePos": 11,
-            "oppVenueGf": 9,
-            "oppVenueGa": 6,
-            "cls": "draw_stronger",
-            "url": "https://www.betexplorer.com/football/england/premier-league/everton-manchester-united/QsyJgS7m/"
           }
         ],
-        "expected": 5,
+        "expected": 6,
         "surprises": 0,
         "drawsWeaker": 0,
-        "drawsStronger": 5,
-        "predictability": 5,
+        "drawsStronger": 4,
+        "predictability": 6,
         "volatility": 0
       },
       "away": {
@@ -1547,9 +1547,24 @@
           "ga": 4,
           "pts": 12
         },
-        "formPts": 15,
+        "formPts": 13,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-02",
+            "venue": "K",
+            "opp": "Brighton",
+            "gf": 0,
+            "ga": 0,
+            "res": "T",
+            "oppPos": 4,
+            "oppVenue": "V",
+            "oppVenuePos": 4,
+            "oppVenueGf": 11,
+            "oppVenueGa": 8,
+            "cls": "draw_stronger",
+            "url": "https://www.betexplorer.com/football/england/premier-league/bournemouth-brighton/8GZSb9QN/"
+          },
           {
             "date": "2026-11-29",
             "venue": "V",
@@ -1684,28 +1699,13 @@
             "oppVenueGa": 8,
             "cls": "draw_weaker",
             "url": "https://www.betexplorer.com/football/england/premier-league/bournemouth-brentford/GnzE2NjI/"
-          },
-          {
-            "date": "2026-09-05",
-            "venue": "V",
-            "opp": "Newcastle",
-            "gf": 2,
-            "ga": 2,
-            "res": "T",
-            "oppPos": 9,
-            "oppVenue": "K",
-            "oppVenuePos": 13,
-            "oppVenueGf": 10,
-            "oppVenueGa": 10,
-            "cls": "draw_weaker",
-            "url": "https://www.betexplorer.com/football/england/premier-league/newcastle-utd-bournemouth/A7Ob65ig/"
           }
         ],
         "expected": 7,
         "surprises": 1,
-        "drawsWeaker": 2,
-        "drawsStronger": 0,
-        "predictability": 4,
+        "drawsWeaker": 1,
+        "drawsStronger": 1,
+        "predictability": 5,
         "volatility": 1
       },
       "away": {
@@ -1732,6 +1732,21 @@
         "formPts": 8,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-02",
+            "venue": "K",
+            "opp": "Nottingham",
+            "gf": 1,
+            "ga": 1,
+            "res": "T",
+            "oppPos": 15,
+            "oppVenue": "V",
+            "oppVenuePos": 14,
+            "oppVenueGf": 7,
+            "oppVenueGa": 12,
+            "cls": "draw_weaker",
+            "url": "https://www.betexplorer.com/football/england/premier-league/hull-city-nottingham/zNNw6QXj/"
+          },
           {
             "date": "2026-11-29",
             "venue": "V",
@@ -1866,21 +1881,6 @@
             "oppVenueGa": 13,
             "cls": "draw_stronger",
             "url": "https://www.betexplorer.com/football/england/premier-league/chelsea-hull-city/G8yViRgc/"
-          },
-          {
-            "date": "2026-09-05",
-            "venue": "K",
-            "opp": "Aston Villa",
-            "gf": 0,
-            "ga": 0,
-            "res": "T",
-            "oppPos": 12,
-            "oppVenue": "V",
-            "oppVenuePos": 7,
-            "oppVenueGf": 10,
-            "oppVenueGa": 12,
-            "cls": "draw_weaker",
-            "url": "https://www.betexplorer.com/football/england/premier-league/hull-city-aston-villa/v5sZkp7C/"
           }
         ],
         "expected": 3,
@@ -2052,9 +2052,24 @@
           "ga": 3,
           "pts": 12
         },
-        "formPts": 10,
+        "formPts": 9,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-02",
+            "venue": "V",
+            "opp": "Manchester City",
+            "gf": 0,
+            "ga": 2,
+            "res": "H",
+            "oppPos": 2,
+            "oppVenue": "K",
+            "oppVenuePos": 2,
+            "oppVenueGf": 14,
+            "oppVenueGa": 8,
+            "cls": "expected_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/manchester-city-leeds/zsEXR7fA/"
+          },
           {
             "date": "2026-11-28",
             "venue": "K",
@@ -2189,28 +2204,13 @@
             "oppVenueGa": 9,
             "cls": "expected_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/leeds-newcastle-utd/Q1TGrNGq/"
-          },
-          {
-            "date": "2026-09-05",
-            "venue": "V",
-            "opp": "Brighton",
-            "gf": 1,
-            "ga": 1,
-            "res": "T",
-            "oppPos": 4,
-            "oppVenue": "K",
-            "oppVenuePos": 4,
-            "oppVenueGf": 15,
-            "oppVenueGa": 2,
-            "cls": "draw_stronger",
-            "url": "https://www.betexplorer.com/football/england/premier-league/brighton-leeds/UBkmalpQ/"
           }
         ],
-        "expected": 6,
+        "expected": 7,
         "surprises": 0,
         "drawsWeaker": 3,
-        "drawsStronger": 1,
-        "predictability": 3,
+        "drawsStronger": 0,
+        "predictability": 4,
         "volatility": 0
       },
       "away": {
@@ -2452,6 +2452,21 @@
         "formMax": 15,
         "last10": [
           {
+            "date": "2026-12-02",
+            "venue": "K",
+            "opp": "Everton",
+            "gf": 2,
+            "ga": 1,
+            "res": "V",
+            "oppPos": 13,
+            "oppVenue": "V",
+            "oppVenuePos": 15,
+            "oppVenueGf": 5,
+            "oppVenueGa": 11,
+            "cls": "expected_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/aston-villa-everton/vaQbgmlo/"
+          },
+          {
             "date": "2026-11-28",
             "venue": "V",
             "opp": "Ipswich",
@@ -2585,28 +2600,13 @@
             "oppVenueGa": 12,
             "cls": "upset_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/aston-villa-nottingham/Mo2opFzi/"
-          },
-          {
-            "date": "2026-09-05",
-            "venue": "V",
-            "opp": "Hull",
-            "gf": 0,
-            "ga": 0,
-            "res": "T",
-            "oppPos": 10,
-            "oppVenue": "K",
-            "oppVenuePos": 9,
-            "oppVenueGf": 10,
-            "oppVenueGa": 6,
-            "cls": "draw_stronger",
-            "url": "https://www.betexplorer.com/football/england/premier-league/hull-city-aston-villa/v5sZkp7C/"
           }
         ],
-        "expected": 0,
+        "expected": 1,
         "surprises": 4,
         "drawsWeaker": 4,
-        "drawsStronger": 2,
-        "predictability": -8,
+        "drawsStronger": 1,
+        "predictability": -7,
         "volatility": 5.5
       },
       "away": {
@@ -2633,6 +2633,21 @@
         "formPts": 0,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-02",
+            "venue": "V",
+            "opp": "Chelsea",
+            "gf": 1,
+            "ga": 2,
+            "res": "H",
+            "oppPos": 8,
+            "oppVenue": "K",
+            "oppVenuePos": 5,
+            "oppVenueGf": 16,
+            "oppVenueGa": 13,
+            "cls": "expected_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/chelsea-crystal-palace/WQYaD8uH/"
+          },
           {
             "date": "2026-11-29",
             "venue": "K",
@@ -2767,29 +2782,14 @@
             "oppVenueGa": 17,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/crystal-palace-ipswich/UVsolqgM/"
-          },
-          {
-            "date": "2026-09-05",
-            "venue": "V",
-            "opp": "Fulham",
-            "gf": 3,
-            "ga": 2,
-            "res": "V",
-            "oppPos": 17,
-            "oppVenue": "K",
-            "oppVenuePos": 18,
-            "oppVenueGf": 8,
-            "oppVenueGa": 10,
-            "cls": "upset_win",
-            "url": "https://www.betexplorer.com/football/england/premier-league/fulham-crystal-palace/Y7vRi6x0/"
           }
         ],
-        "expected": 7,
-        "surprises": 2,
+        "expected": 8,
+        "surprises": 1,
         "drawsWeaker": 0,
         "drawsStronger": 1,
-        "predictability": 5,
-        "volatility": 2.5
+        "predictability": 7,
+        "volatility": 1.5
       },
       "homeAbsences": [
         {
@@ -5979,6 +5979,16 @@
       "label": "Valioliiga",
       "predictable": [
         {
+          "name": "Crystal Palace",
+          "pos": 20,
+          "expected": 8,
+          "surprises": 1,
+          "drawsWeaker": 0,
+          "predictability": 7,
+          "volatility": 1.5,
+          "games": 10
+        },
+        {
           "name": "Ipswich",
           "pos": 16,
           "expected": 7,
@@ -5999,22 +6009,12 @@
           "games": 10
         },
         {
-          "name": "Crystal Palace",
-          "pos": 20,
-          "expected": 7,
-          "surprises": 2,
-          "drawsWeaker": 0,
-          "predictability": 5,
-          "volatility": 2.5,
-          "games": 10
-        },
-        {
           "name": "Manchester Utd",
           "pos": 19,
-          "expected": 5,
+          "expected": 6,
           "surprises": 0,
           "drawsWeaker": 0,
-          "predictability": 5,
+          "predictability": 6,
           "volatility": 0,
           "games": 10
         },
@@ -6023,9 +6023,19 @@
           "pos": 5,
           "expected": 7,
           "surprises": 1,
-          "drawsWeaker": 2,
-          "predictability": 4,
+          "drawsWeaker": 1,
+          "predictability": 5,
           "volatility": 1,
+          "games": 10
+        },
+        {
+          "name": "Leeds",
+          "pos": 7,
+          "expected": 7,
+          "surprises": 0,
+          "drawsWeaker": 3,
+          "predictability": 4,
+          "volatility": 0,
           "games": 10
         },
         {
@@ -6033,18 +6043,8 @@
           "pos": 6,
           "expected": 6,
           "surprises": 0,
-          "drawsWeaker": 3,
-          "predictability": 3,
-          "volatility": 0,
-          "games": 10
-        },
-        {
-          "name": "Leeds",
-          "pos": 7,
-          "expected": 6,
-          "surprises": 0,
-          "drawsWeaker": 3,
-          "predictability": 3,
+          "drawsWeaker": 2,
+          "predictability": 4,
           "volatility": 0,
           "games": 10
         },
@@ -6091,10 +6091,10 @@
         {
           "name": "Aston Villa",
           "pos": 12,
-          "expected": 0,
+          "expected": 1,
           "surprises": 4,
           "drawsWeaker": 4,
-          "predictability": -8,
+          "predictability": -7,
           "volatility": 5.5,
           "games": 10
         }
@@ -6123,10 +6123,10 @@
         {
           "name": "Aston Villa",
           "pos": 12,
-          "expected": 0,
+          "expected": 1,
           "surprises": 4,
           "drawsWeaker": 4,
-          "predictability": -8,
+          "predictability": -7,
           "volatility": 5.5,
           "games": 10
         },
@@ -6163,11 +6163,11 @@
         {
           "name": "Crystal Palace",
           "pos": 20,
-          "expected": 7,
-          "surprises": 2,
+          "expected": 8,
+          "surprises": 1,
           "drawsWeaker": 0,
-          "predictability": 5,
-          "volatility": 2.5,
+          "predictability": 7,
+          "volatility": 1.5,
           "games": 10
         },
         {
@@ -6175,9 +6175,19 @@
           "pos": 5,
           "expected": 7,
           "surprises": 1,
-          "drawsWeaker": 2,
-          "predictability": 4,
+          "drawsWeaker": 1,
+          "predictability": 5,
           "volatility": 1,
+          "games": 10
+        },
+        {
+          "name": "Leeds",
+          "pos": 7,
+          "expected": 7,
+          "surprises": 0,
+          "drawsWeaker": 3,
+          "predictability": 4,
+          "volatility": 0,
           "games": 10
         },
         {
@@ -6185,18 +6195,8 @@
           "pos": 6,
           "expected": 6,
           "surprises": 0,
-          "drawsWeaker": 3,
-          "predictability": 3,
-          "volatility": 0,
-          "games": 10
-        },
-        {
-          "name": "Leeds",
-          "pos": 7,
-          "expected": 6,
-          "surprises": 0,
-          "drawsWeaker": 3,
-          "predictability": 3,
+          "drawsWeaker": 2,
+          "predictability": 4,
           "volatility": 0,
           "games": 10
         },
@@ -6213,10 +6213,10 @@
         {
           "name": "Manchester Utd",
           "pos": 19,
-          "expected": 5,
+          "expected": 6,
           "surprises": 0,
           "drawsWeaker": 0,
-          "predictability": 5,
+          "predictability": 6,
           "volatility": 0,
           "games": 10
         }

@@ -19,9 +19,12 @@ const ENT: Record<string, string> = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&
 export const decodeBasic = (s: string): string => s.replace(/&(?:amp|lt|gt|quot|apos|nbsp|#39);/g, (m) => ENT[m] ?? m).replace(/\s+/g, ' ').trim();
 const text = (s: string): string => decodeBasic(s.replace(/<[^>]+>/g, ''));
 
-export const leagueUrl = (league: string): string => `https://www.betexplorer.com/football/${league}/`;
-export const resultsUrl = (league: string): string => `https://www.betexplorer.com/football/${league}/results/`;
-export const standingsPageUrl = (league: string): string => `https://www.betexplorer.com/football/${league}/standings/`;
+/** Liigan avain: jalkapallossa "england/premier-league" (oletus), muissa lajeissa lajin etuliite ("hockey/finland/liiga"). */
+export const SPORT_PREFIXES = ['hockey/'];
+const bePath = (league: string): string => (SPORT_PREFIXES.some((p) => league.startsWith(p)) ? league : `football/${league}`);
+export const leagueUrl = (league: string): string => `https://www.betexplorer.com/${bePath(league)}/`;
+export const resultsUrl = (league: string): string => `https://www.betexplorer.com/${bePath(league)}/results/`;
+export const standingsPageUrl = (league: string): string => `https://www.betexplorer.com/${bePath(league)}/standings/`;
 
 /** Liigasivulta: kauden vaiheen ts-tunniste taulukon ajax-hakua varten. */
 export function standingsTs(leagueHtml: string): string | null {
@@ -45,7 +48,8 @@ export function parseStandings(html: string): StandingRow[] {
       rank: num('rank'),
       played: num('matches_played'),
       w: num('wins_regular'),
-      d: num('draws'),
+      // jääkiekossa ei ole tasapelisaraketta: jatkoaikavoitot + jatkoaikatappiot = tasapelit varsinaisella peliajalla
+      d: Number.isFinite(num('draws')) ? num('draws') : num('wins_ot') + num('losses_ot'),
       l: num('losses_regular'),
       gf: Number(goals?.[1]),
       ga: Number(goals?.[2]),
@@ -64,6 +68,8 @@ export interface ResultRow {
   away: string;
   hg: number;
   ag: number;
+  /** ratkesi jatkoajalla tai rangaistuslaukauksilla (AET/PEN) → varsinaisella peliajalla tasan */
+  ot: boolean;
   url: string;
 }
 
@@ -71,7 +77,7 @@ export interface ResultRow {
 export const seasonStartYear = (now: Date): number => (now.getUTCMonth() >= 6 ? now.getUTCFullYear() : now.getUTCFullYear() - 1);
 
 /** Liigan tulossivu: koko kauden ottelut kierroksittain. Päivämäärä on muodossa dd.mm. → vuosi päätellään kaudesta. */
-export function parseResults(html: string, startYear: number): ResultRow[] {
+export function parseResults(html: string, startYear: number, now: Date = new Date()): ResultRow[] {
   const out: ResultRow[] = [];
   let round: number | null = null;
   for (const m of html.matchAll(/<tr>(.*?)<\/tr>/gs)) {
@@ -81,21 +87,28 @@ export function parseResults(html: string, startYear: number): ResultRow[] {
       round = Number(head[1]);
       continue;
     }
-    const a = tr.match(/<a [^>]*href="(\/football\/[^"]+)"[^>]*class="in-match">(.*?)<\/a>/s);
-    const score = tr.match(/<td class="h-text-center"[^>]*><a [^>]*>(\d+):(\d+)<\/a>/);
-    const dt = tr.match(/<td class="h-text-right[^"]*">(\d{2})\.(\d{2})\.<\/td>/);
+    const a = tr.match(/<a [^>]*href="(\/(?:football|hockey)\/[^"]+)"[^>]*class="in-match">(.*?)<\/a>/s);
+    const score = tr.match(/<td class="h-text-center"[^>]*><a [^>]*>(\d+):(\d+)(?:\s*<span[^>]*>([^<]*)<\/span>)?<\/a>/);
+    const dt = tr.match(/<td class="h-text-right[^"]*">\s*(?:(\d{2})\.(\d{2})\.|(Today|Yesterday))\s*<\/td>/);
     if (!a || !score || score[1] == null || !dt) continue;
+    let date: string;
+    if (dt[3]) {
+      // "Today"/"Yesterday" — suhteessa hakuhetkeen
+      const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - (dt[3] === 'Yesterday' ? 1 : 0)));
+      date = d.toISOString().slice(0, 10);
+    } else {
+      date = `${Number(dt[2]) >= 7 ? startYear : startYear + 1}-${dt[2]}-${dt[1]}`;
+    }
     const names = [...a[2]!.matchAll(/<span>(.*?)<\/span>/gs)].map((x) => text(x[1]!));
     if (names.length < 2) continue;
-    const month = Number(dt[2]);
-    const year = month >= 7 ? startYear : startYear + 1;
     out.push({
       round,
-      date: `${year}-${dt[2]}-${dt[1]}`,
+      date,
       home: names[0]!,
       away: names[1]!,
       hg: Number(score[1]),
       ag: Number(score[2]),
+      ot: /^(AET|AfP|PEN|OT|SO)/i.test(score[3] ?? ''),
       url: `https://www.betexplorer.com${a[1]}`,
     });
   }
