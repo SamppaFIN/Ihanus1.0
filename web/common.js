@@ -162,10 +162,16 @@ function teamSection(t, display, abs, round) {
   </section>`;
 }
 
-/** Seuraavaksi sulkeutuva kierros (pelisulku tulevaisuudessa). need = vaadittu lisäehto kierrokselle. */
-function nextRound(rs, need) {
+/** Kierrokset näyttöjärjestyksessä: avoimet sulkeutumisjärjestyksessä ensin, suljetut ja pelatut perässä (uusin ensin). */
+function orderedRounds(rs) {
   const now = Date.now();
-  return rs.filter((r) => r.status === 'open' && r.closesAt && Date.parse(r.closesAt) > now && (!need || need(r)))
-    .sort((a, b) => Date.parse(a.closesAt) - Date.parse(b.closesAt))[0] || null;
+  const live = (r) => r.status === 'open' && (!r.closesAt || Date.parse(r.closesAt) > now);
+  const key = (r) => (r.closesAt ? Date.parse(r.closesAt) : Infinity);
+  return [...rs.filter(live).sort((a, b) => key(a) - key(b)), ...rs.filter((r) => !live(r))];
 }
 
+/** Oletuskierros: seuraavaksi sulkeutuva avoin kierros, jolle on täysi analyysi (rivipolku); muuten jolle on taustatiedot; muuten seuraava. */
+function defaultRound(rs) {
+  const live = orderedRounds(rs).filter((r) => r.status === 'open' && (!r.closesAt || Date.parse(r.closesAt) > Date.now()));
+  return live.find((r) => r.path && r.path.length) || live.find((r) => r.insights) || live[0] || null;
+}

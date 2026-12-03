@@ -14,8 +14,10 @@ export async function getText(url: string, opt: GetOptions = {}): Promise<string
   const headers = { 'user-agent': opt.desktop ? UA_DESKTOP : UA_BOT, 'accept-language': 'en', ...opt.headers };
   await sleep(opt.delayMs ?? 1200);
   let res = await fetch(url, { headers });
-  if (res.status === 429 || res.status >= 500) {
-    await sleep(5000);
+  // 429/5xx: kolme uusintaa kasvavilla tauoilla (BetExplorer rajoittaa tiheää hakua)
+  for (const wait of [6000, 15000, 30000]) {
+    if (res.status !== 429 && res.status < 500) break;
+    await sleep(wait);
     res = await fetch(url, { headers });
   }
   if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
