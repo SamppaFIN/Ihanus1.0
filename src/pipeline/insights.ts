@@ -46,6 +46,18 @@ export interface VenueRecord {
   pts: number;
 }
 
+/** Sarjataulukon rivi: kokonais-, koti- tai vierastaulukko */
+export interface Rec {
+  pos: number;
+  played: number;
+  w: number;
+  d: number;
+  l: number;
+  gf: number;
+  ga: number;
+  pts: number;
+}
+
 export interface TeamInsight {
   /** BetExplorerin nimi */
   name: string;
@@ -58,6 +70,10 @@ export interface TeamInsight {
   ga: number;
   pts: number;
   venue: VenueRecord | null;
+  /** kauden taulukot: kaikki / kotona / vieraissa */
+  season: { all: Rec; home: Rec | null; away: Rec | null };
+  /** kauden kaikki yllätysottelut (yllätysvoitto/-tappio), uusin ensin */
+  upsets: MatchLine[];
   /** viimeiset ottelut uusin ensin (sarjaottelut); viisi ensimmäistä = kuntotaulukko */
   last10: MatchLine[];
   formPts: number;
@@ -77,6 +93,7 @@ export interface LeagueTables {
 }
 
 const by = (rows: StandingRow[], name: string) => rows.find((r) => r.name === name);
+const toRec = (r: StandingRow | undefined): Rec | null => (r ? { pos: r.rank, played: r.played, w: r.w, d: r.d, l: r.l, gf: r.gf, ga: r.ga, pts: r.pts } : null);
 
 export function classify(res: Res, ownPos: number, oppPos: number): Cls {
   if (res === 'V') return oppPos > ownPos ? 'expected_win' : 'upset_win';
@@ -149,6 +166,8 @@ export function buildTeamInsight(team: string, venueKind: 'home' | 'away' | null
     ga: own.ga,
     pts: own.pts,
     venue: vr && venueKind ? { kind: venueKind, pos: vr.rank, played: vr.played, w: vr.w, d: vr.d, l: vr.l, gf: vr.gf, ga: vr.ga, pts: vr.pts } : null,
+    season: { all: toRec(own)!, home: toRec(by(t.home, team)) , away: toRec(by(t.away, team)) },
+    upsets: lines.filter((l) => l.cls === 'upset_win' || l.cls === 'upset_loss'),
     formPts: last5.reduce((s, l) => s + FORM_PTS[l.res], 0),
     formMax: last5.length * 3,
     last10,

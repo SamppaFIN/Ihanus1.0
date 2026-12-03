@@ -92,6 +92,10 @@ describe('luokitus ja ennustettavuus', () => {
     // yllätykset 2 + molemmat yllätystyypit 1; sijaero B/D on alle 5
     expect(ti.volatility).toBe(3);
     expect(ti.venue).toMatchObject({ kind: 'home', pos: 3 });
+    expect(ti.season.all).toMatchObject({ pos: 3, played: 10, pts: 16 });
+    expect(ti.season.home).toMatchObject({ pos: 3 });
+    // kauden yllätysottelut: B-voitto (kotona) ja D-tappio (vieraissa), uusin ensin
+    expect(ti.upsets.map((l) => [l.date, l.opp, l.cls])).toEqual([['2026-11-04', 'D', 'upset_loss'], ['2026-11-03', 'B', 'upset_win']]);
   });
 
   it('järjestys: ennustettavin ensin, ailahtelevin ensin', () => {

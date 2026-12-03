@@ -43,7 +43,7 @@ src/tools/      scrape-percent · scrape-odds (päiväsivu) · scrape-insights (
 workers/cron/   Cloudflare Worker: scheduled-tikki 10 min välein + GET /status (dry-run)
 data/           coupons/ (kierrokset) · sheets/ (käsin täytetyt taulukot) · odds/ · insights/ (taustatiedot) · crowd-history/
 fixtures/       oikeat Teksti-TV-sivut testeihin
-web/            UI (index.html, styles.css, app.js, data/rounds.json)
+web/            UI (index.html + app.js, analyysi.html + analyysi.js = erillinen analyysisivu, common.js = yhteiset osat, styles.css, data/rounds.json)
 .github/        ci · pages-deploy · odds-morning (05:30 UTC) · percent-hourly (Workerin dispatch + varmistus: tunnin välein joka päivä)
 ```
 
@@ -53,7 +53,7 @@ web/            UI (index.html, styles.css, app.js, data/rounds.json)
 2. `odds-morning` (ja Workerin laukaisema ajo) hakee kertoimet `data/odds/<id>.json`:iin (tai kirjoita ne käsin samaan muotoon: `{fetchedAt, source, matches:[{n, odds:[1,X,2]}]}`).
 3. Käsintäytetty taulukko: `data/sheets/<id>.json` (muoto: katso `2026-10-24-lauantaivakio.json`).
    Taulukon voi täyttää myös lähteistä (esim. `2026-11-10-futisvakio-6.json`: Sports Molen sarjataulukot, kotona/vieraissa). Valinnainen `tier` (3 = League One, 4 = League Two …) lisää eri sarjoissa pelaavien joukkueiden väliin oletuksen 0,5 maalia/ottelu/taso (`SHEET_DEFAULTS.tierGap`, ei validoitu); ilman `tier`-kenttää mikään ei muutu. Lähteet ja puuttuvat kentät kirjataan taulukon `note`-kenttään.
-3b. `npm run scrape:insights` hakee jokaiselle ottelulle taustatiedot → `data/insights/<id>.json`: sarjataulukot (kokonais/koti/vieras) ja kauden tulokset BetExplorerista, poissaolot Valioliigalle Fantasy Premier Leaguen julkisesta JSONista (pelipaikka, syy, tieto lisätty, tärkeys pelatuista minuuteista) ja muille Englannin sarjoille FotMobin joukkuesivuilta. Kupongeille ilman kerroinaineistoa (Liiga-Vakio) sarja päätellään kupongin nimestä. UI näyttää tiedot ottelun sisällä (poissaolot, 5 viimeistä, 10 ottelun luokitus) ja Analyysi-osiossa (Poissaolot / Ennustettavimmat / Ailahtelevimmat sarjoittain). Aamun workflow ajaa haun kahdesti päivässä.
+3b. `npm run scrape:insights` hakee jokaiselle ottelulle taustatiedot → `data/insights/<id>.json`: sarjataulukot (kokonais/koti/vieras) ja kauden tulokset BetExplorerista, poissaolot Valioliigalle Fantasy Premier Leaguen julkisesta JSONista (pelipaikka, syy, tieto lisätty, tärkeys pelatuista minuuteista) ja muille Englannin sarjoille FotMobin joukkuesivuilta. Kupongeille ilman kerroinaineistoa (Liiga-Vakio) sarja päätellään kupongin nimestä. UI näyttää tiedot ottelun sisällä (poissaolot, 5 viimeistä, 10 ottelun luokitus) ja Analyysi-osiossa (Poissaolot / Ennustettavimmat / Ailahtelevimmat sarjoittain). Aamun workflow ajaa haun kahdesti päivässä. `analyysi.html?round=<id>` näyttää kierroksen kaikki kohteet ja joukkueet omina osioinaan (kausitaulukko kaikki/koti/vieras, 5 viimeistä, 10 ottelun luokitus, kauden yllätysottelut, poissaolot); pääsivun kortit, joukkuenimet ja rankingit linkittävät sinne (`#ottelu-N`, `#joukkue-<nimi>`). Pääsivu avautuu oletuksena seuraavaksi sulkeutuvaan kierrokseen.
 4. `build-data` yhdistää kaiken → `web/data/rounds.json` → UI.
 5. Pelin jälkeen lisää tulokset (`result: "1"|"X"|"2"` otteluille) ja halutessasi voitonjako (`prizes`) kuponkitiedostoon; Teksti-TV 478 näyttää molemmat.
 

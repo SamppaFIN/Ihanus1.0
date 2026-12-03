@@ -267,3 +267,26 @@ table.l5 td.opp { min-width: 64px; }
 table.l5 th, table.l5 td { padding-inline: 4px; }
 table.l5 th:last-child { white-space: normal; }
 table.l5 .q-tag { white-space: normal; display: inline-block; line-height: 1.25; padding: 1px 6px; }
+
+/* Analyysisivu ja linkit */
+.a-head { padding-top: 18px; }
+.a-head h1 { font-size: 26px; margin-bottom: 4px; }
+.jump { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.jump li { padding: 10px 2px; border-top: 1px solid var(--line-soft); font-size: 16px; line-height: 1.4; }
+.jump li:first-child { border-top: 0; }
+.jump .jn { font: 700 15px var(--font-mono); text-decoration: none; margin-right: 4px; }
+.more { margin: 8px 0; }
+.more-link { display: inline-block; min-height: 44px; line-height: 44px; font-weight: 500; }
+.sb-n a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+table.rank td.opp a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.grp-h { margin: 14px 0 6px; font: 600 15px var(--font-body); }
+.ups { margin-top: 0; border-top: 1px solid var(--line-soft); }
+.ups summary { min-height: 44px; }
+.team { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--header-h) + 8px); }
+.team h3 { font-size: 18px; }
+.team h4 { margin: 14px 0 6px; font: 600 15px var(--font-body); letter-spacing: 0.02em; }
+.form-line { font-size: 15px; margin: 6px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.match { scroll-margin-top: calc(var(--header-h) + 8px); }
+table.sum td.num { font-size: 14px; }
+table.sum th:not(:first-child) { text-align: right; }
+.analysis-page { padding-bottom: 24px; }

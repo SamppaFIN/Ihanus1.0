@@ -70,6 +70,8 @@ export interface RoundView {
   id: string;
   label: string;
   date: string;
+  /** pelisulkeutuminen (ISO), jos tiedossa */
+  closesAt: string | null;
   status: RoundStatus;
   turnoverEur: number | null;
   turnoverEstimated: boolean;
@@ -155,6 +157,7 @@ export function buildRound(c: Coupon, sheet: SheetFile | null, odds: OddsFile | 
     id: c.id,
     label: c.label,
     date: c.date,
+    closesAt: c.closesAt ?? null,
     status,
     turnoverEur: c.turnoverEur,
     turnoverEstimated: Boolean(c.turnoverEstimated),
