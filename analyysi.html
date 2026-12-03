@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fi" data-theme="winter">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Analyysi · Ihanus1.0</title>
+  <meta name="description" content="Vakion kohteet: ennustettavimmat ja ailahtelevimmat joukkueet, viimeiset ottelut, poissaolot ja kauden yllätysottelut.">
+  <meta name="theme-color" content="#0b1a22">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1a22'/%3E%3Cpath d='M14 32c0-8 6-12 11-12 7 0 10 6 14 12s7 12 14 12c5 0 11-4 11-12' transform='translate(-6 0) scale(.9 1)' fill='none' stroke='%2371e3b0' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="analysis-page">
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="index.html" aria-label="Ihanus1.0 – pääsivulle"><span class="mark" aria-hidden="true">∞</span> Ihanus<span class="ver">1.0</span></a>
+      <div class="actions">
+        <button class="icon-btn" id="theme" type="button" aria-label="Vaihda teema"><span id="theme-name">Talvi</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap stack a-head">
+      <p class="eyebrow">Analyysi</p>
+      <h1 id="a-title">Vakioveikkausanalyysi</h1>
+      <div class="chips" id="rounds" role="tablist" aria-label="Kierrokset"></div>
+      <div id="a-intro"></div>
+    </div>
+
+    <div class="wrap stack">
+      <section id="kohteet" class="block" aria-labelledby="h-kohteet">
+        <h2 id="h-kohteet">Kohteet</h2>
+        <div id="a-jump"></div>
+      </section>
+      <section id="ennustettavimmat" class="block" aria-labelledby="h-pred">
+        <h2 id="h-pred">Ennustettavimmat</h2>
+        <div id="a-pred"></div>
+      </section>
+      <section id="ailahtelevimmat" class="block" aria-labelledby="h-vol">
+        <h2 id="h-vol">Ailahtelevimmat</h2>
+        <div id="a-vol"></div>
+      </section>
+      <section id="ottelut" class="block" aria-labelledby="h-ottelut">
+        <h2 id="h-ottelut">Ottelut ja joukkueet</h2>
+        <div id="a-matches"></div>
+      </section>
+      <section id="selitys" class="block">
+        <div id="a-how"></div>
+        <div id="a-src"></div>
+      </section>
+      <footer class="foot">
+        <p><a href="#top">↑ Ylös</a> · <a href="index.html">Pääsivu</a></p>
+        <p>Ihanus1.0 · <a href="https://github.com/SamppaFIN/Ihanus1.0">SamppaFIN/Ihanus1.0</a></p>
+      </footer>
+    </div>
+  </main>
+  <script src="common.js" defer></script>
+  <script src="analyysi.js" defer></script>
+</body>
+</html>

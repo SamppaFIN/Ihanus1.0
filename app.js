@@ -2,9 +2,6 @@
 'use strict';
 
 const SIGNS = ['1', 'X', '2'];
-const $ = (s, el = document) => el.querySelector(s);
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const nf = (d) => new Intl.NumberFormat('fi-FI', { maximumFractionDigits: d, minimumFractionDigits: d });
 const eur = (n, d = 0) => (n == null ? '–' : nf(d).format(n) + ' €');
 const pct = (x, d = 0) => nf(d).format(x * 100) + ' %';
 const mult = (x) => '×' + nf(x >= 10 ? 0 : 1).format(x);
@@ -12,30 +9,9 @@ const oneIn = (p) => (p > 0 ? '1 : ' + nf(0).format(Math.round(1 / p)) : '–');
 const probText = (p) => (p >= 0.01 ? pct(p, 1) : oneIn(p));
 const statusLabel = { open: 'Avoin', closed: 'Suljettu', played: 'Pelattu' };
 const basisLabel = { 'model+market': 'kertoimet + taulukko', market: 'kertoimet', model: 'taulukko', crowd: 'ei omaa tietoa' };
-const dateFi = (iso) => { const [y, m, d] = iso.split('-').map(Number); return `${d}.${m}.${y}`; };
 
 const state = { data: null, roundId: null, step: 0, open: new Set(), view: 'abs' };
-const safeUrl = (u) => (/^https?:\/\//.test(u) ? u : '#');
-const link = (u, t) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`;
 const signWord = { '1': 'kotivoitto', X: 'tasapeli', '2': 'vierasvoitto' };
-
-/* ---------- Teema ---------- */
-const THEMES = [['winter', 'Talvi'], ['dark', 'Titaani'], ['light', 'Timantti']];
-function applyTheme(name) {
-  const t = THEMES.find((x) => x[0] === name) || THEMES[0];
-  document.documentElement.dataset.theme = t[0];
-  $('#theme-name').textContent = t[1];
-  try { localStorage.setItem('ihanus-theme', t[0]); } catch (_) { /* ei tallennusta */ }
-}
-function initTheme() {
-  let saved = null;
-  try { saved = localStorage.getItem('ihanus-theme'); } catch (_) { /* ohitetaan */ }
-  applyTheme(saved || 'winter');
-  $('#theme').addEventListener('click', () => {
-    const i = THEMES.findIndex((x) => x[0] === document.documentElement.dataset.theme);
-    applyTheme(THEMES[(i + 1) % THEMES.length][0]);
-  });
-}
 
 /* ---------- Data ---------- */
 const round = () => state.data.rounds.find((r) => r.id === state.roundId);
@@ -59,6 +35,8 @@ function renderRounds() {
   el.innerHTML = state.data.rounds.map((r) => `<button class="chip" role="tab" aria-selected="${r.id === state.roundId}" data-id="${esc(r.id)}">
       ${esc(r.label)}<span class="badge ${r.status}">${statusLabel[r.status]}</span><small>${dateFi(r.date)}</small></button>`).join('');
   el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => selectRound(b.dataset.id)));
+  const sel = el.querySelector('.chip[aria-selected="true"]');
+  if (sel) el.scrollLeft = Math.max(0, sel.offsetLeft - el.clientWidth / 2 + sel.offsetWidth / 2);
 }
 
 /* ---------- Kierros ---------- */
@@ -123,81 +101,21 @@ function whyHtml(r, m, i, step) {
 }
 
 
-/* ---------- Taustatiedot: poissaolot, viimeiset ottelut, ennustettavuus ---------- */
-const fdate = (iso) => { const [, m, d] = iso.split('-').map(Number); return `${d}.${m}.`; };
-const KIND_FI = { injury: 'loukkaantunut', doubtful: 'epävarma', suspension: 'pelikielto', unavailable: 'poissa' };
-const CLS_FI = { expected_win: ['Odotettu voitto', 'good'], expected_loss: ['Odotettu tappio', ''], upset_win: ['Yllätysvoitto', 'good'], upset_loss: ['Yllätystappio', 'warn'], draw_weaker: ['Tasapeli heikomman kanssa', 'warn'], draw_stronger: ['Tasapeli vahvemman kanssa', ''] };
-const RES_FI = { V: 'V', T: 'T', H: 'H' };
-const insOf = (r, m) => (r.insights && r.insights.matches.find((x) => x.n === m.n)) || null;
-const num1 = (x) => nf(x % 1 ? 1 : 0).format(x);
-const sgn = (x) => (x > 0 ? '+' : x < 0 ? '−' : '') + num1(Math.abs(x));
-const ord = (x) => (x ? `${x}.` : '–');
-
-function formDots(t) {
-  return t.last10.slice(0, 5).reverse().map((l) => `<i class="fd ${l.res}" title="${esc(fdate(l.date))} ${esc(l.opp)} ${l.gf}–${l.ga}">${l.res}</i>`).join('');
-}
-
-function statBox(name, t, abs) {
-  if (!t) return `<div class="sb"><div class="sb-n">${esc(name)}</div><div class="sb-x">Taulukkotietoa ei saatu</div></div>`;
-  const v = t.venue ? `${t.venue.kind === 'home' ? 'koti' : 'vieras'} ${t.venue.pos}.` : '';
-  return `<div class="sb"><div class="sb-n">${esc(name)}</div>
-    <div class="sb-r"><span class="sb-big">${t.pos}.</span><span class="sb-s">${esc(v)}</span></div>
-    <div class="sb-f"><span class="fds">${formDots(t)}</span> <b>${t.formPts}/${t.formMax}</b> p</div>
-    <div class="sb-x">ailahtelevuus <b>${num1(t.volatility)}</b> · ennustettavuus <b>${sgn(t.predictability)}</b></div>
-    <div class="sb-x">poissa: <b>${abs == null ? '?' : abs.length}</b></div></div>`;
-}
-
-function absList(list, cap = 99) {
-  if (list == null) return '<p class="ins-none">Poissaolotietoa ei saatu tästä lähteestä.</p>';
-  if (!list.length) return '<p class="ins-none">Ei ilmoitettuja poissaoloja.</p>';
-  const items = list.slice(0, cap).map((a) => {
-    const bits = [];
-    if (a.importance != null) bits.push(`tärkeys ${a.importance}/10`);
-    else if (a.key && a.key.length) bits.push(a.key.join(', '));
-    if (a.chance != null && a.kind === 'doubtful') bits.push(`pelaa ${a.chance} %`);
-    const det = [a.reason, a.since ? `tieto lisätty ${dateFi(a.since)}` : '', a.returns && !a.reason.includes(a.returns) ? a.returns : ''].filter(Boolean).join(' · ');
-    return `<li><div class="ab-h"><b>${esc(a.player)}</b>${a.position ? ` <span class="pos">${esc(a.position)}</span>` : ''} <span class="q-tag ${a.kind === 'suspension' ? 'warn' : a.kind === 'doubtful' ? '' : 'warn'}">${esc(KIND_FI[a.kind] || a.kind)}</span>${bits.length ? ` <span class="imp">${esc(bits.join(' · '))}</span>` : ''}</div><small>${esc(det)}</small></li>`;
-  }).join('');
-  const more = list.length > cap ? `<li class="ab-more">+ ${list.length - cap} muuta</li>` : '';
-  return `<ul class="abs">${items}${more}</ul>`;
-}
-
-function last5Table(t, title) {
-  if (!t) return '';
-  const rows = t.last10.slice(0, 5).map((l) => {
-    const ven = l.oppVenue === 'K' ? 'koti' : 'vieras';
-    return `<tr><td class="dt">${esc(fdate(l.date))} <b>${l.venue}</b></td><td class="opp">${l.url ? link(l.url, l.opp) : esc(l.opp)}</td><td class="sc"><span class="res ${l.res}">${l.res}</span> ${l.gf}–${l.ga}${l.ot ? ' <small title="Ratkesi jatkoajalla tai rangaistuslaukauksilla">JA</small>' : ''}</td><td class="num">${ord(l.oppPos)}</td><td class="num" title="Vastustajan ${ven}taulukon sija ja sen ${ven}maalit">${ord(l.oppVenuePos)} <small>${l.oppVenueGf}–${l.oppVenueGa}</small></td></tr>`;
-  }).join('');
-  return `<div class="ins-team"><h5>${esc(title)} <span class="muted">· ${t.pos}. sija${t.venue ? `, ${t.venue.kind === 'home' ? 'kotona' : 'vieraissa'} ${t.venue.pos}.` : ''} · kunto <b>${t.formPts}/${t.formMax}</b> p</span></h5>
-    <div class="tbl-wrap"><table class="l5"><thead><tr><th>Pvm · K/V</th><th>Vastustaja</th><th>Tulos</th><th title="Vastustajan sija sarjassa">Sija</th><th title="Vastustajan sija ja maalit omassa kenttäpaikassaan (kotipeli: vierastaulukko, vieraspeli: kotitaulukko)">Paikan sija · maalit</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
-}
-
-function predBlock(t, title) {
-  if (!t) return '';
-  const rows = t.last10.map((l) => {
-    const [txt, tone] = CLS_FI[l.cls];
-    return `<tr><td class="dt">${esc(fdate(l.date))} <b>${l.venue}</b></td><td class="opp">${esc(l.opp)} <small>${ord(l.oppPos)}</small></td><td class="sc"><span class="res ${l.res}">${l.res}</span> ${l.gf}–${l.ga}${l.ot ? ' <small title="Ratkesi jatkoajalla tai rangaistuslaukauksilla">JA</small>' : ''}</td><td><span class="q-tag ${tone}">${esc(txt)}</span></td></tr>`;
-  }).join('');
-  return `<div class="ins-team"><h5>${esc(title)} <span class="muted">· ${t.last10.length} viimeistä sarjaottelua</span></h5>
-    <p class="pred-sum">Odotettuja tuloksia <b>${t.expected}/10</b>, yllätyksiä <b>${t.surprises}</b>, tasapelejä heikomman kanssa <b>${t.drawsWeaker}</b>. Ennustettavuus <b>${sgn(t.predictability)}</b>, ailahtelevuus <b>${num1(t.volatility)}</b>.</p>
-    <div class="tbl-wrap"><table class="l5"><thead><tr><th>Pvm · K/V</th><th>Vastustaja (sija)</th><th>Tulos</th><th>Luokka</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
-}
-
 function insightHtml(r, m) {
   const x = insOf(r, m);
   if (!x) return '';
   const key = `ins:${r.id}:${m.n}`;
-  const boxes = `<div class="m-stats">${statBox(m.home, x.home, x.homeAbsences)}${statBox(m.away, x.away, x.awayAbsences)}</div>`;
+  const boxes = `<div class="m-stats">${statBox(m.home, x.home, x.homeAbsences, x.home && analysisUrl(r.id, teamAnchor(x.home.name)))}${statBox(m.away, x.away, x.awayAbsences, x.away && analysisUrl(r.id, teamAnchor(x.away.name)))}</div>`;
   const body = `<h4>Poissaolot</h4>
     <div class="ins-cols"><div><h5>${esc(m.home)}</h5>${absList(x.homeAbsences)}</div><div><h5>${esc(m.away)}</h5>${absList(x.awayAbsences)}</div></div>
     <h4>Viimeiset 5 ottelua</h4>${last5Table(x.home, m.home)}${last5Table(x.away, m.away)}
     <h4>Ennustettavuus ja ailahtelevuus (10 ottelua)</h4>${predBlock(x.home, m.home)}${predBlock(x.away, m.away)}`;
-  return `${boxes}<details class="ins" data-k="${esc(key)}"${state.open.has(key) ? ' open' : ''}><summary><span class="why-h">Poissaolot, viimeiset ottelut, ennustettavuus</span><span class="why-more">Avaa</span></summary><div class="ins-body">${body}</div></details>`;
+  return `${boxes}<details class="ins" data-k="${esc(key)}"${state.open.has(key) ? ' open' : ''}><summary><span class="why-h">Poissaolot, viimeiset ottelut, ennustettavuus</span><span class="why-more">Avaa</span></summary><div class="ins-body">${body}<p class="more"><a class="more-link" href="${esc(analysisUrl(r.id, matchAnchor(m.n)))}">Koko analyysi omalla sivulla →</a></p></div></details>`;
 }
 
 function renderMatches(r) {
   const step = r.path[state.step];
-  const html = r.matches.map((m, i) => `<article class="match">
+  const html = r.matches.map((m, i) => `<article class="match" id="${matchAnchor(m.n)}">
       <div class="m-head"><span class="m-n">${m.n}.</span><span class="m-teams">${esc(m.home)} – ${esc(m.away)}</span>
       <span class="m-basis" title="Mistä oma arvio syntyy">${m.basis ? basisLabel[m.basis] : 'ei dataa'}${m.crowdEstimated ? ' · pelaajaosuudet arvioitu' : ''}</span></div>
       <div class="cells">${[0, 1, 2].map((s) => cellHtml(m, s, step ? step.selection[i] : null, i)).join('')}</div>${insightHtml(r, m)}${quickHtml(m)}${whyHtml(r, m, i, step)}</article>`).join('');
@@ -208,16 +126,6 @@ function renderMatches(r) {
 
 /* ---------- Analyysi: poissaolot / ennustettavimmat / ailahtelevimmat ---------- */
 const VIEWS = [['abs', 'Poissaolot'], ['pred', 'Ennustettavimmat'], ['vol', 'Ailahtelevimmat']];
-
-function rankTable(rows, kind) {
-  const head = kind === 'pred'
-    ? '<th>Joukkue</th><th title="Sarjasija">Sija</th><th title="Odotetut voitot ja tappiot 10 ottelusta">Odot.</th><th title="Yllätysvoitot ja -tappiot">Yll.</th><th title="Tasapelit heikomman kanssa">Tas.&nbsp;heik.</th><th title="Odotetut − yllätykset − tasapelit heikomman kanssa">Pist.</th>'
-    : '<th>Joukkue</th><th title="Sarjasija">Sija</th><th title="Yllätysvoitot ja -tappiot">Yll.</th><th title="Odotetut voitot ja tappiot">Odot.</th><th title="Tasapelit heikomman kanssa">Tas.&nbsp;heik.</th><th title="Yllätykset + lisä suurista sijaeroista + molemmat yllätystyypit">Pist.</th>';
-  const body = rows.map((t, i) => kind === 'pred'
-    ? `<tr><td class="opp"><b>${i + 1}.</b> ${esc(t.name)}</td><td class="num">${t.pos}.</td><td class="num">${t.expected}</td><td class="num">${t.surprises}</td><td class="num">${t.drawsWeaker}</td><td class="num"><b>${sgn(t.predictability)}</b></td></tr>`
-    : `<tr><td class="opp"><b>${i + 1}.</b> ${esc(t.name)}</td><td class="num">${t.pos}.</td><td class="num">${t.surprises}</td><td class="num">${t.expected}</td><td class="num">${t.drawsWeaker}</td><td class="num"><b>${num1(t.volatility)}</b></td></tr>`).join('');
-  return `<div class="tbl-wrap"><table class="l5 rank"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
-}
 
 function renderAnalysis(r) {
   const el = $('#analysis');
@@ -244,8 +152,8 @@ function renderAnalysis(r) {
     const kind = state.view;
     body = `<p class="legend">${kind === 'pred'
       ? 'Ennustettavimmat ensin: paljon odotettuja tuloksia (voitto heikommasta, tappio vahvemmalle), vähän yllätyksiä.'
-      : 'Ailahtelevimmat ensin: paljon yllätyksiä (voitto vahvemmasta, tappio heikommalle), lisäpisteet suurista sijaeroista ja siitä, että yllättää molempiin suuntiin.'} Vertailu tehdään sarjoittain, ja mukana ovat vain tämän kierroksen joukkueet. Vastustajan vahvuus = sen nykyinen sarjasija.</p>`
-      + ins.rankings.map((lg) => `<article class="match"><div class="m-head"><span class="m-teams">${esc(lg.label)}</span><span class="m-basis">${lg.predictable.length} joukkuetta</span></div>${rankTable(kind === 'pred' ? lg.predictable : lg.volatile, kind)}</article>`).join('');
+      : 'Ailahtelevimmat ensin: paljon yllätyksiä (voitto vahvemmasta, tappio heikommalle), lisäpisteet suurista sijaeroista ja siitä, että yllättää molempiin suuntiin. Joukkueen nimen alta aukeavat kauden yllätysottelut (koti/vieras, tulos, päivämäärä).'} Vertailu tehdään sarjoittain, ja mukana ovat vain tämän kierroksen joukkueet. Vastustajan vahvuus = sen nykyinen sarjasija.</p>`
+      + ins.rankings.map((lg) => `<article class="match"><div class="m-head"><span class="m-teams">${esc(lg.label)}</span><span class="m-basis">${lg.predictable.length} joukkuetta</span></div>${rankTable(kind === 'pred' ? lg.predictable : lg.volatile, kind, (n) => analysisUrl(r.id, teamAnchor(n)))}${kind === 'vol' ? `<h4 class="grp-h">Ailahtelevat ottelut kaudella</h4>${upsetGroups(lg, teamIndex(ins), false)}` : ''}</article>`).join('');
   }
   const how = `<details class="why"><summary><span class="why-h">Miten luokitus lasketaan</span><span class="why-more">Selitys</span></summary><div class="why-body">
       <p>Jokainen joukkueen 10 viimeisestä sarjaottelusta luokitellaan vastustajan <strong>nykyisen sarjasijan</strong> mukaan (pienempi numero = parempi).</p>
@@ -257,7 +165,8 @@ function renderAnalysis(r) {
       <p>Tämä on laskentasääntö, ei ennuste: pienikin otos (10 ottelua) heiluu paljon.</p></div></details>`;
   const src = ins.sources && ins.sources.length ? `<p class="links">Lähteet: ${ins.sources.map((s) => link(s.url, s.label)).join(' · ')} · haettu ${new Date(ins.fetchedAt).toLocaleString('fi-FI', { dateStyle: 'short', timeStyle: 'short' })}</p>` : '';
   const notes = ins.notes && ins.notes.length ? `<ul class="ins-notes">${ins.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : '';
-  el.innerHTML = tabs + body + how + src + notes;
+  const toPage = `<p class="more"><a class="more-link" href="${esc(analysisUrl(r.id))}">Avaa erillinen analyysisivu: kaikki kohteet ja joukkueet →</a></p>`;
+  el.innerHTML = toPage + tabs + body + how + src + notes;
   el.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => { state.view = b.dataset.v; renderAnalysis(round()); }));
 }
 
@@ -411,8 +320,21 @@ async function main() {
     return;
   }
   const rs = state.data.rounds;
-  const first = rs.find((r) => r.status === 'open' && r.path.length) || rs.find((r) => r.status === 'open') || rs.find((r) => r.path.length && r.status !== 'played') || rs.find((r) => r.path.length) || rs[0];
+  const asked = new URLSearchParams(location.search).get('round');
+  const first = (asked && rs.find((r) => r.id === asked)) || nextRound(rs, null) || rs.find((r) => r.status === 'open' && r.path.length) || rs.find((r) => r.status === 'open') || rs.find((r) => r.path.length && r.status !== 'played') || rs.find((r) => r.path.length) || rs[0];
   state.roundId = first.id; state.step = defaultStep(first);
   renderAbout(); render();
+  jumpToHash();
+}
+
+/** #ottelu-N: vieritä otteluun ja avaa sen tiedot */
+function jumpToHash() {
+  const h = location.hash.slice(1);
+  if (!/^ottelu-\d+$/.test(h)) return;
+  const el = document.getElementById(h);
+  if (!el) return;
+  const d = el.querySelector('details.ins');
+  if (d) d.open = true;
+  el.scrollIntoView({ block: 'start' });
 }
 main();
