@@ -245,7 +245,7 @@ function resetSlip(mode) {
 const eur = (x) => `${nf(Math.abs(x) >= 1000 ? 0 : 2).format(x)}\u00a0€`;
 const pctTxt = (x) => `${nf(0).format(Math.round(x * 100))} %`;
 const timesTxt = (x) => `×${nf(1).format(x)}`;
-const probTxt = (p) => (p >= 0.05 ? `${nf(1).format(p * 100)} %` : p > 0 ? `1 / ${nf(0).format(Math.round(1 / p))}` : '0');
+const probTxt = (p) => (p >= 0.05 ? `${nf(1).format(p * 100)}\u00a0%` : p > 0 ? `1\u2009/\u2009${nf(0).format(Math.round(1 / p))}` : '0');
 const sgnEur = (x) => `${x > 0 ? '+' : x < 0 ? '−' : ''}${eur(Math.abs(x))}`;
 
 /** Perusluvut: puuttuvat valinnat, rivit (tulo), hinta */
@@ -282,6 +282,10 @@ function hitDist(r, state) {
   return [0, 1, 2, 3].map((k) => d.slice(n - k).reduce((a, v) => a + v, 0));
 }
 
+/** Pitkä (sivu) ja lyhyt (kapea paneeli) teksti; CSS valitsee */
+const lsx = (long, short) => `<span class="lxl">${long}</span><span class="lxs">${short}</span>`;
+const VS = lsx('varovasti', 'varov.');
+
 function tile(label, value, sub, cls) {
   return `<div class="tl${cls ? ' ' + cls : ''}"><span class="tl-k">${label}</span><span class="tl-v">${value}</span>${sub ? `<span class="tl-s">${sub}</span>` : ''}</div>`;
 }
@@ -297,17 +301,17 @@ function statsHtml(r) {
     const dist = hitDist(r, S.slip.state);
     out.push(tile('Odotettu voitto', '–', n === 13 ? 'ei laskettavissa (pelijakauma puuttuu)' : `lasketaan vain 13 ottelun Vakiolle (tässä ${n})`));
     if (dist) {
-      out.push(tile(`${n} oikein`, probTxt(dist[0]), 'todennäköisyys'));
+      out.push(tile(`${n} oikein`, probTxt(dist[0]), '<span class="x">todennäköisyys</span>'));
       for (let k = 1; k <= 3; k++) out.push(tile(`Vähintään ${n - k}`, probTxt(dist[k]), ''));
     }
   } else if (!st) {
     out.push(tile('Tunnusluvut', '–', `Järjestelmä on liian iso tarkkaan laskentaan (yli ${nf(0).format(LIB().MAX_EVAL_ROWS)} riviä).`, 'wide'));
   } else {
     const lowEv = st.roiLow != null ? st.roiLow * st.costEur : null;
-    out.push(tile('Odotettu voitto', eur(st.evEur), lowEv != null ? `varovasti ${eur(lowEv)}` : ''));
-    out.push(tile('Palautus / panos', pctTxt(st.roi), st.roiLow != null ? `varovasti ${pctTxt(st.roiLow)}` : ''));
-    out.push(tile('Arvokerroin', timesTxt(st.valueMultiple), st.valueMultipleLow != null ? `varovasti ${timesTxt(st.valueMultipleLow)} · keskirivi ×1,0` : 'keskirivi ×1,0'));
-    out.push(tile('13 oikein', probTxt(st.pAtLeast[0]), 'todennäköisyys'));
+    out.push(tile(lsx('Odotettu voitto', 'Odot. voitto'), eur(st.evEur), lowEv != null ? `${VS} ${eur(lowEv)}` : ''));
+    out.push(tile(lsx('Palautus / panos', 'Palautus'), pctTxt(st.roi), st.roiLow != null ? `${VS} ${pctTxt(st.roiLow)}` : ''));
+    out.push(tile('Arvokerroin', timesTxt(st.valueMultiple), st.valueMultipleLow != null ? `${VS} ${timesTxt(st.valueMultipleLow)}<span class="x"> · keskirivi ×1,0</span>` : 'keskirivi ×1,0'));
+    out.push(tile('13 oikein', probTxt(st.pAtLeast[0]), '<span class="x">todennäköisyys</span>'));
     out.push(tile('Vähintään 12', probTxt(st.pAtLeast[1]), ''));
     out.push(tile('Vähintään 11', probTxt(st.pAtLeast[2]), ''));
     out.push(tile('Vähintään 10', probTxt(st.pAtLeast[3]), ''));
@@ -317,7 +321,7 @@ function statsHtml(r) {
       const bb = slipBasics(r, S.slip.sugState);
       if (bs && (bb.rows !== b.rows || Math.abs(bs.evEur - st.evEur) > 1e-9)) {
         const d = st.evEur - bs.evEur;
-        out.push(tile('Ehdotukseen verrattuna', `<span class="${d >= 0 ? 'up' : 'down'}">${sgnEur(d)}</span>`, `odotettu voitto · hinta ${sgnEur(b.cost - bb.cost)}`, 'wide'));
+        out.push(tile('Ehdotukseen verrattuna', `<span class="${d >= 0 ? 'up' : 'down'}">${sgnEur(d)}</span>`, `<span class="x">odotettu voitto · </span>hinta ${sgnEur(b.cost - bb.cost)}`, 'wide'));
       }
     }
   }
@@ -339,7 +343,7 @@ function miniBtns(m) {
   }).join('');
 }
 
-const ACTIONS = `<button type="button" class="btn small" data-act="reset">Ehdotus</button><button type="button" class="btn small" data-act="clear">Tyhjennä</button><button type="button" class="btn small" data-act="add" title="Lisää se merkki, joka kasvattaa odotettua voittoa eniten per lisäeuro">+ Paras merkki</button><button type="button" class="btn small" data-act="rem" title="Poista se merkki, joka menettää vähiten odotettua voittoa per säästetty euro">− Heikoin merkki</button><button type="button" class="btn small" data-act="copy">Kopioi</button><span class="slip-msg" role="status"></span>`;
+const ACTIONS = `<button type="button" class="btn small" data-act="reset" title="Palauta ehdotettu rivi">Ehdotus</button><button type="button" class="btn small" data-act="clear">Tyhjennä</button><button type="button" class="btn small" data-act="add" aria-label="Lisää paras merkki" title="Lisää se merkki, joka kasvattaa odotettua voittoa eniten per lisäeuro">${lsx('+ Paras merkki', '+ Paras')}</button><button type="button" class="btn small" data-act="rem" aria-label="Poista heikoin merkki" title="Poista se merkki, joka menettää vähiten odotettua voittoa per säästetty euro">${lsx('− Heikoin merkki', '− Heikoin')}</button><button type="button" class="btn small cp-act" data-act="copy">Kopioi</button><span class="slip-msg" role="status"></span>`;
 
 function renderSlip(r) {
   const el = $('#slip');
@@ -362,30 +366,74 @@ function renderSlip(r) {
       <li>Luvut ovat arvioita eivätkä takaa voittoa. Voittoluokkien jako-osuudet ja potit ovat oletuksia (katso README).</li></ul></details>`;
 
   // Minimap (alareunassa / reunapalkissa): pienoislappu, tunnusluvut ja pikatyökalut
-  $('#dock').innerHTML = `<div class="dock-head"><button type="button" class="btn small dock-toggle" id="dock-toggle" aria-expanded="false" aria-controls="dock-body">Lappu ▲</button><span class="dock-title">Vetolappu</span><span id="dock-sum" class="dock-sum"></span></div>
+  $('#dock').innerHTML = `<div class="dock-grip" id="dock-grip" role="separator" aria-orientation="horizontal" aria-label="Säädä paneelin korkeutta (nuolet ylös ja alas)" tabindex="0"></div>
+    <div class="dock-head"><button type="button" class="btn small dock-toggle" id="dock-toggle" aria-expanded="false" aria-controls="dock-body">Lappu ▲</button><button type="button" class="btn small cp-head" data-act="copy">Kopioi</button><span class="dock-title">Vetolappu</span><span id="dock-sum" class="dock-sum"></span></div>
     <div class="dock-cells" id="dock-cells">${r.matches.map((m) => `<a class="dc" href="#ottelu-${m.n}" data-dc="${m.n}" aria-label="Ottelu ${m.n}"><span class="dn">${m.n}</span><span class="ds" data-mini="${m.n}"></span></a>`).join('')}</div>
     <div class="dock-body" id="dock-body">
       <div class="mm-rows">${r.matches.map((m) => {
         const x = insOf(r, m);
         return `<div class="mr" data-dc="${m.n}"><a class="mn" href="#ottelu-${m.n}" aria-label="Siirry otteluun ${m.n}">${m.n}</a><a class="mt" href="#ottelu-${m.n}">${esc(nameOf(m, x, 'home'))} – ${esc(nameOf(m, x, 'away'))}</a><span class="mb" role="group" aria-label="Ottelun ${m.n} merkit">${miniBtns(m)}</span></div>`;
-      }).join('')}</div>
-      <p class="mm-key">Pienet luvut: oma arvio %. ★ = pelaajat aliarvostavat.</p>
+      }).join('')}<p class="mm-key">Pienet luvut: oma arvio %. ★ = pelaajat aliarvostavat.</p></div>
       <div class="stats-slot compact"></div>
       <div class="slip-actions mm-actions">${ACTIONS}</div>
     </div>`;
   $('#dock-toggle').addEventListener('click', () => setDock(!$('#dock').classList.contains('open')));
-  let open = false;
-  try { open = localStorage.getItem('ihanus-dock-open') === '1'; } catch (_) { /* ohitetaan */ }
-  setDock(open);
+  initGrip();
+  const pref = dockPref();
+  setDockH(pref.h, false);
+  setDock(pref.open, false);
 }
 
-function setDock(open) {
+/* Paneelin tila: auki/kiinni ja korkeus (% ruudusta) muistetaan; oletuksena auki, jotta lappu ja sivu näkyvät yhtä aikaa */
+function dockPref() {
+  let v = null;
+  try { v = JSON.parse(localStorage.getItem('ihanus-dock-v2') || 'null'); } catch (_) { /* ei tallennusta */ }
+  return { open: v && typeof v.open === 'boolean' ? v.open : true, h: v && Number.isFinite(v.h) ? v.h : 56 };
+}
+
+function saveDockPref() {
+  try { localStorage.setItem('ihanus-dock-v2', JSON.stringify({ open: $('#dock').classList.contains('open'), h: DOCK.h })); } catch (_) { /* ei tallennusta */ }
+}
+
+const DOCK = { h: 56 };
+
+function setDockH(h, save = true) {
+  DOCK.h = Math.max(24, Math.min(86, Math.round(h)));
+  document.documentElement.style.setProperty('--dock-h', String(DOCK.h));
+  if (save) saveDockPref();
+}
+
+function setDock(open, save = true) {
   const d = $('#dock');
   d.classList.toggle('open', open);
   const t = $('#dock-toggle');
-  if (t) { t.setAttribute('aria-expanded', String(open)); t.textContent = open ? 'Sulje ▼' : 'Lappu ▲'; }
+  if (t) { t.setAttribute('aria-expanded', String(open)); t.textContent = open ? 'Pienennä ▼' : 'Lappu ▲'; }
   document.body.classList.toggle('dock-open', open);
-  try { localStorage.setItem('ihanus-dock-open', open ? '1' : '0'); } catch (_) { /* ohitetaan */ }
+  if (save) saveDockPref();
+}
+
+/** Vedettävä kahva: paneelin yläreuna seuraa sormea; nuolinäppäimet säätävät 5 % */
+function initGrip() {
+  const g = $('#dock-grip');
+  let drag = false;
+  g.addEventListener('pointerdown', (e) => {
+    drag = true;
+    g.setPointerCapture(e.pointerId);
+    if (!$('#dock').classList.contains('open')) setDock(true, false);
+    e.preventDefault();
+  });
+  g.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    setDockH(((vh - e.clientY) / vh) * 100, false);
+  });
+  const end = () => { if (drag) { drag = false; saveDockPref(); } };
+  g.addEventListener('pointerup', end);
+  g.addEventListener('pointercancel', end);
+  g.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowUp') { setDockH(DOCK.h + 5); e.preventDefault(); }
+    if (e.key === 'ArrowDown') { setDockH(DOCK.h - 5); e.preventDefault(); }
+  });
 }
 
 function flash(msg) {
@@ -575,6 +623,7 @@ const SIZES = [16, 18, 20, 23, 26, 30];
 function setSize(i) {
   const k = Math.max(0, Math.min(SIZES.length - 1, i));
   document.documentElement.style.fontSize = SIZES[k] + 'px';
+  document.documentElement.style.setProperty('--base', SIZES[k] + 'px');
   try { localStorage.setItem('ihanus-silmays-size', String(k)); } catch (_) { /* ei tallennusta */ }
   return k;
 }
