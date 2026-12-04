@@ -10,8 +10,8 @@ const link = (u, t) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopen
 
 /** Silmäys-linkki seuraa valittua kierrosta */
 function syncSilmaysLink(roundId) {
-  const a = document.querySelector('a[data-silmays]');
-  if (a && roundId) a.href = `index.html?round=${encodeURIComponent(roundId)}`;
+  const a = document.querySelector('a[href^="silmays.html"]');
+  if (a && roundId) a.href = `silmays.html?round=${encodeURIComponent(roundId)}`;
 }
 
 /* ---------- Teema ---------- */
