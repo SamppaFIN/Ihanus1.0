@@ -23,6 +23,8 @@ export interface Absence {
   /** FotMob: joukkueen top-3-listat joilla pelaaja on (esim. "maalikuningas") */
   key: string[];
   source: 'FPL' | 'FotMob';
+  /** milloin oma seurantamme huomasi poissaolon ensimmäisen kerran (ISO); null = ei tiedossa (ensimmäinen haku) */
+  firstSeen?: string | null;
 }
 
 const POS_FPL: Record<number, string> = { 1: 'maalivahti', 2: 'puolustaja', 3: 'keskikenttäpelaaja', 4: 'hyökkääjä' };

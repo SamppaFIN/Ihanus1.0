@@ -1,13 +1,8 @@
-# Tuore data ennen kierroksen sulkeutumista: peliprosentit ja vaihto Ylen Teksti-TV:stä (sivu 479), valinnaisesti
-# myös kertoimet, uudelleenlaskenta ja julkaisu.
-#
-# Pääasiallinen käynnistäjä on Cloudflare Worker (workers/cron), joka kutsuu workflow_dispatchia tuntia ennen
-# jokaisen kierroksen "Pelaaminen päättyy" -hetkeä. Alla oleva schedule on varmistus ilman Workeria ja ilman
-# yhtään salaisuutta: tunnin välein joka päivä. GitHubin schedule voi myöhästyä, siksi Worker on tarkempi.
+# Peliprosentit + kertoimet käsin tai Cloudflare-Workerin kautta tuntia ennen kierroksen sulkeutumista.
+# Säännöllinen ikäpohjainen päivitys (kaikki taulut) on refresh.yml ("Päivitys"); tämä on lisäpotku sulkeutumisen alle.
 name: Peliprosentit
 on:
-  schedule:
-    - cron: '10 7-20 * * *' # joka päivä 07–20 UTC = 09–22 Suomen aikaa (±1 h kesäajasta riippuen); kierroksia on myös arkisin
+  # Ajastus siirretty: "Päivitys"-workflow (refresh.yml) hakee peliprosentit ikäpohjaisesti. Tämän käynnistää Worker/käsin.
   workflow_dispatch:
     inputs:
       odds:

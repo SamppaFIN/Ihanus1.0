@@ -119,7 +119,7 @@ async function makeSheet(id: string, force: boolean): Promise<boolean> {
     missing.length ? `Viime kauden tilastoa ei löytynyt: ${missing.map((l) => l.split(':')[0]).join(', ')} (laskenta nojaa vain tämän kauden lukuihin).` : '',
     'Ei saatavilla: pelaajien kokoonpanot (poissaolot näytetään erikseen, mutta ne eivät vaikuta malliin).',
   ].filter(Boolean).join(' ');
-  writeFileSync(outPath, JSON.stringify({ couponId: id, generated: true, note, matches }, null, 2) + '\n');
+  writeFileSync(outPath, JSON.stringify({ couponId: id, generated: true, generatedAt: new Date().toISOString(), note, matches }, null, 2) + '\n');
   console.log(lines.join('\n'));
   console.log(`→ data/sheets/${id}.json`);
   return true;

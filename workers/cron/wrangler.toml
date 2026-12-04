@@ -23,6 +23,8 @@ crons = ["*/10 * * * *"]
 GITHUB_REPO = "SamppaFIN/Ihanus1.0"
 WORKFLOW = "percent-hourly.yml"
 REF = "main"
+HEARTBEAT_WORKFLOW = "refresh.yml"   # ikäpohjainen päivitys (poissaolot, taulukot, kertoimet, peliprosentit) 30 min välein
+HEARTBEAT_EVERY_MIN = "30"
 REFRESH_BEFORE_MIN = "60"   # minuuttia ennen "Pelaaminen päättyy" -hetkeä; useita: "60,10"
 INTERVAL_MIN = "10"
 

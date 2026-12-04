@@ -7,6 +7,7 @@
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import type { Coupon } from '../engine/types.js';
 import { bestMatch } from '../scrape/names.js';
 import { getText } from '../scrape/http.js';
@@ -48,11 +49,18 @@ export interface MatchInsight {
   awayAbsences: Absence[] | null;
 }
 
+export type Part = 'tables' | 'absences';
+
 export interface InsightsFile {
   couponId: string;
+  /** viimeisin haku (mikä tahansa osa) */
   fetchedAt: string;
-  sources: Array<{ label: string; url: string }>;
+  /** milloin kukin osa on viimeksi haettu onnistuneesti; absences null = ei lähdettä */
+  updated: { tables: string; absences: string | null };
+  sources: Array<{ label: string; url: string; part: Part }>;
   notes: string[];
+  /** huomautukset osittain (jotta toista osaa voi päivittää säilyttäen toisen) */
+  notesBy: { tables: string[]; absences: string[] };
   matches: MatchInsight[];
   rankings: LeagueRanking[];
 }
@@ -88,140 +96,227 @@ function resolveName(name: string, rows: ReadonlyArray<{ name: string }>): strin
   return bestMatch(name, rows.map((r) => r.name))?.candidate ?? null;
 }
 
-async function main() {
+/** Välimuistit yhden ajon ajaksi (sama liiga/joukkue haetaan kerran, vaikka useampi kierros käyttäisi sitä) */
+interface RunCtx {
+  leagueCache: Map<string, Awaited<ReturnType<typeof loadLeague>>>;
+  fpl: FplAbsences | null | undefined;
+  fotmobTeams: Map<string, Array<{ id: number; name: string; pageUrl: string }> | null>;
+  fotmobAbs: Map<number, Absence[] | null>;
+}
+const newCtx = (): RunCtx => ({ leagueCache: new Map(), fpl: undefined, fotmobTeams: new Map(), fotmobAbs: new Map() });
+
+/** Yhdistä uusi poissaololista edelliseen: säilytä "ensimmäinen havainto" ja merkitse uudet. */
+export function mergeFirstSeen(next: Absence[] | null, prev: Absence[] | null | undefined, now: string): Absence[] | null {
+  if (!next) return null;
+  return next.map((a) => {
+    const old = prev?.find((p) => p.player === a.player && p.source === a.source);
+    // prev == null: ensimmäinen haku → tiedetään vain että tieto on olemassa, ei milloin se ilmestyi
+    return { ...a, firstSeen: old ? (old.firstSeen ?? null) : prev ? now : null };
+  });
+}
+
+export async function updateInsights(id: string, parts: ReadonlySet<Part>, ctx: RunCtx = newCtx()): Promise<InsightsFile | null> {
   const dir = join(root, 'data/coupons');
-  const ids = arg('id')
-    ? [arg('id')!]
-    : readdirSync(dir)
-        .filter((f) => f.endsWith('.json'))
-        .map((f) => f.replace(/\.json$/, ''))
-        .filter((id) => {
-          const c = JSON.parse(readFileSync(join(dir, `${id}.json`), 'utf8')) as Coupon;
-          if (!existsSync(join(root, 'data/odds', `${id}.json`)) && !COUPON_LEAGUES.some((l) => l.re.test(c.label))) return false;
-          // vain tulevat/tämän päivän kierrokset: vanhoille ei haeta taustatietoja uudelleen
-          return c.date >= new Date().toISOString().slice(0, 10) && c.matches.some((m) => !m.result);
-        });
+  const oddsPath = join(root, 'data/odds', `${id}.json`);
+  const outPath = join(root, 'data/insights', `${id}.json`);
+  const coupon = JSON.parse(readFileSync(join(dir, `${id}.json`), 'utf8')) as Coupon;
+  const rule = COUPON_LEAGUES.find((l) => l.re.test(coupon.label));
+  let odds: OddsMatch[];
+  if (existsSync(oddsPath)) {
+    odds = (JSON.parse(readFileSync(oddsPath, 'utf8')) as { matches: OddsMatch[] }).matches;
+  } else if (rule) {
+    odds = coupon.matches.map((m) => ({ n: m.n, event: `${m.home} - ${m.away}`, league: rule.league }));
+  } else {
+    console.log(`${id}: ei kerroinaineistoa eikä sarjasääntöä (sarja ja joukkueet tulevat siitä) — ohitetaan`);
+    return null;
+  }
+  const prev: InsightsFile | null = existsSync(outPath) ? (JSON.parse(readFileSync(outPath, 'utf8')) as InsightsFile) : null;
+  const doTables = parts.has('tables') || !prev; // ilman edellistä tiedostoa ei voi päivittää pelkkiä poissaoloja
+  const doAbs = parts.has('absences') || doTables;
+  const now = new Date().toISOString();
+
+  const tNotes: string[] = [];
+  const aNotes: string[] = [];
+  const tSources: InsightsFile['sources'] = [];
+  const aSources: InsightsFile['sources'] = [];
+  const matches: MatchInsight[] = [];
+  const byLeague = new Map<string, TeamInsight[]>();
+  let absOk = false;
+  let absAny = false; // onko poissaololähdettä lainkaan
+
+  for (const om of odds) {
+    const teams = om.event ? splitEvent(om.event) : null;
+    if (!teams || !om.league) {
+      tNotes.push(`Ottelu ${om.n}: sarjaa tai joukkueita ei tunnistettu kerroinaineistosta`);
+      continue;
+    }
+    const prevM = prev?.matches.find((x) => x.n === om.n) ?? null;
+    const [hName, aName] = teams;
+    let home: TeamInsight | null = null;
+    let away: TeamInsight | null = null;
+
+    if (doTables) {
+      if (!ctx.leagueCache.has(om.league)) {
+        console.log(`  ${om.league}: haetaan taulukot ja tulokset…`);
+        ctx.leagueCache.set(om.league, await loadLeague(om.league, tNotes));
+      }
+      const lg = ctx.leagueCache.get(om.league);
+      if (lg) {
+        tSources.push({ label: `BetExplorer — ${labelOf(om.league)} (taulukot, tulokset)`, url: resultsUrl(om.league), part: 'tables' });
+        const h = resolveName(hName, lg.tables.overall);
+        const a = resolveName(aName, lg.tables.overall);
+        if (h) home = buildTeamInsight(h, 'home', lg.results, lg.tables);
+        if (a) away = buildTeamInsight(a, 'away', lg.results, lg.tables);
+        if (!h || !a) tNotes.push(`Ottelu ${om.n}: joukkuetta ei löytynyt taulukosta (${!h ? hName : ''}${!h && !a ? ', ' : ''}${!a ? aName : ''})`);
+        for (const t of [home, away]) if (t) byLeague.set(om.league, [...(byLeague.get(om.league) ?? []), t]);
+      } else if (prevM) {
+        // haku epäonnistui → pidä edellinen
+        home = prevM.home;
+        away = prevM.away;
+        for (const t of [home, away]) if (t) byLeague.set(om.league, [...(byLeague.get(om.league) ?? []), t]);
+        tNotes.push(`${labelOf(om.league)}: taulukoiden päivitys epäonnistui, näytetään edellinen haku (${prev!.updated.tables.slice(0, 16).replace('T', ' ')} UTC)`);
+      }
+    } else {
+      home = prevM?.home ?? null;
+      away = prevM?.away ?? null;
+    }
+
+    // Poissaolot
+    let homeAbs: Absence[] | null = prevM?.homeAbsences ?? null;
+    let awayAbs: Absence[] | null = prevM?.awayAbsences ?? null;
+    if (doAbs) {
+      let nh: Absence[] | null = null;
+      let na: Absence[] | null = null;
+      if (om.league === 'england/premier-league') {
+        absAny = true;
+        if (ctx.fpl === undefined) {
+          try {
+            const boot = JSON.parse(await getText(FPL_BOOTSTRAP));
+            const fx = JSON.parse(await getText(FPL_FIXTURES));
+            ctx.fpl = parseFplAbsences(boot, fx);
+          } catch (e) {
+            ctx.fpl = null;
+            aNotes.push(`Valioliigan poissaolot: haku epäonnistui (${(e as Error).message})`);
+          }
+        }
+        if (ctx.fpl) {
+          const fp = ctx.fpl;
+          aSources.push({ label: 'Fantasy Premier League (poissaolot, pelatut minuutit)', url: 'https://fantasy.premierleague.com/', part: 'absences' });
+          const pick = (n: string) => {
+            const k = bestMatch(n, fp.teamNames, 0.7)?.candidate;
+            return k ? (fp.byTeam.get(k) ?? []) : null;
+          };
+          nh = pick(home?.name ?? hName);
+          na = pick(away?.name ?? aName);
+          absOk = true;
+        }
+      } else if (FOTMOB_LEAGUES[om.league]) {
+        absAny = true;
+        const fm = FOTMOB_LEAGUES[om.league]!;
+        if (!ctx.fotmobTeams.has(om.league)) {
+          try {
+            ctx.fotmobTeams.set(om.league, parseFotmobLeague(await getText(`${FOTMOB}/leagues/${fm.id}/table/${fm.slug}`, { desktop: true })));
+          } catch (e) {
+            ctx.fotmobTeams.set(om.league, null);
+            aNotes.push(`${labelOf(om.league)}: poissaolot, haku epäonnistui (${(e as Error).message})`);
+          }
+        }
+        const refs = ctx.fotmobTeams.get(om.league);
+        if (refs) aSources.push({ label: `FotMob — ${labelOf(om.league)} (poissaolot)`, url: `${FOTMOB}/leagues/${fm.id}/overview/${fm.slug}`, part: 'absences' });
+        const abs = async (n: string): Promise<Absence[] | null> => {
+          if (!refs) return null;
+          const ref = refs.find((r) => r.name === n) ?? refs.find((r) => r.name === bestMatch(n, refs.map((x) => x.name), 0.7)?.candidate);
+          if (!ref) return null;
+          if (!ctx.fotmobAbs.has(ref.id)) {
+            try {
+              ctx.fotmobAbs.set(ref.id, parseFotmobTeam(await getText(`${FOTMOB}${ref.pageUrl}`, { desktop: true }), ref.id));
+            } catch (e) {
+              ctx.fotmobAbs.set(ref.id, null);
+              aNotes.push(`${n}: poissaolot, haku epäonnistui (${(e as Error).message})`);
+            }
+          }
+          return ctx.fotmobAbs.get(ref.id) ?? null;
+        };
+        nh = await abs(home?.name ?? hName);
+        na = await abs(away?.name ?? aName);
+        if (nh || na) absOk = true;
+      } else {
+        aNotes.push(`${labelOf(om.league)}: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)`);
+      }
+      // onnistunut haku korvaa, epäonnistunut jättää edellisen näkyviin
+      if (nh) homeAbs = mergeFirstSeen(nh, prevM?.homeAbsences, now);
+      else if (prevM?.homeAbsences && absAny) aNotes.push(`Poissaolojen päivitys epäonnistui osalle joukkueista, näytetään edellinen haku`);
+      if (na) awayAbs = mergeFirstSeen(na, prevM?.awayAbsences, now);
+      else if (prevM?.awayAbsences && absAny) aNotes.push(`Poissaolojen päivitys epäonnistui osalle joukkueista, näytetään edellinen haku`);
+    }
+    matches.push({ n: om.n, league: om.league, leagueLabel: labelOf(om.league), home, away, homeAbsences: homeAbs, awayAbsences: awayAbs });
+  }
+
+  const rankings = doTables ? [...byLeague.entries()].map(([lg, ts]) => rankTeams(lg, labelOf(lg), ts)) : prev!.rankings;
+  if (matches.some((m) => m.homeAbsences || m.awayAbsences)) {
+    aNotes.push('Poissaolojen "tiedon lisäyspäivä" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. "Uusi" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa.');
+  }
+  const notesBy = {
+    tables: doTables ? [...new Set(tNotes)] : (prev?.notesBy?.tables ?? []),
+    absences: doAbs ? [...new Set(aNotes)] : (prev?.notesBy?.absences ?? []),
+  };
+  const sources = [
+    ...(doTables ? tSources : (prev?.sources ?? []).filter((x) => x.part === 'tables')),
+    ...(doAbs ? aSources : (prev?.sources ?? []).filter((x) => x.part === 'absences')),
+  ];
+  // Osien aikaleimat: onnistunut haku → nyt; muuten edellinen (vanhassa muodossa fetchedAt koski molempia)
+  const prevTables = prev ? (prev.updated?.tables ?? prev.fetchedAt) : null;
+  const prevAbs = prev ? (prev.updated ? prev.updated.absences : prev.matches.some((m) => m.homeAbsences || m.awayAbsences) ? prev.fetchedAt : null) : null;
+  const tablesOk = doTables && matches.some((m) => m.home || m.away) && !tNotes.some((n) => n.includes('päivitys epäonnistui'));
+  const tablesAt = tablesOk ? now : (prevTables ?? now);
+  const absencesAt = doAbs && absOk ? now : prevAbs;
+  const out: InsightsFile = {
+    couponId: id,
+    fetchedAt: now,
+    updated: { tables: tablesAt, absences: absencesAt },
+    sources: [...new Map(sources.map((x) => [x.url, x])).values()],
+    notes: [...new Set([...notesBy.tables, ...notesBy.absences])],
+    notesBy,
+    matches,
+    rankings,
+  };
+  writeFileSync(outPath, JSON.stringify(out, null, 2) + '\n');
+  console.log(`${id}: ${[doTables ? 'taulukot' : '', doAbs ? 'poissaolot' : ''].filter(Boolean).join('+')} → ${matches.length} ottelua, ${rankings.length} sarjaa${out.notes.length ? `, ${out.notes.length} huomautusta` : ''}`);
+  return out;
+}
+
+/** Kierrokset joille taustatiedot haetaan oletuksena: tämän päivän ja tulevat, joille sarja tiedetään. */
+export function defaultIds(): string[] {
+  const dir = join(root, 'data/coupons');
+  return readdirSync(dir)
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => f.replace(/\.json$/, ''))
+    .filter((id) => {
+      const c = JSON.parse(readFileSync(join(dir, `${id}.json`), 'utf8')) as Coupon;
+      if (!existsSync(join(root, 'data/odds', `${id}.json`)) && !COUPON_LEAGUES.some((l) => l.re.test(c.label))) return false;
+      // vain tulevat/tämän päivän kierrokset: vanhoille ei haeta taustatietoja uudelleen
+      return c.date >= new Date().toISOString().slice(0, 10) && c.matches.some((m) => !m.result);
+    });
+}
+
+async function main() {
+  const only = arg('only');
+  if (only && only !== 'tables' && only !== 'absences') throw new Error('--only tables | absences');
+  const parts = new Set<Part>(only ? [only as Part] : ['tables', 'absences']);
+  const ids = arg('id') ? [arg('id')!] : defaultIds();
   if (!ids.length) {
     console.log('Ei kuponkeja joille taustatiedot haetaan.');
     return;
   }
   mkdirSync(join(root, 'data/insights'), { recursive: true });
-
-  const leagueCache = new Map<string, Awaited<ReturnType<typeof loadLeague>>>();
-  let fpl: FplAbsences | null | undefined;
-  const fotmobTeams = new Map<string, Array<{ id: number; name: string; pageUrl: string }> | null>();
-  const fotmobAbs = new Map<number, Absence[] | null>();
-
-  for (const id of ids) {
-    const oddsPath = join(root, 'data/odds', `${id}.json`);
-    const coupon = JSON.parse(readFileSync(join(dir, `${id}.json`), 'utf8')) as Coupon;
-    const rule = COUPON_LEAGUES.find((l) => l.re.test(coupon.label));
-    let odds: OddsMatch[];
-    if (existsSync(oddsPath)) {
-      odds = (JSON.parse(readFileSync(oddsPath, 'utf8')) as { matches: OddsMatch[] }).matches;
-    } else if (rule) {
-      odds = coupon.matches.map((m) => ({ n: m.n, event: `${m.home} - ${m.away}`, league: rule.league }));
-    } else {
-      console.log(`${id}: ei kerroinaineistoa eikä sarjasääntöä (sarja ja joukkueet tulevat siitä) — ohitetaan`);
-      continue;
-    }
-    const notes: string[] = [];
-    const sources: InsightsFile['sources'] = [];
-    const matches: MatchInsight[] = [];
-    const byLeague = new Map<string, TeamInsight[]>();
-
-    for (const om of odds) {
-      const teams = om.event ? splitEvent(om.event) : null;
-      if (!teams || !om.league) {
-        notes.push(`Ottelu ${om.n}: sarjaa tai joukkueita ei tunnistettu kerroinaineistosta`);
-        continue;
-      }
-      if (!leagueCache.has(om.league)) {
-        console.log(`  ${om.league}: haetaan taulukot ja tulokset…`);
-        leagueCache.set(om.league, await loadLeague(om.league, notes));
-        if (leagueCache.get(om.league)) sources.push({ label: `BetExplorer — ${labelOf(om.league)} (taulukot, tulokset)`, url: resultsUrl(om.league) });
-      }
-      const lg = leagueCache.get(om.league);
-      const [hName, aName] = teams;
-      let home: TeamInsight | null = null;
-      let away: TeamInsight | null = null;
-      if (lg) {
-        const h = resolveName(hName, lg.tables.overall);
-        const a = resolveName(aName, lg.tables.overall);
-        if (h) home = buildTeamInsight(h, 'home', lg.results, lg.tables);
-        if (a) away = buildTeamInsight(a, 'away', lg.results, lg.tables);
-        if (!h || !a) notes.push(`Ottelu ${om.n}: joukkuetta ei löytynyt taulukosta (${!h ? hName : ''}${!h && !a ? ', ' : ''}${!a ? aName : ''})`);
-        for (const t of [home, away]) if (t) byLeague.set(om.league, [...(byLeague.get(om.league) ?? []), t]);
-      }
-
-      // Poissaolot
-      let homeAbs: Absence[] | null = null;
-      let awayAbs: Absence[] | null = null;
-      if (om.league === 'england/premier-league') {
-        if (fpl === undefined) {
-          try {
-            const boot = JSON.parse(await getText(FPL_BOOTSTRAP));
-            const fx = JSON.parse(await getText(FPL_FIXTURES));
-            fpl = parseFplAbsences(boot, fx);
-            sources.push({ label: 'Fantasy Premier League (poissaolot, pelatut minuutit)', url: 'https://fantasy.premierleague.com/' });
-          } catch (e) {
-            fpl = null;
-            notes.push(`Valioliigan poissaolot puuttuvat (${(e as Error).message})`);
-          }
-        }
-        if (fpl) {
-          const pick = (n: string) => {
-            const k = bestMatch(n, fpl!.teamNames, 0.7)?.candidate;
-            return k ? (fpl!.byTeam.get(k) ?? []) : null;
-          };
-          homeAbs = pick(home?.name ?? hName);
-          awayAbs = pick(away?.name ?? aName);
-        }
-      } else if (FOTMOB_LEAGUES[om.league]) {
-        const fm = FOTMOB_LEAGUES[om.league]!;
-        if (!fotmobTeams.has(om.league)) {
-          try {
-            fotmobTeams.set(om.league, parseFotmobLeague(await getText(`${FOTMOB}/leagues/${fm.id}/table/${fm.slug}`, { desktop: true })));
-            sources.push({ label: `FotMob — ${labelOf(om.league)} (poissaolot)`, url: `${FOTMOB}/leagues/${fm.id}/overview/${fm.slug}` });
-          } catch (e) {
-            fotmobTeams.set(om.league, null);
-            notes.push(`${labelOf(om.league)}: poissaolot puuttuvat (${(e as Error).message})`);
-          }
-        }
-        const refs = fotmobTeams.get(om.league);
-        const abs = async (n: string): Promise<Absence[] | null> => {
-          if (!refs) return null;
-          const ref = refs.find((r) => r.name === n) ?? refs.find((r) => r.name === bestMatch(n, refs.map((x) => x.name), 0.7)?.candidate);
-          if (!ref) return null;
-          if (!fotmobAbs.has(ref.id)) {
-            try {
-              fotmobAbs.set(ref.id, parseFotmobTeam(await getText(`${FOTMOB}${ref.pageUrl}`, { desktop: true }), ref.id));
-            } catch (e) {
-              fotmobAbs.set(ref.id, null);
-              notes.push(`${n}: poissaolot puuttuvat (${(e as Error).message})`);
-            }
-          }
-          return fotmobAbs.get(ref.id) ?? null;
-        };
-        homeAbs = await abs(home?.name ?? hName);
-        awayAbs = await abs(away?.name ?? aName);
-      } else {
-        notes.push(`${labelOf(om.league)}: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)`);
-      }
-      matches.push({ n: om.n, league: om.league, leagueLabel: labelOf(om.league), home, away, homeAbsences: homeAbs, awayAbsences: awayAbs });
-    }
-
-    const rankings = [...byLeague.entries()].map(([lg, ts]) => rankTeams(lg, labelOf(lg), ts));
-    if (matches.some((m) => m.homeAbsences || m.awayAbsences)) {
-      notes.push('Poissaolojen "tiedon lisäyspäivä" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa.');
-    }
-    const out: InsightsFile = { couponId: id, fetchedAt: new Date().toISOString(), sources: [...new Map(sources.map((s) => [s.url, s])).values()], notes: [...new Set(notes)], matches, rankings };
-    writeFileSync(join(root, 'data/insights', `${id}.json`), JSON.stringify(out, null, 2) + '\n');
-    console.log(`${id}: ${matches.length} ottelua, ${rankings.length} sarjaa${out.notes.length ? `, ${out.notes.length} huomautusta` : ''}`);
-  }
+  const ctx = newCtx();
+  for (const id of ids) await updateInsights(id, parts, ctx);
 }
 
-main().catch((e) => {
-  console.error(e);
-  process.exit(1);
-});
+// Ajetaan vain komentoriviltä (ei kun toinen moduuli tuo tämän)
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((e) => {
+    console.error(e);
+    process.exit(1);
+  });
+}

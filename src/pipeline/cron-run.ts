@@ -17,6 +17,10 @@ export interface CronEnv {
   FETCH_DELAY_MS?: string;
   GITHUB_API?: string;
   /** Valinnainen KV-tallennus kaksoislaukaisun estoon */
+  /** Syke: käynnistä tämä workflow (esim. "refresh.yml") säännöllisesti, riippumatta kierroksista. Ikäpohjainen runneri päättää mitä haetaan. */
+  HEARTBEAT_WORKFLOW?: string;
+  /** Syke-väli minuutteina (oletus 30; pyöristetään tikin monikerraksi) */
+  HEARTBEAT_EVERY_MIN?: string;
   STATE?: { get(k: string): Promise<string | null>; put(k: string, v: string, o?: { expirationTtl?: number }): Promise<void> };
 }
 
@@ -26,11 +30,19 @@ export interface CronResult {
   due: Due[];
   dispatched: boolean;
   skipped?: string;
+  heartbeat?: { dispatched: boolean; status?: number };
 }
 
-export async function dispatchWorkflow(f: typeof fetch, env: CronEnv): Promise<{ ok: boolean; status: number }> {
+/** Osuuko tämä tikki syke-väliin: sama tikki-ikkuna kaikille minuuttivaiheille, täsmälleen yksi tikki per väli. */
+export function heartbeatDue(nowMs: number, intervalMin: number, everyMin: number): boolean {
+  const slot = Math.floor(nowMs / 60000 / intervalMin);
+  const per = Math.max(1, Math.round(everyMin / intervalMin));
+  return slot % per === 0;
+}
+
+export async function dispatchWorkflow(f: typeof fetch, env: CronEnv, workflow: string = env.WORKFLOW, inputs: Record<string, string> = { odds: 'true' }): Promise<{ ok: boolean; status: number }> {
   const api = env.GITHUB_API ?? 'https://api.github.com';
-  const res = await f(`${api}/repos/${env.GITHUB_REPO}/actions/workflows/${env.WORKFLOW}/dispatches`, {
+  const res = await f(`${api}/repos/${env.GITHUB_REPO}/actions/workflows/${workflow}/dispatches`, {
     method: 'POST',
     headers: {
       authorization: `Bearer ${env.GITHUB_TOKEN}`,
@@ -40,7 +52,7 @@ export async function dispatchWorkflow(f: typeof fetch, env: CronEnv): Promise<{
       'content-type': 'application/json',
     },
     // Tunti ennen sulkeutumista haetaan peliprosenttien lisäksi myös tuoreet kertoimet
-    body: JSON.stringify({ ref: env.REF, inputs: { odds: 'true' } }),
+    body: JSON.stringify({ ref: env.REF, inputs }),
   });
   return { ok: res.status === 204, status: res.status };
 }
@@ -62,6 +74,14 @@ export async function runCron(env: CronEnv, f: typeof fetch = fetch, now: Date =
     due,
     dispatched: false,
   };
+
+  // Syke: GitHubin oma schedule myöhästelee ja jää väliin, joten Worker käynnistää ikäpohjaisen päivitysajon itse
+  if (env.HEARTBEAT_WORKFLOW && heartbeatDue(now.getTime(), interval, Number(env.HEARTBEAT_EVERY_MIN ?? 30) || 30)) {
+    if (env.GITHUB_TOKEN) {
+      const hb = await dispatchWorkflow(f, env, env.HEARTBEAT_WORKFLOW, {});
+      result.heartbeat = { dispatched: hb.ok, status: hb.status };
+    } else result.heartbeat = { dispatched: false };
+  }
 
   if (env.STATE && due.length) {
     const fresh: Due[] = [];

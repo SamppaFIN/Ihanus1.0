@@ -31,6 +31,7 @@ function selectRound(id) {
 
 /* ---------- Kierroschipit ---------- */
 function renderRounds() {
+  syncSilmaysLink(state.roundId);
   const el = $('#rounds');
   el.innerHTML = orderedRounds(state.data.rounds).map((r) => `<button class="chip" role="tab" aria-selected="${r.id === state.roundId}" data-id="${esc(r.id)}">
       ${esc(r.label)}<span class="badge ${r.status}">${statusLabel[r.status]}</span><small>${dateFi(r.date)}</small></button>`).join('');

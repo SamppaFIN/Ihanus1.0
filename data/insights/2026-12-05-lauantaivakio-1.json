@@ -1,35 +1,51 @@
 {
   "couponId": "2026-12-05-lauantaivakio-1",
-  "fetchedAt": "2026-12-03T13:38:26.429Z",
+  "fetchedAt": "2026-12-04T00:13:58.729Z",
+  "updated": {
+    "tables": "2026-12-04T00:13:58.729Z",
+    "absences": "2026-12-04T00:13:58.729Z"
+  },
   "sources": [
     {
       "label": "BetExplorer — Valioliiga (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/premier-league/results/"
-    },
-    {
-      "label": "Fantasy Premier League (poissaolot, pelatut minuutit)",
-      "url": "https://fantasy.premierleague.com/"
+      "url": "https://www.betexplorer.com/football/england/premier-league/results/",
+      "part": "tables"
     },
     {
       "label": "BetExplorer — Championship (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/championship/results/"
-    },
-    {
-      "label": "FotMob — Championship (poissaolot)",
-      "url": "https://www.fotmob.com/leagues/48/overview/championship"
+      "url": "https://www.betexplorer.com/football/england/championship/results/",
+      "part": "tables"
     },
     {
       "label": "BetExplorer — League One (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/league-one/results/"
+      "url": "https://www.betexplorer.com/football/england/league-one/results/",
+      "part": "tables"
+    },
+    {
+      "label": "Fantasy Premier League (poissaolot, pelatut minuutit)",
+      "url": "https://fantasy.premierleague.com/",
+      "part": "absences"
+    },
+    {
+      "label": "FotMob — Championship (poissaolot)",
+      "url": "https://www.fotmob.com/leagues/48/overview/championship",
+      "part": "absences"
     },
     {
       "label": "FotMob — League One (poissaolot)",
-      "url": "https://www.fotmob.com/leagues/108/overview/league-one"
+      "url": "https://www.fotmob.com/leagues/108/overview/league-one",
+      "part": "absences"
     }
   ],
   "notes": [
-    "Poissaolojen \"tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
+    "Poissaolojen \"tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
+  "notesBy": {
+    "tables": [],
+    "absences": [
+      "Poissaolojen \"tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
+    ]
+  },
   "matches": [
     {
       "n": 1,
@@ -174,7 +190,7 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 10,
+            "oppPos": 11,
             "oppVenue": "K",
             "oppVenuePos": 9,
             "oppVenueGf": 10,
@@ -219,7 +235,7 @@
             "gf": 3,
             "ga": 0,
             "res": "V",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "V",
             "oppVenuePos": 13,
             "oppVenueGf": 8,
@@ -390,11 +406,11 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 12,
-            "oppVenueGf": 4,
-            "oppVenueGa": 5,
+            "oppVenueGf": 5,
+            "oppVenueGa": 6,
             "cls": "draw_weaker",
             "url": "https://www.betexplorer.com/football/england/premier-league/manchester-city-fulham/MuVKeqEE/"
           },
@@ -450,7 +466,7 @@
             "gf": 3,
             "ga": 2,
             "res": "V",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "V",
             "oppVenuePos": 16,
             "oppVenueGf": 9,
@@ -522,7 +538,8 @@
           "chance": 0,
           "importance": 3,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Collins",
@@ -534,7 +551,8 @@
           "chance": 0,
           "importance": 2,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Wilson",
@@ -546,7 +564,8 @@
           "chance": 0,
           "importance": 2,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Furo",
@@ -558,7 +577,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Henry",
@@ -570,7 +590,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Milambo",
@@ -582,7 +603,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -596,7 +618,8 @@
           "chance": 75,
           "importance": 10,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ]
     },
@@ -665,7 +688,7 @@
             "gf": 3,
             "ga": 2,
             "res": "V",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "V",
             "oppVenuePos": 13,
             "oppVenueGf": 8,
@@ -729,7 +752,7 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 10,
+            "oppPos": 11,
             "oppVenue": "K",
             "oppVenuePos": 9,
             "oppVenueGf": 10,
@@ -744,7 +767,7 @@
             "gf": 3,
             "ga": 2,
             "res": "V",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "V",
             "oppVenuePos": 13,
             "oppVenueGf": 8,
@@ -804,7 +827,7 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "oppVenueGf": 8,
@@ -941,7 +964,7 @@
             "gf": 0,
             "ga": 1,
             "res": "H",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "V",
             "oppVenuePos": 6,
             "oppVenueGf": 8,
@@ -956,7 +979,7 @@
             "gf": 0,
             "ga": 2,
             "res": "H",
-            "oppPos": 10,
+            "oppPos": 11,
             "oppVenue": "K",
             "oppVenuePos": 9,
             "oppVenueGf": 10,
@@ -1001,7 +1024,7 @@
             "gf": 3,
             "ga": 4,
             "res": "H",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "K",
             "oppVenuePos": 5,
             "oppVenueGf": 16,
@@ -1035,7 +1058,7 @@
             "gf": 0,
             "ga": 1,
             "res": "H",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "V",
             "oppVenuePos": 6,
             "oppVenueGf": 8,
@@ -1050,7 +1073,7 @@
             "gf": 0,
             "ga": 2,
             "res": "H",
-            "oppPos": 10,
+            "oppPos": 11,
             "oppVenue": "K",
             "oppVenuePos": 9,
             "oppVenueGf": 10,
@@ -1182,7 +1205,8 @@
           "chance": 75,
           "importance": 9,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Delap",
@@ -1194,7 +1218,8 @@
           "chance": 0,
           "importance": 8,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Milenković",
@@ -1206,7 +1231,8 @@
           "chance": 75,
           "importance": 7,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Dominguez",
@@ -1218,7 +1244,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Savona",
@@ -1230,7 +1257,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -1244,7 +1272,8 @@
           "chance": 0,
           "importance": 8,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Yalcouyé",
@@ -1256,7 +1285,8 @@
           "chance": 0,
           "importance": 3,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Wieffer",
@@ -1268,7 +1298,8 @@
           "chance": 75,
           "importance": 2,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Ferguson",
@@ -1280,7 +1311,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Mitoma",
@@ -1292,7 +1324,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "O'Riley",
@@ -1304,7 +1337,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Tzimas",
@@ -1316,7 +1350,8 @@
           "chance": 25,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Yohanna",
@@ -1328,7 +1363,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ]
     },
@@ -1397,7 +1433,7 @@
             "gf": 5,
             "ga": 2,
             "res": "V",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "V",
             "oppVenuePos": 16,
             "oppVenueGf": 9,
@@ -1416,7 +1452,7 @@
             "gf": 1,
             "ga": 2,
             "res": "H",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "K",
             "oppVenuePos": 13,
             "oppVenueGf": 10,
@@ -1476,7 +1512,7 @@
             "gf": 0,
             "ga": 2,
             "res": "H",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "K",
             "oppVenuePos": 5,
             "oppVenueGf": 16,
@@ -1521,7 +1557,7 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 11,
+            "oppPos": 8,
             "oppVenue": "V",
             "oppVenuePos": 8,
             "oppVenueGf": 5,
@@ -1536,7 +1572,7 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 18,
             "oppVenueGf": 8,
@@ -1628,11 +1664,11 @@
             "gf": 0,
             "ga": 1,
             "res": "H",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 12,
-            "oppVenueGf": 4,
-            "oppVenueGa": 5,
+            "oppVenueGf": 5,
+            "oppVenueGa": 6,
             "cls": "upset_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/coventry-fulham/OpRNCMWF/"
           },
@@ -1643,7 +1679,7 @@
             "gf": 4,
             "ga": 1,
             "res": "V",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "V",
             "oppVenuePos": 6,
             "oppVenueGf": 8,
@@ -1662,7 +1698,7 @@
             "gf": 2,
             "ga": 0,
             "res": "V",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "V",
             "oppVenuePos": 16,
             "oppVenueGf": 9,
@@ -1709,7 +1745,7 @@
             "res": "H",
             "oppPos": 13,
             "oppVenue": "K",
-            "oppVenuePos": 11,
+            "oppVenuePos": 12,
             "oppVenueGf": 9,
             "oppVenueGa": 6,
             "cls": "expected_loss",
@@ -1737,11 +1773,11 @@
             "gf": 0,
             "ga": 1,
             "res": "H",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 12,
-            "oppVenueGf": 4,
-            "oppVenueGa": 5,
+            "oppVenueGf": 5,
+            "oppVenueGa": 6,
             "cls": "upset_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/coventry-fulham/OpRNCMWF/"
           },
@@ -1752,11 +1788,11 @@
             "gf": 1,
             "ga": 3,
             "res": "H",
-            "oppPos": 11,
+            "oppPos": 8,
             "oppVenue": "K",
-            "oppVenuePos": 12,
-            "oppVenueGf": 9,
-            "oppVenueGa": 6,
+            "oppVenuePos": 11,
+            "oppVenueGf": 10,
+            "oppVenueGa": 7,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/tottenham-coventry/0zSjbNHM/"
           },
@@ -1767,7 +1803,7 @@
             "gf": 4,
             "ga": 1,
             "res": "V",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "V",
             "oppVenuePos": 6,
             "oppVenueGf": 8,
@@ -1811,7 +1847,7 @@
         "drawsWeaker": 0,
         "drawsStronger": 0,
         "predictability": 6,
-        "volatility": 3.5
+        "volatility": 3
       },
       "homeAbsences": [
         {
@@ -1824,7 +1860,8 @@
           "chance": 0,
           "importance": 3,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Baleba",
@@ -1836,7 +1873,8 @@
           "chance": 0,
           "importance": 2,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Mazraoui",
@@ -1848,7 +1886,8 @@
           "chance": 50,
           "importance": 2,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Šeško",
@@ -1860,7 +1899,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Ugarte",
@@ -1872,7 +1912,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -1886,7 +1927,8 @@
           "chance": 75,
           "importance": 6,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Awoniyi",
@@ -1898,7 +1940,8 @@
           "chance": 0,
           "importance": 5,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Amenda",
@@ -1910,7 +1953,8 @@
           "chance": 0,
           "importance": 3,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Eccles",
@@ -1922,7 +1966,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Woolfenden",
@@ -1934,7 +1979,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Wright",
@@ -1946,7 +1992,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ]
     },
@@ -2015,7 +2062,7 @@
             "gf": 1,
             "ga": 5,
             "res": "H",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "K",
             "oppVenuePos": 5,
             "oppVenueGf": 16,
@@ -2049,7 +2096,7 @@
             "gf": 2,
             "ga": 1,
             "res": "V",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 18,
             "oppVenueGf": 8,
@@ -2079,7 +2126,7 @@
             "gf": 2,
             "ga": 1,
             "res": "V",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "oppVenueGf": 8,
@@ -2139,7 +2186,7 @@
             "gf": 1,
             "ga": 5,
             "res": "H",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "K",
             "oppVenuePos": 5,
             "oppVenueGf": 16,
@@ -2187,7 +2234,7 @@
       },
       "away": {
         "name": "Hull",
-        "pos": 10,
+        "pos": 11,
         "played": 13,
         "w": 4,
         "d": 6,
@@ -2208,7 +2255,7 @@
         },
         "season": {
           "all": {
-            "pos": 10,
+            "pos": 11,
             "played": 13,
             "w": 4,
             "d": 6,
@@ -2261,7 +2308,7 @@
             "gf": 0,
             "ga": 1,
             "res": "H",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 18,
             "oppVenueGf": 8,
@@ -2340,7 +2387,7 @@
             "gf": 2,
             "ga": 2,
             "res": "T",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "V",
             "oppVenuePos": 16,
             "oppVenueGf": 9,
@@ -2370,7 +2417,7 @@
             "gf": 0,
             "ga": 1,
             "res": "H",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 18,
             "oppVenueGf": 8,
@@ -2400,7 +2447,7 @@
             "gf": 1,
             "ga": 2,
             "res": "H",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "K",
             "oppVenuePos": 13,
             "oppVenueGf": 10,
@@ -2415,7 +2462,7 @@
             "gf": 2,
             "ga": 2,
             "res": "T",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "K",
             "oppVenuePos": 5,
             "oppVenueGf": 16,
@@ -2442,7 +2489,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Sanchez",
@@ -2454,7 +2502,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Tóth.A",
@@ -2466,7 +2515,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -2480,7 +2530,34 @@
           "chance": 0,
           "importance": 10,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
+        },
+        {
+          "player": "Giles",
+          "position": "puolustaja",
+          "kind": "doubtful",
+          "reason": "Thigh injury - 75% chance of playing",
+          "since": "2026-12-03",
+          "returns": null,
+          "chance": 75,
+          "importance": 7,
+          "key": [],
+          "source": "FPL",
+          "firstSeen": "2026-12-04T00:01:41.853Z"
+        },
+        {
+          "player": "Stroud",
+          "position": "keskikenttäpelaaja",
+          "kind": "doubtful",
+          "reason": "Calf injury - 25% chance of playing",
+          "since": "2026-12-03",
+          "returns": null,
+          "chance": 25,
+          "importance": 6,
+          "key": [],
+          "source": "FPL",
+          "firstSeen": "2026-12-04T00:01:41.853Z"
         },
         {
           "player": "Iroegbunam",
@@ -2492,7 +2569,21 @@
           "chance": 0,
           "importance": 4,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
+        },
+        {
+          "player": "Norton-Cuffy",
+          "position": "puolustaja",
+          "kind": "doubtful",
+          "reason": "Knee injury - 75% chance of playing",
+          "since": "2026-12-03",
+          "returns": null,
+          "chance": 75,
+          "importance": 3,
+          "key": [],
+          "source": "FPL",
+          "firstSeen": "2026-12-04T00:01:41.853Z"
         },
         {
           "player": "Gelhardt",
@@ -2504,7 +2595,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Gyabi",
@@ -2516,7 +2608,8 @@
           "chance": 75,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Hughes",
@@ -2528,7 +2621,8 @@
           "chance": 50,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Matazo",
@@ -2540,7 +2634,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Morita",
@@ -2552,7 +2647,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Targett",
@@ -2564,7 +2660,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ]
     },
@@ -2666,7 +2763,7 @@
             "gf": 4,
             "ga": 1,
             "res": "V",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "K",
             "oppVenuePos": 5,
             "oppVenueGf": 16,
@@ -2681,7 +2778,7 @@
             "gf": 1,
             "ga": 0,
             "res": "V",
-            "oppPos": 11,
+            "oppPos": 8,
             "oppVenue": "V",
             "oppVenuePos": 8,
             "oppVenueGf": 5,
@@ -2771,7 +2868,7 @@
             "gf": 4,
             "ga": 1,
             "res": "V",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "V",
             "oppVenuePos": 6,
             "oppVenueGf": 8,
@@ -2789,7 +2886,7 @@
       },
       "away": {
         "name": "Ipswich",
-        "pos": 16,
+        "pos": 17,
         "played": 13,
         "w": 3,
         "d": 3,
@@ -2810,7 +2907,7 @@
         },
         "season": {
           "all": {
-            "pos": 16,
+            "pos": 17,
             "played": 13,
             "w": 3,
             "d": 3,
@@ -2841,6 +2938,21 @@
           }
         },
         "upsets": [
+          {
+            "date": "2026-10-10",
+            "venue": "K",
+            "opp": "Fulham",
+            "gf": 2,
+            "ga": 1,
+            "res": "V",
+            "oppPos": 16,
+            "oppVenue": "V",
+            "oppVenuePos": 12,
+            "oppVenueGf": 5,
+            "oppVenueGa": 6,
+            "cls": "upset_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/ipswich-fulham/UZ96Io4U/"
+          },
           {
             "date": "2026-08-30",
             "venue": "V",
@@ -2897,11 +3009,11 @@
             "gf": 0,
             "ga": 2,
             "res": "H",
-            "oppPos": 11,
+            "oppPos": 8,
             "oppVenue": "K",
-            "oppVenuePos": 12,
-            "oppVenueGf": 9,
-            "oppVenueGa": 6,
+            "oppVenuePos": 11,
+            "oppVenueGf": 10,
+            "oppVenueGa": 7,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/tottenham-ipswich/0lPbl16l/"
           },
@@ -2927,7 +3039,7 @@
             "gf": 2,
             "ga": 2,
             "res": "T",
-            "oppPos": 10,
+            "oppPos": 11,
             "oppVenue": "K",
             "oppVenuePos": 9,
             "oppVenueGf": 10,
@@ -2972,12 +3084,12 @@
             "gf": 2,
             "ga": 1,
             "res": "V",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 12,
-            "oppVenueGf": 4,
-            "oppVenueGa": 5,
-            "cls": "expected_win",
+            "oppVenueGf": 5,
+            "oppVenueGa": 6,
+            "cls": "upset_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/ipswich-fulham/UZ96Io4U/"
           },
           {
@@ -2989,7 +3101,7 @@
             "res": "H",
             "oppPos": 13,
             "oppVenue": "K",
-            "oppVenuePos": 11,
+            "oppVenuePos": 12,
             "oppVenueGf": 9,
             "oppVenueGa": 6,
             "cls": "expected_loss",
@@ -3011,25 +3123,39 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/crystal-palace-ipswich/UVsolqgM/"
           }
         ],
-        "expected": 7,
-        "surprises": 0,
+        "expected": 6,
+        "surprises": 1,
         "drawsWeaker": 0,
         "drawsStronger": 3,
-        "predictability": 7,
-        "volatility": 0
+        "predictability": 5,
+        "volatility": 1
       },
       "homeAbsences": [
         {
           "player": "Gudmundsson",
           "position": "puolustaja",
           "kind": "doubtful",
-          "reason": "Back injury - 75% chance of playing",
+          "reason": "Back injury - 50% chance of playing",
           "since": "2026-12-02",
           "returns": null,
-          "chance": 75,
+          "chance": 50,
           "importance": 7,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
+        },
+        {
+          "player": "James",
+          "position": "keskikenttäpelaaja",
+          "kind": "injury",
+          "reason": "Hamstring injury - Unknown return date",
+          "since": "2026-12-03",
+          "returns": "Unknown return date",
+          "chance": 0,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "firstSeen": "2026-12-04T00:01:41.853Z"
         },
         {
           "player": "Mateo Joseph",
@@ -3041,7 +3167,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ],
       "awayAbsences": []
@@ -3126,7 +3253,7 @@
             "gf": 1,
             "ga": 0,
             "res": "V",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "K",
             "oppVenuePos": 13,
             "oppVenueGf": 10,
@@ -3141,11 +3268,11 @@
             "gf": 3,
             "ga": 2,
             "res": "V",
-            "oppPos": 11,
+            "oppPos": 8,
             "oppVenue": "K",
-            "oppVenuePos": 12,
-            "oppVenueGf": 9,
-            "oppVenueGa": 6,
+            "oppVenuePos": 11,
+            "oppVenueGf": 10,
+            "oppVenueGa": 7,
             "cls": "upset_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/tottenham-aston-villa/4Sl9Mxal/"
           },
@@ -3190,7 +3317,7 @@
             "gf": 2,
             "ga": 2,
             "res": "T",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "oppVenueGf": 8,
@@ -3235,11 +3362,11 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 12,
-            "oppVenueGf": 4,
-            "oppVenueGa": 5,
+            "oppVenueGf": 5,
+            "oppVenueGa": 6,
             "cls": "draw_weaker",
             "url": "https://www.betexplorer.com/football/england/premier-league/aston-villa-fulham/bRXj39aJ/"
           },
@@ -3265,7 +3392,7 @@
             "gf": 1,
             "ga": 0,
             "res": "V",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "K",
             "oppVenuePos": 13,
             "oppVenueGf": 10,
@@ -3295,11 +3422,11 @@
             "gf": 3,
             "ga": 2,
             "res": "V",
-            "oppPos": 11,
+            "oppPos": 8,
             "oppVenue": "K",
-            "oppVenuePos": 12,
-            "oppVenueGf": 9,
-            "oppVenueGa": 6,
+            "oppVenuePos": 11,
+            "oppVenueGf": 10,
+            "oppVenueGa": 7,
             "cls": "upset_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/tottenham-aston-villa/4Sl9Mxal/"
           },
@@ -3402,7 +3529,7 @@
             "gf": 3,
             "ga": 2,
             "res": "V",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 18,
             "oppVenueGf": 8,
@@ -3421,7 +3548,7 @@
             "gf": 1,
             "ga": 2,
             "res": "H",
-            "oppPos": 8,
+            "oppPos": 9,
             "oppVenue": "K",
             "oppVenuePos": 5,
             "oppVenueGf": 16,
@@ -3436,7 +3563,7 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 10,
+            "oppPos": 11,
             "oppVenue": "V",
             "oppVenuePos": 11,
             "oppVenueGf": 7,
@@ -3481,11 +3608,11 @@
             "gf": 0,
             "ga": 2,
             "res": "H",
-            "oppPos": 11,
+            "oppPos": 8,
             "oppVenue": "K",
-            "oppVenuePos": 12,
-            "oppVenueGf": 9,
-            "oppVenueGa": 6,
+            "oppVenuePos": 11,
+            "oppVenueGf": 10,
+            "oppVenueGa": 7,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/tottenham-crystal-palace/6BggGGf5/"
           },
@@ -3496,7 +3623,7 @@
             "gf": 0,
             "ga": 2,
             "res": "H",
-            "oppPos": 9,
+            "oppPos": 10,
             "oppVenue": "V",
             "oppVenuePos": 6,
             "oppVenueGf": 8,
@@ -3556,7 +3683,7 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "V",
             "oppVenuePos": 16,
             "oppVenueGf": 9,
@@ -3583,7 +3710,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Ruggeri",
@@ -3595,21 +3723,36 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
         {
+          "player": "Mitchell",
+          "position": "puolustaja",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 75% chance of playing",
+          "since": "2026-12-03",
+          "returns": null,
+          "chance": 75,
+          "importance": 10,
+          "key": [],
+          "source": "FPL",
+          "firstSeen": "2026-12-04T00:01:41.853Z"
+        },
+        {
           "player": "Tomiyasu",
           "position": "puolustaja",
           "kind": "doubtful",
-          "reason": "Calf injury - 25% chance of playing",
+          "reason": "Calf injury - 50% chance of playing",
           "since": "2026-09-21",
           "returns": null,
-          "chance": 25,
+          "chance": 50,
           "importance": 2,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Chadi Riad",
@@ -3621,7 +3764,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         },
         {
           "player": "Sarr",
@@ -3633,7 +3777,8 @@
           "chance": 0,
           "importance": 1,
           "key": [],
-          "source": "FPL"
+          "source": "FPL",
+          "firstSeen": null
         }
       ]
     },
@@ -4189,7 +4334,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Jean-Ricner Bellegarde",
@@ -4201,7 +4347,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Raúl Jiménez",
@@ -4215,7 +4362,8 @@
           "key": [
             "joukkueen maalikuninkaita"
           ],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ],
       "awayAbsences": []
@@ -4787,7 +4935,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Connor Ogilvie",
@@ -4799,7 +4948,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Jayden Meghoma",
@@ -4813,7 +4963,8 @@
           "key": [
             "joukkueen parhaita arvosanalla"
           ],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Zak Swanson",
@@ -4825,7 +4976,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "John Swift",
@@ -4837,7 +4989,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Márk Kosznovszky",
@@ -4849,7 +5002,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Colby Bishop",
@@ -4861,7 +5015,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Keshi Anderson",
@@ -4873,7 +5028,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Luke Brooke-Smith",
@@ -4885,7 +5041,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Marezi",
@@ -4899,7 +5056,8 @@
           "key": [
             "joukkueen maalikuninkaita"
           ],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -4913,7 +5071,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Toby Collyer",
@@ -4925,7 +5084,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Ousmane Diakité",
@@ -4937,7 +5097,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Isaac Price",
@@ -4953,7 +5114,8 @@
             "joukkueen syöttökuninkaita",
             "joukkueen parhaita arvosanalla"
           ],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ]
     },
@@ -5524,7 +5686,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Rob Apter",
@@ -5536,7 +5699,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -5550,7 +5714,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ]
     },
@@ -6121,7 +6286,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Mohamed Touré",
@@ -6135,7 +6301,8 @@
           "key": [
             "joukkueen maalikuninkaita"
           ],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Ali Ahmed",
@@ -6147,7 +6314,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -6161,7 +6329,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Liberato Cacace",
@@ -6173,7 +6342,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Callum O'Hare",
@@ -6185,7 +6355,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Ben Sheaf",
@@ -6197,7 +6368,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Sebastian Revan",
@@ -6209,7 +6381,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Nathan Broadhead",
@@ -6221,7 +6394,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Sam Smith",
@@ -6233,7 +6407,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ]
     },
@@ -6759,7 +6934,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Calum Chambers",
@@ -6771,7 +6947,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Perry Ng",
@@ -6783,7 +6960,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Dylan Lawlor",
@@ -6795,7 +6973,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -6809,7 +6988,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Conor McGrandles",
@@ -6821,7 +7001,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ]
     },
@@ -7332,7 +7513,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Lamine Cissé",
@@ -7344,7 +7526,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -7361,7 +7544,8 @@
             "joukkueen maalikuninkaita",
             "joukkueen parhaita arvosanalla"
           ],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         },
         {
           "player": "Amadou Salif Mbengue",
@@ -7373,7 +7557,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ]
     },
@@ -7884,7 +8069,8 @@
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob"
+          "source": "FotMob",
+          "firstSeen": null
         }
       ],
       "awayAbsences": []
@@ -7906,23 +8092,13 @@
           "games": 10
         },
         {
-          "name": "Ipswich",
-          "pos": 16,
-          "expected": 7,
-          "surprises": 0,
-          "drawsWeaker": 0,
-          "predictability": 7,
-          "volatility": 0,
-          "games": 10
-        },
-        {
           "name": "Coventry",
           "pos": 14,
           "expected": 8,
           "surprises": 2,
           "drawsWeaker": 0,
           "predictability": 6,
-          "volatility": 3.5,
+          "volatility": 3,
           "games": 10
         },
         {
@@ -7941,6 +8117,16 @@
           "expected": 7,
           "surprises": 1,
           "drawsWeaker": 1,
+          "predictability": 5,
+          "volatility": 1,
+          "games": 10
+        },
+        {
+          "name": "Ipswich",
+          "pos": 17,
+          "expected": 6,
+          "surprises": 1,
+          "drawsWeaker": 0,
           "predictability": 5,
           "volatility": 1,
           "games": 10
@@ -7997,7 +8183,7 @@
         },
         {
           "name": "Hull",
-          "pos": 10,
+          "pos": 11,
           "expected": 3,
           "surprises": 2,
           "drawsWeaker": 3,
@@ -8059,7 +8245,7 @@
         },
         {
           "name": "Hull",
-          "pos": 10,
+          "pos": 11,
           "expected": 3,
           "surprises": 2,
           "drawsWeaker": 3,
@@ -8074,7 +8260,7 @@
           "surprises": 2,
           "drawsWeaker": 0,
           "predictability": 6,
-          "volatility": 3.5,
+          "volatility": 3,
           "games": 10
         },
         {
@@ -8098,6 +8284,16 @@
           "games": 10
         },
         {
+          "name": "Ipswich",
+          "pos": 17,
+          "expected": 6,
+          "surprises": 1,
+          "drawsWeaker": 0,
+          "predictability": 5,
+          "volatility": 1,
+          "games": 10
+        },
+        {
           "name": "Leeds",
           "pos": 7,
           "expected": 7,
@@ -8114,16 +8310,6 @@
           "surprises": 0,
           "drawsWeaker": 2,
           "predictability": 4,
-          "volatility": 0,
-          "games": 10
-        },
-        {
-          "name": "Ipswich",
-          "pos": 16,
-          "expected": 7,
-          "surprises": 0,
-          "drawsWeaker": 0,
-          "predictability": 7,
           "volatility": 0,
           "games": 10
         },

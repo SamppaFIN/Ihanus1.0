@@ -8,6 +8,12 @@ const dateFi = (iso) => { const [y, m, d] = iso.split('-').map(Number); return `
 const safeUrl = (u) => (/^https?:\/\//.test(u) ? u : '#');
 const link = (u, t) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`;
 
+/** Silmäys-linkki seuraa valittua kierrosta */
+function syncSilmaysLink(roundId) {
+  const a = document.querySelector('a[href^="silmays.html"]');
+  if (a && roundId) a.href = `silmays.html?round=${encodeURIComponent(roundId)}`;
+}
+
 /* ---------- Teema ---------- */
 const THEMES = [['winter', 'Talvi'], ['dark', 'Titaani'], ['light', 'Timantti']];
 function applyTheme(name) {

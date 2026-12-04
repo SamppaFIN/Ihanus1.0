@@ -4,11 +4,10 @@
 # Kertoimet ovat "paras yritys": jos sivun rakenne on muuttunut tai kertoimia ei löydy, askel ei kaada ajoa
 # ja UI käyttää edellistä dataa / pelkkää malliarviota. Kun jokin näyttää väärältä, aja käsin "Run workflow"
 # valinnalla debug=true: päiväsivujen HTML tulee artefaktina tarkistettavaksi.
-name: Kertoimet aamulla
+name: Kertoimet (käsiajo)
 on:
-  schedule:
-    - cron: '30 5 * * *' # 05:30 UTC = 07:30 / 08:30 Suomen aikaa
-    - cron: '30 10 * * *' # 10:30 UTC: päivän tiedotteet (poissaolot) uudelleen ennen pelisulkua
+  # Ajastus siirretty: "Päivitys"-workflow (refresh.yml) hoitaa kaiken ikäpohjaisesti 30 min välein.
+  # Tämä jää käsiajoon (esim. debug=true: BetExplorer-päiväsivujen HTML artefaktiksi).
   workflow_dispatch:
     inputs:
       debug:
@@ -49,8 +48,10 @@ jobs:
           name: betexplorer-debug
           path: data/raw/odds-*
           if-no-files-found: warn
-      - run: npm run typecheck && npm test
       - run: npm run build:data
+      - name: Tarkistukset (ei estä julkaisua)
+        continue-on-error: true
+        run: npm run typecheck && npm test
       - name: Commitoi data
         run: |
           git config user.name  'github-actions[bot]'

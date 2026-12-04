@@ -80,6 +80,22 @@ describe('cron-run: Teksti-TV → dispatch', () => {
     expect((d.init?.headers as Record<string, string>).authorization).toBe('Bearer tok');
   });
 
+  it('syke käynnistää päivitys-workflow\'n ilman syötteitä, ja erillään kierrosten laukaisusta', async () => {
+    calls.length = 0;
+    // 11:00Z = tikki-slotti 66 → 66 % 3 == 0 → syke osuu; kierroksia ei ole due
+    const r = await runCron(env({ HEARTBEAT_WORKFLOW: 'refresh.yml', HEARTBEAT_EVERY_MIN: '30' }), stub, new Date('2026-11-08T11:00:00Z'));
+    expect(r.dispatched).toBe(false);
+    expect(r.heartbeat).toEqual({ dispatched: true, status: 204 });
+    const d = calls.filter((c) => c.url.includes('/dispatches'));
+    expect(d).toHaveLength(1);
+    expect(d[0]!.url).toBe('https://api.github.com/repos/SamppaFIN/Ihanus1.0/actions/workflows/refresh.yml/dispatches');
+    expect(JSON.parse(String(d[0]!.init?.body))).toEqual({ ref: 'main', inputs: {} });
+    // seuraava tikki (11:10) ei ole syke
+    calls.length = 0;
+    const r2 = await runCron(env({ HEARTBEAT_WORKFLOW: 'refresh.yml' }), stub, new Date('2026-11-08T11:10:00Z'));
+    expect(r2.heartbeat).toBeUndefined();
+  });
+
   it('ilman tokenia ei käynnistetä mitään mutta kerrotaan miksi', async () => {
     calls.length = 0;
     const r = await runCron(env({ GITHUB_TOKEN: undefined }), stub, new Date('2026-11-08T12:02:00Z'));
@@ -104,5 +120,20 @@ describe('cron-run: Teksti-TV → dispatch', () => {
     const again = await runCron(env({ STATE }), stub, new Date('2026-11-08T12:03:00Z'));
     expect(again.due).toEqual([]);
     expect(again.dispatched).toBe(false);
+  });
+});
+
+describe('syke: ikäpohjaisen päivityksen käynnistys', async () => {
+  const { heartbeatDue } = await import('../pipeline/cron-run.js');
+  it('osuu täsmälleen joka kolmanteen 10 min tikkiin (30 min), minuuttivaiheesta riippumatta', () => {
+    for (const phase of [0, 4, 9.9]) {
+      let hits = 0;
+      for (let t = Date.parse('2026-12-04T06:00:00Z') + phase * MIN; t < Date.parse('2026-12-04T12:00:00Z'); t += 10 * MIN) if (heartbeatDue(t, 10, 30)) hits++;
+      expect(hits).toBe(12);
+    }
+  });
+  it('väli 10 min = joka tikki; alle tikin väli pyöristyy tikkiin', () => {
+    expect(heartbeatDue(Date.parse('2026-12-04T06:10:00Z'), 10, 10)).toBe(true);
+    expect(heartbeatDue(Date.parse('2026-12-04T06:10:00Z'), 10, 3)).toBe(true);
   });
 });
