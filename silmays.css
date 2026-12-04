@@ -162,7 +162,7 @@ table { border-collapse: collapse; width: 100%; }
 
 /* Vetolappu */
 .slip-sum { font-size: 1.05rem; margin: .2rem 0 .5rem; }
-.slip-sum .state { display: inline-block; font-size: .78rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: .05rem .5rem; border: 2px solid var(--navy); border-radius: .3rem; color: var(--navy-d); }
+h2 .state { display: inline-block; vertical-align: middle; margin-left: .4rem; font-size: .7rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: .05rem .5rem; border: 2px solid var(--navy); border-radius: .3rem; color: var(--navy-d); }
 .slip-actions { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-bottom: .6rem; }
 .btn.small { min-height: 2.6rem; padding: .2rem .8rem; font-size: .9rem; border-color: var(--navy); background: #fff; color: var(--navy-d); }
 .slip-msg { font-weight: 700; color: var(--good); font-size: .9rem; }
@@ -187,17 +187,82 @@ table { border-collapse: collapse; width: 100%; }
 .seg.picked:not(.best) { outline: 3px solid var(--navy-d); outline-offset: -3px; }
 .seg.best.picked { outline: 3px solid #ffcf66; outline-offset: -5px; }
 
-/* Alareunan pikalappu */
-body { padding-bottom: 6.6rem; }
-.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: #fff; border-top: 4px solid var(--navy); box-shadow: 0 -4px 12px rgba(0, 0, 0, .18); padding: .3rem .6rem calc(.35rem + env(safe-area-inset-bottom)); }
-.dock-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; font-size: .98rem; }
-.dock-top .btn.small { min-height: 2.3rem; }
+/* Tunnusluvut */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .4rem; margin: .3rem 0 .6rem; }
+.tl { display: flex; flex-direction: column; gap: .05rem; padding: .35rem .55rem; border: 2px solid var(--line); border-radius: .55rem; background: var(--paper); min-width: 0; }
+.tl.wide { grid-column: 1 / -1; }
+.tl-k { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+.tl-v { font-size: 1.35rem; font-weight: 800; color: var(--navy-d); line-height: 1.15; overflow-wrap: anywhere; }
+.tl-s { font-size: .78rem; color: var(--muted); line-height: 1.25; }
+.tl .up { color: var(--good); }
+.tl .down { color: var(--bad); }
+.warnbox { border-color: var(--bad); background: #fff1f1; font-weight: 600; }
+.why { margin-top: .6rem; font-size: .92rem; }
+.why summary { cursor: pointer; font-weight: 700; color: var(--navy); min-height: 2.4rem; display: flex; align-items: center; }
+.why li { margin: .25rem 0; }
+
+/* Minimap / pikalappu: alareunassa (kapea näyttö) tai oikeassa reunassa (leveä näyttö) */
+body { padding-bottom: 7.2rem; }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: #fff; border-top: 4px solid var(--navy); box-shadow: 0 -4px 12px rgba(0, 0, 0, .18); padding: .3rem .6rem calc(.35rem + env(safe-area-inset-bottom)); max-height: 86vh; overflow-y: auto; overscroll-behavior: contain; }
+.dock-head { display: flex; align-items: center; gap: .5rem; font-size: .98rem; }
+.dock-title { display: none; font-weight: 800; }
+.dock-sum { flex: 1; text-align: right; }
+.dock-toggle { min-height: 2.4rem; }
 .dock-cells { display: flex; gap: .3rem; overflow-x: auto; padding: .25rem 0 .1rem; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; }
+.dock.open .dock-cells { display: none; }
+.dock-body { display: none; padding-top: .3rem; }
+.dock.open .dock-body { display: block; }
 .dc { flex: 0 0 auto; min-width: 2.7rem; display: flex; flex-direction: column; align-items: center; text-decoration: none; color: var(--ink); border: 2px solid var(--line); border-radius: .5rem; padding: .1rem .2rem; background: var(--paper); }
 .dc .dn { font-size: .72rem; font-weight: 700; color: var(--muted); line-height: 1.1; }
 .dc .ds { font-size: 1.15rem; font-weight: 800; color: var(--navy-d); line-height: 1.2; letter-spacing: .03em; }
 .dc .ds.none { color: var(--bad); }
 .dc.here { border-color: var(--navy-d); background: #ffe9a8; }
+.mm-rows { display: grid; gap: .2rem; }
+.mr { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr) auto; gap: .35rem; align-items: center; padding: .12rem .2rem; border: 2px solid transparent; border-radius: .5rem; }
+.mr.here { border-color: var(--navy-d); background: #ffe9a8; }
+.mn { display: inline-flex; align-items: center; justify-content: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 800; font-size: .9rem; text-decoration: none; }
+.mt { color: var(--ink); text-decoration: none; font-weight: 700; font-size: .9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mb { display: inline-flex; gap: .2rem; }
+.mpk { position: relative; font: inherit; width: 2.7rem; height: 2.6rem; padding: 0; border: 2px solid var(--navy-d); border-radius: .45rem; background: #fff; color: var(--navy-d); cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; }
+.mpk b { font-size: 1.1rem; font-weight: 800; }
+.mpk small { font-size: .62rem; color: var(--muted); margin-top: .1rem; }
+.mpk[aria-pressed='true'] { background: var(--navy-d); color: #fff; }
+.mpk[aria-pressed='true'] small { color: #dce8f5; }
+.mpk.sug::after { content: '•'; position: absolute; right: .2rem; top: -.15rem; font-size: 1.1rem; line-height: 1; color: #d98200; }
+.mpk[aria-pressed='true'].sug::after { color: #ffcf66; }
+.mpk.val small { color: #8a5a00; font-weight: 800; }
+.mpk[aria-pressed='true'].val small { color: #ffcf66; }
+.mm-key { font-size: .75rem; color: var(--muted); margin: .3rem 0; }
+.dock .tiles { display: block; margin: .2rem 0 .3rem; }
+.dock .tl { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'k v' 's v'; align-items: center; gap: 0 .6rem; padding: .18rem .3rem; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; }
+.dock .tl:nth-child(odd) { background: #f7f9fc; }
+.dock .tl-k { grid-area: k; font-size: .7rem; }
+.dock .tl-v { grid-area: v; font-size: 1.1rem; text-align: right; white-space: nowrap; }
+.dock .tl-s { grid-area: s; font-size: .72rem; }
+.dock .tl.wide { display: block; }
+.dock-sum { font-size: .9rem; line-height: 1.25; }
+.dock .tl.wide .tl-v { text-align: left; }
+.dock.open .dock-body { display: flex; flex-direction: column; }
+.dock-body .stats-slot { order: 1; }
+.dock-body .mm-actions { order: 2; }
+.dock-body .mm-rows { order: 3; position: relative; }
+.dock-body .mm-key { order: 4; }
+.mm-actions { margin: .5rem 0 .2rem; }
+.mm-actions .btn.small { min-height: 2.4rem; padding: .15rem .6rem; font-size: .85rem; }
+
+/* Leveä näyttö: minimap on aina auki oikeassa reunassa */
+@media (min-width: 1180px) {
+  body, body.dock-open { padding-bottom: 0; }
+  main { margin-left: auto; margin-right: 24.5rem; }
+  .dock { left: auto; right: .8rem; top: 4.8rem; bottom: .8rem; width: 23rem; border: 3px solid var(--navy); border-radius: .8rem; max-height: none; box-shadow: 0 2px 10px rgba(0, 0, 0, .15); padding: .5rem .6rem; }
+  .dock-toggle, .dock-cells, .dock.open .dock-cells { display: none; }
+  .dock { display: flex; flex-direction: column; overflow: hidden; }
+  .dock-body, .dock.open .dock-body { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  .mm-rows { overflow-y: auto; flex: 1; min-height: 0; padding-right: .2rem; }
+  .mm-actions { margin: .2rem 0 .4rem; }
+  .dock-title { display: inline; }
+  .mr { grid-template-columns: 1.9rem minmax(0, 1fr) auto; }
+}
 @media (max-width: 700px) {
   .bar { position: static; }
 }
@@ -312,8 +377,13 @@ body { padding-bottom: 6.6rem; }
   .pkb { width: 1.9rem; height: 1.9rem; font-size: 1rem; border-width: 2px; }
   .pkb::after, .pkb::before { display: none !important; }
   .pkb[aria-pressed='true'] { background: var(--ink) !important; color: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .tiles { grid-template-columns: repeat(4, 1fr); gap: .2rem; margin: .1rem 0 .3rem; }
+  .tl { padding: .1rem .35rem; border-width: 1px; }
+  .tl-v { font-size: 1.1rem; }
+  .tl-s { font-size: .7rem; }
+  .tl.wide { grid-column: auto; }
   .slip-sum { margin: .1rem 0 .3rem; }
-  .slip-sum .state, .dotkey { display: none; }
+  h2 .state, .dotkey { display: none; }
   .mini { min-width: 1.6rem; height: 1.6rem; font-size: .95rem; border-width: 2px; }
   .mini, .pk .mini { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .seg.picked { outline: 2px solid #000; outline-offset: -2px; }
