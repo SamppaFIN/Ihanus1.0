@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-06-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-04T00:15:51.605Z",
+  "fetchedAt": "2026-12-04T13:56:32.188Z",
   "updated": {
     "tables": "2026-12-04T00:15:51.605Z",
-    "absences": "2026-12-04T00:15:51.605Z"
+    "absences": "2026-12-04T13:56:32.188Z"
   },
   "sources": [
     {
@@ -39,6 +39,7 @@
   ],
   "notes": [
     "england/fa-cup: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+    "england/fa-cup: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-04 00:15 UTC)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "france/ligue-1: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -48,7 +49,8 @@
   ],
   "notesBy": {
     "tables": [
-      "england/fa-cup: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)"
+      "england/fa-cup: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+      "england/fa-cup: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-04 00:15 UTC)"
     ],
     "absences": [
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -616,19 +618,6 @@
           "firstSeen": null
         },
         {
-          "player": "Joelinton",
-          "position": "keskikenttäpelaaja",
-          "kind": "injury",
-          "reason": "Unspecified injury - Unknown return date",
-          "since": "2026-11-05",
-          "returns": "Unknown return date",
-          "chance": 0,
-          "importance": 3,
-          "key": [],
-          "source": "FPL",
-          "firstSeen": null
-        },
-        {
           "player": "Steur",
           "position": "keskikenttäpelaaja",
           "kind": "doubtful",
@@ -637,6 +626,19 @@
           "returns": null,
           "chance": 75,
           "importance": 3,
+          "key": [],
+          "source": "FPL",
+          "firstSeen": null
+        },
+        {
+          "player": "Joelinton",
+          "position": "keskikenttäpelaaja",
+          "kind": "injury",
+          "reason": "Unspecified injury - Unknown return date",
+          "since": "2026-11-05",
+          "returns": "Unknown return date",
+          "chance": 0,
+          "importance": 2,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -677,7 +679,7 @@
           "since": "2026-12-02",
           "returns": null,
           "chance": 75,
-          "importance": 9,
+          "importance": 8,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -690,7 +692,7 @@
           "since": "2026-11-08",
           "returns": "Unknown return date",
           "chance": 0,
-          "importance": 8,
+          "importance": 7,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -703,7 +705,7 @@
           "since": "2026-11-10",
           "returns": null,
           "chance": 50,
-          "importance": 6,
+          "importance": 5,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -716,7 +718,7 @@
           "since": "2026-11-29",
           "returns": "Suspended until 20 Dec",
           "chance": 0,
-          "importance": 6,
+          "importance": 5,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -1310,7 +1312,7 @@
           "since": "2026-11-23",
           "returns": "Suspended until 13 Dec",
           "chance": 0,
-          "importance": 9,
+          "importance": 8,
           "key": [],
           "source": "FPL",
           "firstSeen": null

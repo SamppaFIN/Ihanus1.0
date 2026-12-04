@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-05-lauantaivakio-1",
-  "fetchedAt": "2026-12-04T00:13:58.729Z",
+  "fetchedAt": "2026-12-04T13:54:58.524Z",
   "updated": {
-    "tables": "2026-12-04T00:13:58.729Z",
-    "absences": "2026-12-04T00:13:58.729Z"
+    "tables": "2026-12-04T13:54:58.524Z",
+    "absences": "2026-12-04T13:54:58.524Z"
   },
   "sources": [
     {
@@ -607,21 +607,7 @@
           "firstSeen": null
         }
       ],
-      "awayAbsences": [
-        {
-          "player": "Anderson",
-          "position": "keskikenttäpelaaja",
-          "kind": "doubtful",
-          "reason": "Hip injury - 75% chance of playing",
-          "since": "2026-12-02",
-          "returns": null,
-          "chance": 75,
-          "importance": 10,
-          "key": [],
-          "source": "FPL",
-          "firstSeen": null
-        }
-      ]
+      "awayAbsences": []
     },
     {
       "n": 2,
@@ -1229,7 +1215,7 @@
           "since": "2026-12-02",
           "returns": null,
           "chance": 75,
-          "importance": 7,
+          "importance": 6,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -1270,7 +1256,7 @@
           "since": "2026-11-29",
           "returns": "Unknown return date",
           "chance": 0,
-          "importance": 8,
+          "importance": 7,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -1284,19 +1270,6 @@
           "returns": "Unknown return date",
           "chance": 0,
           "importance": 3,
-          "key": [],
-          "source": "FPL",
-          "firstSeen": null
-        },
-        {
-          "player": "Wieffer",
-          "position": "puolustaja",
-          "kind": "doubtful",
-          "reason": "Ankle injury - 75% chance of playing",
-          "since": "2026-11-29",
-          "returns": null,
-          "chance": 75,
-          "importance": 2,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -1938,7 +1911,7 @@
           "since": "2026-11-21",
           "returns": "Unknown return date",
           "chance": 0,
-          "importance": 5,
+          "importance": 4,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -2567,7 +2540,7 @@
           "since": "2026-11-22",
           "returns": "Unknown return date",
           "chance": 0,
-          "importance": 4,
+          "importance": 3,
           "key": [],
           "source": "FPL",
           "firstSeen": null
@@ -2580,7 +2553,7 @@
           "since": "2026-12-03",
           "returns": null,
           "chance": 75,
-          "importance": 3,
+          "importance": 2,
           "key": [],
           "source": "FPL",
           "firstSeen": "2026-12-04T00:01:41.853Z"
@@ -3736,7 +3709,7 @@
           "since": "2026-12-03",
           "returns": null,
           "chance": 75,
-          "importance": 10,
+          "importance": 9,
           "key": [],
           "source": "FPL",
           "firstSeen": "2026-12-04T00:01:41.853Z"
@@ -4325,12 +4298,25 @@
       },
       "homeAbsences": [
         {
+          "player": "Ghislain Konan",
+          "position": "vasen puolustaja",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Late December 2026",
+          "since": null,
+          "returns": "Late December 2026",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "firstSeen": "2026-12-04T13:54:58.524Z"
+        },
+        {
           "player": "Nasser Djiga",
           "position": "keskipuolustaja",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Doubtful",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -4926,6 +4912,19 @@
       },
       "homeAbsences": [
         {
+          "player": "Daniel Bielica",
+          "position": "maalivahti",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: About 1-2 weeks",
+          "since": null,
+          "returns": "About 1-2 weeks",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "firstSeen": "2026-12-04T13:54:58.524Z"
+        },
+        {
           "player": "Benjamin Arthur",
           "position": "keskipuolustaja",
           "kind": "injury",
@@ -4952,6 +4951,19 @@
           "firstSeen": null
         },
         {
+          "player": "Conor Shaughnessy",
+          "position": "keskipuolustaja",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: About 1-2 weeks",
+          "since": null,
+          "returns": "About 1-2 weeks",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "firstSeen": "2026-12-04T13:54:58.524Z"
+        },
+        {
           "player": "Jayden Meghoma",
           "position": "vasen puolustaja",
           "kind": "injury",
@@ -4969,10 +4981,10 @@
         {
           "player": "Zak Swanson",
           "position": "vasen puolustaja",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Doubtful",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -5017,6 +5029,19 @@
           "key": [],
           "source": "FotMob",
           "firstSeen": null
+        },
+        {
+          "player": "Thomas Waddingham",
+          "position": "hyökkääjä",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Early February 2027",
+          "since": null,
+          "returns": "Early February 2027",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "firstSeen": "2026-12-04T13:54:58.524Z"
         },
         {
           "player": "Keshi Anderson",
@@ -6305,6 +6330,19 @@
           "firstSeen": null
         },
         {
+          "player": "Oscar Schwartau",
+          "position": "vasen laitahyökkääjä",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Late December 2026",
+          "since": null,
+          "returns": "Late December 2026",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "firstSeen": "2026-12-04T13:54:58.524Z"
+        },
+        {
           "player": "Ali Ahmed",
           "position": "vasen laitahyökkääjä",
           "kind": "doubtful",
@@ -6333,6 +6371,19 @@
           "firstSeen": null
         },
         {
+          "player": "Issa Kaboré",
+          "position": "oikea laitapuolustaja",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
+          "returns": "Doubtful",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "firstSeen": "2026-12-04T13:54:58.524Z"
+        },
+        {
           "player": "Liberato Cacace",
           "position": "vasen laitapuolustaja",
           "kind": "injury",
@@ -6349,6 +6400,19 @@
           "player": "Callum O'Hare",
           "position": "hyökkäävä keskikenttä",
           "kind": "injury",
+          "reason": "Unavailable – expected return: Mid February 2027",
+          "since": null,
+          "returns": "Mid February 2027",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "firstSeen": null
+        },
+        {
+          "player": "Ben Sheaf",
+          "position": "puolustava keskikenttä",
+          "kind": "injury",
           "reason": "Unavailable – expected return: Mid December 2026",
           "since": null,
           "returns": "Mid December 2026",
@@ -6359,34 +6423,8 @@
           "firstSeen": null
         },
         {
-          "player": "Ben Sheaf",
-          "position": "puolustava keskikenttä",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": null,
-          "key": [],
-          "source": "FotMob",
-          "firstSeen": null
-        },
-        {
           "player": "Sebastian Revan",
           "position": "vasen laitapuolustaja",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": null,
-          "key": [],
-          "source": "FotMob",
-          "firstSeen": null
-        },
-        {
-          "player": "Nathan Broadhead",
-          "position": "hyökkäävä keskikenttä",
           "kind": "doubtful",
           "reason": "Unavailable – expected return: Doubtful",
           "since": null,
@@ -6940,10 +6978,10 @@
         {
           "player": "Calum Chambers",
           "position": "keskipuolustaja",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Unknown",
           "since": null,
-          "returns": "Doubtful",
+          "returns": "Unknown",
           "chance": null,
           "importance": null,
           "key": [],
@@ -6966,15 +7004,28 @@
         {
           "player": "Dylan Lawlor",
           "position": "keskipuolustaja",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Mid December 2026",
           "since": null,
-          "returns": "Doubtful",
+          "returns": "Mid December 2026",
           "chance": null,
           "importance": null,
           "key": [],
           "source": "FotMob",
           "firstSeen": null
+        },
+        {
+          "player": "Isaak Davies",
+          "position": "vasen laitahyökkääjä",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Late December 2026",
+          "since": null,
+          "returns": "Late December 2026",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "firstSeen": "2026-12-04T13:54:58.524Z"
         }
       ],
       "awayAbsences": [
