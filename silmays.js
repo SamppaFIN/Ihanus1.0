@@ -170,16 +170,13 @@ function renderRounds() {
   $('#rounds').innerHTML = pickable.slice(0, 8).map((r) => `<button type="button" class="chip" data-id="${esc(r.id)}" aria-pressed="${r.id === S.roundId}">${esc(r.label)}<small>${esc(dateFi(r.date))}${r.insights ? '' : ' · ei taustatietoja'}</small></button>`).join('');
   document.querySelectorAll('#rounds .chip').forEach((b) => b.addEventListener('click', () => {
     S.roundId = b.dataset.id;
-    if (!embedMode()) history.replaceState(null, '', `?round=${encodeURIComponent(S.roundId)}`);
-    toParent({ type: 'round', id: S.roundId });
+    history.replaceState(null, '', `?round=${encodeURIComponent(S.roundId)}`);
     render();
     window.scrollTo({ top: 0 });
   }));
 }
 
 function renderHead(r) {
-  const so = $('#standalone');
-  if (so) so.href = `silmays.html?round=${encodeURIComponent(r.id)}`;
   $('#title').textContent = r.label;
   const when = r.closesAt ? `Pelaaminen päättyy <b>${esc(whenFi(r.closesAt))}</b>` : `Pelipäivä ${esc(dateFi(r.date))}`;
   const left = hoursToClose(r);
@@ -192,39 +189,6 @@ function chosenSigns(r) {
   if (r.matches.every((m) => m.p)) return { signs: r.matches.map((m) => SG[argmax(m.p)]), kind: 'prob', step: null };
   return null;
 }
-
-/* ---------- Upotus pääsivulle (iframe): side = pieni sivupaneeli, peek = pieni alapalkki, full = koko setti ---------- */
-const embedMode = () => document.documentElement.getAttribute('data-embed') || '';
-const isSmallEmbed = () => embedMode() === 'side' || embedMode() === 'peek';
-function toParent(msg) {
-  if (window.parent === window) return;
-  try { window.parent.postMessage({ ihanus: 1, ...msg }, location.origin); } catch (_) { /* ei vanhempaa */ }
-}
-function gotoMatch(n) {
-  const el = document.getElementById(`ottelu-${n}`);
-  if (el) el.scrollIntoView({ block: 'start' });
-}
-window.addEventListener('message', (e) => {
-  if (e.source !== window.parent || e.origin !== location.origin || !e.data || e.data.ihanus !== 1) return;
-  const d = e.data;
-  if (d.type === 'mode' && ['side', 'peek', 'full'].includes(d.mode)) {
-    document.documentElement.setAttribute('data-embed', d.mode);
-    if (d.mode === 'full' && d.n) setTimeout(() => gotoMatch(d.n), 60);
-    if (d.mode === 'full' && !d.n) window.scrollTo({ top: 0 });
-  } else if (d.type === 'round' && S.data && d.id !== S.roundId && S.data.rounds.some((r) => r.id === d.id)) {
-    S.roundId = d.id;
-    render();
-  }
-});
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && embedMode() === 'full') toParent({ type: 'close' }); });
-/* Pienessä upotuksessa ottelun numero/nimi/ruutu avaa koko setin kyseisestä ottelusta */
-document.addEventListener('click', (e) => {
-  if (!isSmallEmbed()) return;
-  const a = e.target.closest && e.target.closest('a[href^="#ottelu-"]');
-  if (!a) return;
-  e.preventDefault();
-  toParent({ type: 'open', n: a.getAttribute('href').slice(8) });
-}, true);
 
 /* ---------- Vetolappu: muokattava rivilappu (tallentuu selaimeen kierroksittain) ---------- */
 const slipKey = (id) => `ihanus-slip-v1-${id}`;
@@ -403,7 +367,7 @@ function renderSlip(r) {
 
   // Minimap (alareunassa / reunapalkissa): pienoislappu, tunnusluvut ja pikatyökalut
   $('#dock').innerHTML = `<div class="dock-grip" id="dock-grip" role="separator" aria-orientation="horizontal" aria-label="Säädä paneelin korkeutta (nuolet ylös ja alas)" tabindex="0"></div>
-    <div class="dock-head"><button type="button" class="btn small dock-toggle" id="dock-toggle" aria-expanded="false" aria-controls="dock-body">Lappu ▲</button><button type="button" class="btn small cp-head" data-act="copy">Kopioi</button><span class="dock-title">Vetolappu</span><span id="dock-sum" class="dock-sum"></span><button type="button" class="btn small dock-expand" id="dock-expand" aria-label="Avaa koko Silmäys">Avaa ⤢</button></div>
+    <div class="dock-head"><button type="button" class="btn small dock-toggle" id="dock-toggle" aria-expanded="false" aria-controls="dock-body">Lappu ▲</button><button type="button" class="btn small cp-head" data-act="copy">Kopioi</button><span class="dock-title">Vetolappu</span><span id="dock-sum" class="dock-sum"></span></div>
     <div class="dock-cells" id="dock-cells">${r.matches.map((m) => `<a class="dc" href="#ottelu-${m.n}" data-dc="${m.n}" aria-label="Ottelu ${m.n}"><span class="dn">${m.n}</span><span class="ds" data-mini="${m.n}"></span></a>`).join('')}</div>
     <div class="dock-body" id="dock-body">
       <div class="mm-rows">${r.matches.map((m) => {
@@ -414,7 +378,6 @@ function renderSlip(r) {
       <div class="slip-actions mm-actions">${ACTIONS}</div>
     </div>`;
   $('#dock-toggle').addEventListener('click', () => setDock(!$('#dock').classList.contains('open')));
-  $('#dock-expand').addEventListener('click', () => toParent({ type: 'open' }));
   initGrip();
   const pref = dockPref();
   setDockH(pref.h, false);
@@ -429,7 +392,6 @@ function dockPref() {
 }
 
 function saveDockPref() {
-  if (isSmallEmbed()) return;
   try { localStorage.setItem('ihanus-dock-v2', JSON.stringify({ open: $('#dock').classList.contains('open'), h: DOCK.h })); } catch (_) { /* ei tallennusta */ }
 }
 
@@ -556,7 +518,7 @@ function watchHere() {
       if (row) {
         row.classList.add('here');
         const rb = row.parentElement;
-        if (rb && rb.scrollHeight > rb.clientHeight + 2) rb.scrollTop = Math.max(0, row.getBoundingClientRect().top - rb.getBoundingClientRect().top + rb.scrollTop - rb.clientHeight / 2 + row.offsetHeight / 2);
+        if (rb && rb.scrollHeight > rb.clientHeight + 2) rb.scrollTop = Math.max(0, row.offsetTop - rb.clientHeight / 2 + row.offsetHeight / 2);
       }
       const c = document.querySelector(`.dc[data-dc="${n}"]`);
       if (c) {
@@ -682,11 +644,6 @@ document.addEventListener('click', (e) => {
   toggleSign(n, sg);
 });
 
-function initEmbed() {
-  const c = $('#embed-close');
-  if (c) c.addEventListener('click', () => toParent({ type: 'close' }));
-}
-
 function jump() {
   const h = decodeURIComponent(location.hash.slice(1));
   const el = h && document.getElementById(h);
@@ -695,7 +652,6 @@ function jump() {
 
 async function main() {
   initSize();
-  initEmbed();
   try {
     const res = await fetch('data/rounds.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error('HTTP ' + res.status);

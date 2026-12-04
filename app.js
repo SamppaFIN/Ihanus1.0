@@ -118,7 +118,7 @@ function renderMatches(r) {
   const step = r.path[state.step];
   const html = r.matches.map((m, i) => `<article class="match" id="${matchAnchor(m.n)}">
       <div class="m-head"><span class="m-n">${m.n}.</span><span class="m-teams">${esc(m.home)} – ${esc(m.away)}</span>
-      <span class="m-basis" title="Mistä oma arvio syntyy">${m.basis ? basisLabel[m.basis] : 'ei dataa'}${m.crowdEstimated ? ' · pelaajaosuudet arvioitu' : ''}</span><button type="button" class="sil-open" data-sil="${m.n}" aria-label="Avaa Silmäys: ottelu ${m.n}">Silmäys ⤢</button></div>
+      <span class="m-basis" title="Mistä oma arvio syntyy">${m.basis ? basisLabel[m.basis] : 'ei dataa'}${m.crowdEstimated ? ' · pelaajaosuudet arvioitu' : ''}</span></div>
       <div class="cells">${[0, 1, 2].map((s) => cellHtml(m, s, step ? step.selection[i] : null, i)).join('')}</div>${insightHtml(r, m)}${quickHtml(m)}${whyHtml(r, m, i, step)}</article>`).join('');
   $('#matches').innerHTML = `<p class="legend">Iso luku = meidän arvio (todennäköisyys). Pieni luku = kuinka suuri osa pelaajista veikkaa samaa. <span class="ok">Vihreä</span> = pelaajat aliarvioivat, punainen = pelaajat yliarvioivat. ● = valittu merkki${r.status === 'played' ? ', ✓ = toteutunut' : ''}. Pikakatsaus kunkin ottelun alla kertoo, mikä puoltaa (+) ja mikä on vastaan (−) kutakin merkkiä. “Selitys ja lähteet” avaa asian selkokielellä ja linkit lähteisiin.</p>` + html;
   $('#matches').querySelectorAll('details.why, details.ins').forEach((d) => d.addEventListener('toggle', () => { d.open ? state.open.add(d.dataset.k) : state.open.delete(d.dataset.k); }));
@@ -271,7 +271,6 @@ function renderAbout() {
 function render() {
   const r = round();
   renderRounds(); renderTiles(r); renderMatches(r); renderAnalysis(r); renderPath(r); renderBacktest(r);
-  document.dispatchEvent(new CustomEvent('ihanus:round', { detail: { id: state.roundId } }));
 }
 
 /* ---------- Alapalkki ---------- */
