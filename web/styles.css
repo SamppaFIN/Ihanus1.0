@@ -292,3 +292,18 @@ table.sum th:not(:first-child) { text-align: right; }
 .analysis-page { padding-bottom: 24px; }
 
 a.icon-btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+
+
+/* Silmäys-paneeli (embed.js): leveällä näytöllä oikealla, kapealla alapalkki; napautus avaa koko setin päälle */
+.sil { position: fixed; z-index: 40; background: #fff; border: 3px solid #0b3a6b; overflow: hidden; }
+.sil iframe { display: block; width: 100%; height: 100%; border: 0; background: #fff; }
+.sil[data-mode="side"] { top: calc(var(--header-h) + 10px); right: 12px; bottom: calc(var(--dock-h) + env(safe-area-inset-bottom) + 10px); width: 24rem; border-radius: 14px; box-shadow: 0 4px 24px rgba(0, 0, 0, .35); }
+.sil[data-mode="peek"] { left: 0; right: 0; bottom: calc(var(--dock-h) + env(safe-area-inset-bottom)); height: 6.8rem; border-width: 3px 0 0; box-shadow: 0 -4px 14px rgba(0, 0, 0, .25); }
+.sil[data-mode="full"] { z-index: 80; inset: 8px; max-width: 1240px; margin-inline: auto; border-radius: 14px; box-shadow: 0 10px 50px rgba(0, 0, 0, .55); }
+#sil-back { position: fixed; inset: 0; z-index: 70; background: rgba(0, 0, 0, .55); display: none; }
+body.sil-full #sil-back { display: block; }
+body.sil-full { overflow: hidden; }
+body.sil-side main { margin-right: 25rem; }
+body.sil-peek { padding-bottom: calc(var(--dock-h) + env(safe-area-inset-bottom) + 7rem); }
+.sil-open { margin-left: 8px; flex: none; min-height: 28px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--chip); color: var(--accent); font: 600 11px var(--font-mono); cursor: pointer; }
+@media print { .sil, #sil-back { display: none !important; } body.sil-side main { margin-right: 0; } }
