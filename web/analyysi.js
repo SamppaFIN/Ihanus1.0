@@ -50,7 +50,7 @@ function render() {
     const x = insOf(r, m);
     if (!x) return '';
     return `<article class="match" id="${matchAnchor(m.n)}"><div class="m-head"><span class="m-n">${m.n}.</span><span class="m-teams">${esc(m.home)} – ${esc(m.away)}</span><span class="m-basis">${esc(x.leagueLabel)}</span></div>
-      <p class="more"><a class="more-link" href="index.html?round=${encodeURIComponent(r.id)}#${matchAnchor(m.n)}">← Ottelun kortti pääsivulla</a> · <a href="#top">↑ Ylös</a></p>
+      <p class="more"><a class="more-link" href="moottori.html?round=${encodeURIComponent(r.id)}#${matchAnchor(m.n)}">← Ottelun kortti moottorissa</a> · <a href="index.html?round=${encodeURIComponent(r.id)}#${matchAnchor(m.n)}">Silmäys</a> · <a href="#top">↑ Ylös</a></p>
       ${teamSection(x.home, m.home, x.homeAbsences, r)}${teamSection(x.away, m.away, x.awayAbsences, r)}</article>`;
   }).join('');
 
