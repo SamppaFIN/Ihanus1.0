@@ -36,7 +36,6 @@ h4 { font-size: .95rem; margin: .8rem 0 .3rem; text-transform: uppercase; letter
 
 /* Yläpalkki */
 .bar { flex-wrap: wrap; position: sticky; top: 0; z-index: 5; display: flex; gap: .5rem; justify-content: space-between; align-items: center; padding: .5rem .9rem; background: var(--navy); }
-.bar-links { display: flex; flex-wrap: wrap; gap: .4rem; }
 .tools { display: flex; flex-wrap: wrap; gap: .4rem; }
 .btn { font: inherit; font-weight: 700; min-height: 3rem; min-width: 3rem; padding: .3rem .9rem; border-radius: .6rem; border: 3px solid #fff; background: var(--navy-d); color: #fff; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
 .btn.primary { background: #fff; color: var(--navy-d); }
@@ -335,11 +334,6 @@ html[data-embed="side"] .mm-actions .btn.small { font-size: .85em; padding: .15e
 html[data-embed="side"] .dock .btn.small { font-size: .85em; }
 @media (max-width: 700px) {
   .bar { position: static; }
-}
-@media (max-width: 560px) {
-  .bar { padding: .35rem .5rem; gap: .3rem; }
-  .bar .btn { min-height: 2.4rem; min-width: 2.4rem; padding: .1rem .5rem; font-size: .8rem; border-width: 2px; }
-  .bar-links, .tools { flex-wrap: nowrap; gap: .3rem; }
 }
 @media (max-width: 560px) {
   .srow { grid-template-columns: 2.2rem minmax(0, 1fr); grid-template-areas: 'n t' '. b'; }

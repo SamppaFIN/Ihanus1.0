@@ -1,5 +1,5 @@
 /* Silmäys pääsivun kylkeen: pieni paneeli (leveä näyttö: oikealla, kapea: alapalkki), napautus avaa koko setin
-   moottorisivun päälle. Sisältö on index.html (Silmäys) upotettuna (sama origin → lappu ja valinnat ovat samat kaikkialla).
+   pääsivun päälle. Sisältö on silmays.html upotettuna (sama origin → lappu ja valinnat ovat samat kaikkialla).
    Viestit: iframe → sivu {type:'open'|'close'|'round'}, sivu → iframe {type:'mode'|'round'}. */
 (function () {
   'use strict';
@@ -53,7 +53,7 @@
     frame.title = 'Silmäys ja vetolappu';
     const mode = small();
     box.dataset.mode = mode;
-    frame.src = `index.html?embed=${mode}&round=${encodeURIComponent(roundId)}`;
+    frame.src = `silmays.html?embed=${mode}&round=${encodeURIComponent(roundId)}`;
     box.appendChild(frame);
     document.body.appendChild(back);
     document.body.appendChild(box);
@@ -80,6 +80,9 @@
   document.addEventListener('click', (e) => {
     const b = e.target.closest && e.target.closest('[data-sil]');
     if (b) { e.preventDefault(); open(b.dataset.sil); return; }
+    /* yläpalkin "Silmäys" avaa koko setin tässä; ilman JS:ää linkki vie omalle sivulleen */
+    const l = e.target.closest && e.target.closest('a[href^="silmays.html"]');
+    if (l && ready && !e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); open(); }
   });
   wide.addEventListener('change', () => { if (ready && !full) apply(); });
 })();
