@@ -6,6 +6,7 @@ const statusName = { open: 'Avoin', closed: 'Suljettu', played: 'Pelattu' };
 const cur = () => A.data.rounds.find((r) => r.id === A.roundId);
 
 function renderChips(rs) {
+  syncSilmaysLink(A.roundId);
   const el = $('#rounds');
   el.innerHTML = rs.map((r) => `<button class="chip" role="tab" aria-selected="${r.id === A.roundId}" data-id="${esc(r.id)}">${esc(r.label)}<span class="badge ${r.status}">${statusName[r.status]}</span><small>${dateFi(r.date)}</small></button>`).join('');
   el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { A.roundId = b.dataset.id; history.replaceState(null, '', `?round=${encodeURIComponent(A.roundId)}`); render(); }));

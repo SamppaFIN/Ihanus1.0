@@ -290,3 +290,5 @@ table.rank td.opp a { color: inherit; text-decoration-color: var(--accent); text
 table.sum td.num { font-size: 14px; }
 table.sum th:not(:first-child) { text-align: right; }
 .analysis-page { padding-bottom: 24px; }
+
+a.icon-btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
