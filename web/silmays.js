@@ -192,6 +192,7 @@ function chosenSigns(r) {
 
 /* ---------- Vetolappu: muokattava rivilappu (tallentuu selaimeen kierroksittain) ---------- */
 const slipKey = (id) => `ihanus-slip-v1-${id}`;
+const LIB = () => window.IhanusSlip || null;
 
 function loadSlip(r) {
   let saved = null;
@@ -202,7 +203,14 @@ function loadSlip(r) {
     const s0 = saved && saved.s && saved.s[m.n];
     state[m.n] = Array.isArray(s0) ? SG.filter((x) => s0.includes(x)) : (sug ? [sug.signs[i]] : []);
   });
-  S.slip = { id: r.id, state, edited: !!saved, sug: sug ? Object.fromEntries(r.matches.map((m, i) => [m.n, sug.signs[i]])) : {}, sugKind: sug ? sug.kind : null };
+  const sugState = sug ? Object.fromEntries(r.matches.map((m, i) => [m.n, [sug.signs[i]]])) : null;
+  S.slip = { id: r.id, state, edited: !!saved, sug: sug ? Object.fromEntries(r.matches.map((m, i) => [m.n, sug.signs[i]])) : {}, sugKind: sug ? sug.kind : null, sugState };
+  // Moottori selaimessa: tarvitsee potti- ja rivimallin sekä jokaisen ottelun oman arvion ja pelijakauman
+  const lib = LIB();
+  S.env = lib && r.ev && r.matches.every((m) => m.p && m.crowd)
+    ? { p: r.matches.map((m) => m.p), q: r.matches.map((m) => m.crowd), pLow: r.matches.every((m) => m.pLow) ? r.matches.map((m) => m.pLow) : null, cfg: r.ev.cfg, lowFactor: r.ev.lowFactor }
+    : null;
+  S.cache = new Map();
 }
 
 function saveSlip() {
@@ -210,11 +218,15 @@ function saveSlip() {
   try { localStorage.setItem(slipKey(S.slip.id), JSON.stringify({ s: S.slip.state, t: Date.now() })); } catch (_) { /* ei tallennusta */ }
 }
 
-function toggleSign(n, sg) {
-  const cur = S.slip.state[n] || [];
-  S.slip.state[n] = cur.includes(sg) ? cur.filter((x) => x !== sg) : SG.filter((x) => cur.includes(x) || x === sg);
+function setSigns(n, signs) {
+  S.slip.state[n] = SG.filter((x) => signs.includes(x));
   saveSlip();
   applySlip();
+}
+
+function toggleSign(n, sg) {
+  const cur = S.slip.state[n] || [];
+  setSigns(n, cur.includes(sg) ? cur.filter((x) => x !== sg) : [...cur, sg]);
 }
 
 function resetSlip(mode) {
@@ -229,14 +241,87 @@ function resetSlip(mode) {
   applySlip();
 }
 
-/** Rivien määrä (systeemi = tulo), hinta ja kaikki-oikein-todennäköisyys oman arvion mukaan */
-function slipStats(r) {
-  const missing = r.matches.filter((m) => !(S.slip.state[m.n] || []).length).map((m) => m.n);
-  const rows = missing.length ? 0 : r.matches.reduce((a, m) => a * S.slip.state[m.n].length, 1);
-  const price = r.rowPriceEur || 0;
-  let prob = null;
-  if (!missing.length && r.matches.every((m) => m.p)) prob = r.matches.reduce((a, m) => a * S.slip.state[m.n].reduce((t, sg) => t + m.p[SG.indexOf(sg)], 0), 1);
-  return { missing, rows, cost: rows * price, price, prob, filled: r.matches.length - missing.length };
+/* ---------- Tunnusluvut ---------- */
+const eur = (x) => `${nf(Math.abs(x) >= 1000 ? 0 : 2).format(x)}\u00a0€`;
+const pctTxt = (x) => `${nf(0).format(Math.round(x * 100))} %`;
+const timesTxt = (x) => `×${nf(1).format(x)}`;
+const probTxt = (p) => (p >= 0.05 ? `${nf(1).format(p * 100)} %` : p > 0 ? `1 / ${nf(0).format(Math.round(1 / p))}` : '0');
+const sgnEur = (x) => `${x > 0 ? '+' : x < 0 ? '−' : ''}${eur(Math.abs(x))}`;
+
+/** Perusluvut: puuttuvat valinnat, rivit (tulo), hinta */
+function slipBasics(r, state) {
+  const missing = r.matches.filter((m) => !(state[m.n] || []).length).map((m) => m.n);
+  const rows = missing.length ? 0 : r.matches.reduce((a, m) => a * state[m.n].length, 1);
+  return { missing, rows, cost: rows * (r.rowPriceEur || 0), filled: r.matches.length - missing.length };
+}
+
+/** Tarkat tunnusluvut moottorilla (muistissa välimuistissa); null jos ei laskettavissa */
+function statsFor(r, state) {
+  const lib = LIB();
+  if (!lib || !S.env) return null;
+  const sel = r.matches.map((m) => state[m.n] || []);
+  const key = sel.map((a) => a.join('')).join('|');
+  if (S.cache.has(key)) return S.cache.get(key);
+  let st = null;
+  try { st = lib.slipStats(lib.toSelection(sel), S.env); } catch (_) { st = null; }
+  S.cache.set(key, st);
+  return st;
+}
+
+/** P(lapussa vähintään n−k ottelua oikein), k = 0..3: ottelun osumatodennäköisyys on valittujen merkkien oman arvion summa (Poisson-binomijakauma) */
+function hitDist(r, state) {
+  if (!r.matches.every((m) => m.p)) return null;
+  let d = [1];
+  r.matches.forEach((m) => {
+    const h = (state[m.n] || []).reduce((a, sg) => a + m.p[SG.indexOf(sg)], 0);
+    const nx = new Array(d.length + 1).fill(0);
+    d.forEach((v, j) => { nx[j] += v * (1 - h); nx[j + 1] += v * h; });
+    d = nx;
+  });
+  const n = r.matches.length;
+  return [0, 1, 2, 3].map((k) => d.slice(n - k).reduce((a, v) => a + v, 0));
+}
+
+function tile(label, value, sub, cls) {
+  return `<div class="tl${cls ? ' ' + cls : ''}"><span class="tl-k">${label}</span><span class="tl-v">${value}</span>${sub ? `<span class="tl-s">${sub}</span>` : ''}</div>`;
+}
+
+function statsHtml(r) {
+  const b = slipBasics(r, S.slip.state);
+  if (b.missing.length) return `<div class="tiles"><div class="tl wide warnbox">Valinta puuttuu otteluista: <b class="bad">${b.missing.join(', ')}</b> (${b.filled}/${r.matches.length} valittu)</div></div>`;
+  const out = [tile('Rivejä', nf(0).format(b.rows), `hinta ${eur(b.cost)}`)];
+  const st = statsFor(r, S.slip.state);
+  if (!S.env) {
+    // Odotettua voittoa lasketaan vain 13 ottelun Vakiolle; osumatodennäköisyydet saa silti kaikille peleille
+    const n = r.matches.length;
+    const dist = hitDist(r, S.slip.state);
+    out.push(tile('Odotettu voitto', '–', n === 13 ? 'ei laskettavissa (pelijakauma puuttuu)' : `lasketaan vain 13 ottelun Vakiolle (tässä ${n})`));
+    if (dist) {
+      out.push(tile(`${n} oikein`, probTxt(dist[0]), 'todennäköisyys'));
+      for (let k = 1; k <= 3; k++) out.push(tile(`Vähintään ${n - k}`, probTxt(dist[k]), ''));
+    }
+  } else if (!st) {
+    out.push(tile('Tunnusluvut', '–', `Järjestelmä on liian iso tarkkaan laskentaan (yli ${nf(0).format(LIB().MAX_EVAL_ROWS)} riviä).`, 'wide'));
+  } else {
+    const lowEv = st.roiLow != null ? st.roiLow * st.costEur : null;
+    out.push(tile('Odotettu voitto', eur(st.evEur), lowEv != null ? `varovasti ${eur(lowEv)}` : ''));
+    out.push(tile('Palautus / panos', pctTxt(st.roi), st.roiLow != null ? `varovasti ${pctTxt(st.roiLow)}` : ''));
+    out.push(tile('Arvokerroin', timesTxt(st.valueMultiple), st.valueMultipleLow != null ? `varovasti ${timesTxt(st.valueMultipleLow)} · keskirivi ×1,0` : 'keskirivi ×1,0'));
+    out.push(tile('13 oikein', probTxt(st.pAtLeast[0]), 'todennäköisyys'));
+    out.push(tile('Vähintään 12', probTxt(st.pAtLeast[1]), ''));
+    out.push(tile('Vähintään 11', probTxt(st.pAtLeast[2]), ''));
+    out.push(tile('Vähintään 10', probTxt(st.pAtLeast[3]), ''));
+    // vertailu ehdotettuun riviin
+    if (S.slip.edited && S.slip.sugState) {
+      const bs = statsFor(r, S.slip.sugState);
+      const bb = slipBasics(r, S.slip.sugState);
+      if (bs && (bb.rows !== b.rows || Math.abs(bs.evEur - st.evEur) > 1e-9)) {
+        const d = st.evEur - bs.evEur;
+        out.push(tile('Ehdotukseen verrattuna', `<span class="${d >= 0 ? 'up' : 'down'}">${sgnEur(d)}</span>`, `odotettu voitto · hinta ${sgnEur(b.cost - bb.cost)}`, 'wide'));
+      }
+    }
+  }
+  return `<div class="tiles">${out.join('')}</div>`;
 }
 
 const signsText = (n) => ((S.slip.state[n] || []).join('') || '–');
@@ -244,6 +329,17 @@ const signsText = (n) => ((S.slip.state[n] || []).join('') || '–');
 function pickBtns(m) {
   return SG.map((sg) => `<button type="button" class="pkb" data-pick="${m.n}:${sg}" aria-pressed="false" aria-label="Ottelu ${m.n}, ${esc(SIGN_WORD[sg])}"><span>${sg}</span></button>`).join('');
 }
+
+/** Minimapin pieni nappi: merkki + oma arvio prosentteina; tähti = pelaajat aliarvostavat tätä merkkiä */
+function miniBtns(m) {
+  return SG.map((sg, i) => {
+    const pp = m.p ? pct(m.p[i]) : '';
+    const val = m.ratio && m.ratio[i] >= 1.15;
+    return `<button type="button" class="mpk${val ? ' val' : ''}" data-pick="${m.n}:${sg}" aria-pressed="false" aria-label="Ottelu ${m.n}, ${esc(SIGN_WORD[sg])}${pp ? `, oma arvio ${pp} prosenttia` : ''}${val ? ', pelaajat aliarvostavat' : ''}"><b>${sg}</b><small>${pp}${val ? '★' : ''}</small></button>`;
+  }).join('');
+}
+
+const ACTIONS = `<button type="button" class="btn small" data-act="reset">Ehdotus</button><button type="button" class="btn small" data-act="clear">Tyhjennä</button><button type="button" class="btn small" data-act="add" title="Lisää se merkki, joka kasvattaa odotettua voittoa eniten per lisäeuro">+ Paras merkki</button><button type="button" class="btn small" data-act="rem" title="Poista se merkki, joka menettää vähiten odotettua voittoa per säästetty euro">− Heikoin merkki</button><button type="button" class="btn small" data-act="copy">Kopioi</button><span class="slip-msg" role="status"></span>`;
 
 function renderSlip(r) {
   const el = $('#slip');
@@ -254,34 +350,57 @@ function renderSlip(r) {
   const sugNote = S.slip.sugKind === 'row'
     ? 'Lähtötilanne on ehdotettu rivi: se on valittu niin, että jos se osuu, voitto jaetaan mahdollisimman harvan kanssa.'
     : S.slip.sugKind === 'prob' ? 'Lähtötilanne on kunkin ottelun todennäköisin merkki (rivisuositusta ei ole laskettu).' : 'Rivisuositusta ei ole: valitse merkit itse.';
-  el.innerHTML = `<h2 id="h-slip">Vetolappu</h2>
-    <p class="slip-sum" id="slip-sum" role="status"></p>
-    <div class="slip-actions noprint"><button type="button" class="btn small" id="slip-reset">Palauta ehdotus</button><button type="button" class="btn small" id="slip-clear">Tyhjennä</button><button type="button" class="btn small" id="slip-copy">Kopioi lappu</button><span id="slip-msg" class="slip-msg" role="status"></span></div>
+  el.innerHTML = `<h2 id="h-slip">Vetolappu <span class="state noprint" id="slip-state"></span></h2>
+    <div class="stats-slot"></div>
+    <div class="slip-actions noprint">${ACTIONS}</div>
     <ol class="slip">${rows}</ol>
-    <p class="legend noprint">Napauta merkkiä valitaksesi tai poistaaksesi sen. Useampi merkki samassa ottelussa on systeemi: rivien määrä ja hinta kasvavat. Piste <span class="dotkey">•</span> on ehdotettu merkki. ${esc(sugNote)} Lappu tallentuu tähän selaimeen.</p>`;
-  $('#slip-reset').addEventListener('click', () => { resetSlip('suggest'); flash('Ehdotus palautettu'); });
-  $('#slip-clear').addEventListener('click', () => { resetSlip('clear'); flash('Lappu tyhjennetty'); });
-  $('#slip-copy').addEventListener('click', copySlip);
+    <p class="legend noprint">Napauta merkkiä valitaksesi tai poistaaksesi sen. Useampi merkki samassa ottelussa on systeemi: rivien määrä ja hinta kasvavat, luvut päivittyvät heti. Piste <span class="dotkey">•</span> on ehdotettu merkki. ${esc(sugNote)} Lappu tallentuu tähän selaimeen.</p>
+    <details class="why noprint"><summary>Mitä luvut tarkoittavat</summary><ul>
+      <li><b>Odotettu voitto</b>: keskimäärin kuinka paljon tämä lappu voittaa euroina, kun otetaan huomioon sekä osumatodennäköisyys että se, kuinka monen kanssa potti jaetaan. <b>Palautus / panos</b> on sama jaettuna hinnalla (100 % = panos tulee keskimäärin takaisin). <b>Varovasti</b> = luottamus omaan arvioon puolitettu ja muita pelaajia 1,5 kertaa enemmän.</li>
+      <li><b>Arvokerroin</b>: lapun rivin odotettu voitto suhteessa keskimääräiseen riviin (×1,0).</li>
+      <li><b>13 / 12 / 11 / 10 oikein</b>: todennäköisyys, että jokin lapun rivi osuu vähintään näin monta ottelua oikein. Muodossa 1 / N = keskimäärin kerran N:stä.</li>
+      <li>Luvut ovat arvioita eivätkä takaa voittoa. Voittoluokkien jako-osuudet ja potit ovat oletuksia (katso README).</li></ul></details>`;
 
-  // alareunan pikalappu
-  $('#dock').innerHTML = `<div class="dock-top"><span id="dock-sum"></span><a class="btn small" href="#slip" aria-label="Muokkaa vetolappua">Muokkaa ↑</a></div>
-    <div class="dock-cells" id="dock-cells">${r.matches.map((m) => `<a class="dc" href="#ottelu-${m.n}" data-dc="${m.n}" aria-label="Ottelu ${m.n}"><span class="dn">${m.n}</span><span class="ds" data-mini="${m.n}"></span></a>`).join('')}</div>`;
+  // Minimap (alareunassa / reunapalkissa): pienoislappu, tunnusluvut ja pikatyökalut
+  $('#dock').innerHTML = `<div class="dock-head"><button type="button" class="btn small dock-toggle" id="dock-toggle" aria-expanded="false" aria-controls="dock-body">Lappu ▲</button><span class="dock-title">Vetolappu</span><span id="dock-sum" class="dock-sum"></span></div>
+    <div class="dock-cells" id="dock-cells">${r.matches.map((m) => `<a class="dc" href="#ottelu-${m.n}" data-dc="${m.n}" aria-label="Ottelu ${m.n}"><span class="dn">${m.n}</span><span class="ds" data-mini="${m.n}"></span></a>`).join('')}</div>
+    <div class="dock-body" id="dock-body">
+      <div class="mm-rows">${r.matches.map((m) => {
+        const x = insOf(r, m);
+        return `<div class="mr" data-dc="${m.n}"><a class="mn" href="#ottelu-${m.n}" aria-label="Siirry otteluun ${m.n}">${m.n}</a><a class="mt" href="#ottelu-${m.n}">${esc(nameOf(m, x, 'home'))} – ${esc(nameOf(m, x, 'away'))}</a><span class="mb" role="group" aria-label="Ottelun ${m.n} merkit">${miniBtns(m)}</span></div>`;
+      }).join('')}</div>
+      <p class="mm-key">Pienet luvut: oma arvio %. ★ = pelaajat aliarvostavat.</p>
+      <div class="stats-slot compact"></div>
+      <div class="slip-actions mm-actions">${ACTIONS}</div>
+    </div>`;
+  $('#dock-toggle').addEventListener('click', () => setDock(!$('#dock').classList.contains('open')));
+  let open = false;
+  try { open = localStorage.getItem('ihanus-dock-open') === '1'; } catch (_) { /* ohitetaan */ }
+  setDock(open);
+}
+
+function setDock(open) {
+  const d = $('#dock');
+  d.classList.toggle('open', open);
+  const t = $('#dock-toggle');
+  if (t) { t.setAttribute('aria-expanded', String(open)); t.textContent = open ? 'Sulje ▼' : 'Lappu ▲'; }
+  document.body.classList.toggle('dock-open', open);
+  try { localStorage.setItem('ihanus-dock-open', open ? '1' : '0'); } catch (_) { /* ohitetaan */ }
 }
 
 function flash(msg) {
-  const el = $('#slip-msg');
-  if (!el) return;
-  el.textContent = msg;
+  document.querySelectorAll('.slip-msg').forEach((el) => { el.textContent = msg; });
   clearTimeout(flash.t);
-  flash.t = setTimeout(() => { el.textContent = ''; }, 2500);
+  flash.t = setTimeout(() => document.querySelectorAll('.slip-msg').forEach((el) => { el.textContent = ''; }), 3500);
 }
 
 function copySlip() {
   const r = cur();
-  const st = slipStats(r);
+  const b = slipBasics(r, S.slip.state);
+  const st = statsFor(r, S.slip.state);
   const lines = [`${r.label}${r.closesAt ? ` – sulkeutuu ${whenFi(r.closesAt)}` : ''}`];
   r.matches.forEach((m) => { const x = insOf(r, m); lines.push(`${m.n}. ${nameOf(m, x, 'home')} – ${nameOf(m, x, 'away')}: ${signsText(m.n)}`); });
-  lines.push(st.rows ? `Rivejä ${st.rows}, hinta ${nf(2).format(st.cost)} €` : `Valinta puuttuu otteluista: ${st.missing.join(', ')}`);
+  lines.push(b.rows ? `Rivejä ${b.rows}, hinta ${nf(2).format(b.cost)} €${st ? `, odotettu voitto ${eur(st.evEur)}, palautus ${pctTxt(st.roi)}` : ''}` : `Valinta puuttuu otteluista: ${b.missing.join(', ')}`);
   const text = lines.join('\n');
   const done = () => flash('Lappu kopioitu leikepöydälle');
   const fallback = () => {
@@ -292,6 +411,26 @@ function copySlip() {
     ta.remove();
   };
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+}
+
+function act(name) {
+  const r = cur();
+  const lib = LIB();
+  if (name === 'reset') { resetSlip('suggest'); flash('Ehdotus palautettu'); return; }
+  if (name === 'clear') { resetSlip('clear'); flash('Lappu tyhjennetty'); return; }
+  if (name === 'copy') { copySlip(); return; }
+  if (!S.env || !lib) { flash('Tälle kierrokselle ei voi laskea odotusarvoa, joten pikanappi ei ole käytössä'); return; }
+  const b = slipBasics(r, S.slip.state);
+  if (b.missing.length) { flash(`Valitse ensin merkki otteluihin: ${b.missing.join(', ')}`); return; }
+  const sel = lib.toSelection(r.matches.map((m) => S.slip.state[m.n]));
+  const mv = name === 'add' ? lib.bestAdd(sel, S.env) : lib.worstRemove(sel, S.env);
+  if (!mv) { flash(name === 'add' ? 'Ei enää lisättävää' : 'Ei poistettavaa: jokaisessa ottelussa on jo vain yksi merkki'); return; }
+  const m = r.matches[mv.match];
+  const sg = SG[mv.sign];
+  const cur0 = S.slip.state[m.n];
+  setSigns(m.n, name === 'add' ? [...cur0, sg] : cur0.filter((x) => x !== sg));
+  const x = insOf(r, m);
+  flash(`${name === 'add' ? 'Lisättiin' : 'Poistettiin'} ${sg} ottelussa ${m.n} (${nameOf(m, x, 'home')} – ${nameOf(m, x, 'away')})`);
 }
 
 /** Päivitä kaikki lappuun liittyvä näkymä paikallaan (ei uudelleenpiirtoa → vierityskohta ja kohdistus säilyvät) */
@@ -307,14 +446,14 @@ function applySlip() {
     e.classList.toggle('picked', (S.slip.state[n] || []).includes(sg));
   });
   document.querySelectorAll('[data-mini]').forEach((e) => { e.textContent = signsText(e.dataset.mini); e.classList.toggle('none', !(S.slip.state[e.dataset.mini] || []).length); });
-  const st = slipStats(r);
-  const money = st.rows ? `${nf(2).format(st.cost)} €` : '–';
-  const odds = st.prob ? ` · kaikki oikein oman arvion mukaan noin 1 / ${nf(0).format(Math.round(1 / st.prob))}` : '';
-  const warn = st.missing.length ? `Valinta puuttuu otteluista: <b class="bad">${st.missing.join(', ')}</b>` : `<b>${nf(0).format(st.rows)}</b> ${st.rows === 1 ? 'rivi' : 'riviä'} · hinta <b>${money}</b>${r.rowPriceEstimated ? ' (rivihinta arvio)' : ''}${odds}`;
-  const ss = $('#slip-sum');
-  if (ss) ss.innerHTML = `${warn}<span class="state-wrap noprint"> · <span class="state">${S.slip.edited ? 'Muokattu' : 'Ehdotettu rivi'}</span></span>`;
+  const html = statsHtml(r);
+  document.querySelectorAll('.stats-slot').forEach((el) => { el.innerHTML = html; });
+  const b = slipBasics(r, S.slip.state);
+  const st = statsFor(r, S.slip.state);
   const ds = $('#dock-sum');
-  if (ds) ds.innerHTML = st.missing.length ? `Lappu: <b class="bad">${st.filled}/${r.matches.length}</b> valittu` : `Lappu: <b>${nf(0).format(st.rows)}</b> ${st.rows === 1 ? 'rivi' : 'riviä'} · <b>${money}</b>`;
+  if (ds) ds.innerHTML = b.missing.length ? `<b class="bad">${b.filled}/${r.matches.length}</b> valittu` : `<b>${nf(0).format(b.rows)}</b> ${b.rows === 1 ? 'rivi' : 'riviä'} · <b>${eur(b.cost)}</b>${st ? ` · odotus <b>${eur(st.evEur)}</b>` : ''}`;
+  const state = $('#slip-state');
+  if (state) state.textContent = S.slip.edited ? 'Muokattu' : 'Ehdotettu rivi';
 }
 
 /** Pikalapussa korostetaan ottelu joka on parhaillaan ruudulla */
@@ -326,7 +465,13 @@ function watchHere() {
     es.forEach((e) => {
       if (!e.isIntersecting) return;
       const n = e.target.id.replace('ottelu-', '');
-      document.querySelectorAll('.dc.here').forEach((x) => x.classList.remove('here'));
+      document.querySelectorAll('.dc.here, .mr.here').forEach((x) => x.classList.remove('here'));
+      const row = document.querySelector(`.mr[data-dc="${n}"]`);
+      if (row) {
+        row.classList.add('here');
+        const rb = row.parentElement;
+        if (rb && rb.scrollHeight > rb.clientHeight + 2) rb.scrollTop = Math.max(0, row.offsetTop - rb.clientHeight / 2 + row.offsetHeight / 2);
+      }
       const c = document.querySelector(`.dc[data-dc="${n}"]`);
       if (c) {
         c.classList.add('here');
@@ -365,7 +510,6 @@ function renderFresh(r) {
 }
 
 function renderOverview(r) {
-  const ch = chosenSigns(r);
   const rows = r.matches.map((m, i) => {
     const x = insOf(r, m);
     const best = m.p ? argmax(m.p) : -1;
@@ -444,9 +588,10 @@ function initSize() {
 }
 
 document.addEventListener('click', (e) => {
-  const b = e.target.closest && e.target.closest('[data-pick]');
-  if (!b) return;
-  const [n, sg] = b.dataset.pick.split(':');
+  const t = e.target.closest && e.target.closest('[data-pick],[data-act]');
+  if (!t) return;
+  if (t.dataset.act) { act(t.dataset.act); return; }
+  const [n, sg] = t.dataset.pick.split(':');
   toggleSign(n, sg);
 });
 

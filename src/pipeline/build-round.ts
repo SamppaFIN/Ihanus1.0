@@ -4,7 +4,7 @@
 import { devig } from '../engine/prob.js';
 import { DEFAULT_FUSE, fuse, type Fused, type FuseConfig } from '../engine/prob.js';
 import { sheetProbs, type TeamSheet } from '../engine/sheet.js';
-import { DEFAULT_PRIZE_MODEL, evConfigFor, type PrizeModel } from '../engine/prize.js';
+import { DEFAULT_PRIZE_MODEL, evConfigFor, type EvConfig, type PrizeModel } from '../engine/prize.js';
 import { evaluate, expectedOtherWinners, hitCounts } from '../engine/ev.js';
 import { describeSelection, optimize } from '../engine/optimize.js';
 import { explainMatch, type MatchExplain } from './explain.js';
@@ -39,6 +39,8 @@ export interface MatchView {
   model: Triple | null;
   p: Triple | null;
   basis: Fused['basis'] | null;
+  /** Varovainen arvio (luottamus omaan arvioon puolitettu); vain jos rivipolku on laskettu */
+  pLow: Triple | null;
   /** p / crowd per merkki: >1 = oma arvio pitää merkkiä aliarvostettuna */
   ratio: Triple | null;
   result: Sign | null;
@@ -63,6 +65,14 @@ export interface StepView {
   /** Vain jos voitonjako tiedossa: Σ osumat × euroa per voittava rivi */
   payoutEur?: number | null;
 }
+
+/** Selaimen vetolapun laskentaan: sama potti- ja rivimalli kuin rivipolussa */
+export interface RoundEv {
+  cfg: EvConfig;
+  /** Muiden rivien määrän kerroin varovaisessa arviossa */
+  lowFactor: number;
+}
+export const LOW_OTHER_ROWS_FACTOR = 1.5;
 
 export type RoundStatus = 'open' | 'closed' | 'played';
 
@@ -90,6 +100,8 @@ export interface RoundView {
   /** Miksi polkua ei ole laskettu, jos ei ole */
   noPathReason: string | null;
   matches: MatchView[];
+  /** null kun potteja ei voi arvioida (ei 13 ottelua, ei vaihtoa tai ei pelijakaumaa) */
+  ev: RoundEv | null;
   path: StepView[];
   prizes: Coupon['prizes'] | null;
   calibration: {
@@ -135,6 +147,7 @@ export function buildRound(c: Coupon, sheet: SheetFile | null, odds: OddsFile | 
       model: m.model ?? null,
       p: f?.p ?? null,
       basis: f?.basis ?? null,
+      pLow: null as Triple | null,
       ratio: f && m.crowd ? (f.p.map((x, i) => x / m.crowd![i]!) as Triple) : null,
       result: m.result ?? null,
       facts: m.facts,
@@ -173,6 +186,7 @@ export function buildRound(c: Coupon, sheet: SheetFile | null, odds: OddsFile | 
     hasEdge,
     noPathReason: null,
     matches: views,
+    ev: null,
     path: [],
     prizes: c.prizes ?? null,
     calibration: null,
@@ -217,7 +231,9 @@ export function buildRound(c: Coupon, sheet: SheetFile | null, odds: OddsFile | 
   const steps = optimize(p, q, cfg, { maxCostEur: opts.budgetEur });
   // Varovainen arvio: luottamus omaan arvioon puolitettu ja muiden rivien määrä ×1,5 (pelaajat klusteroituvat samoille riveille)
   const pLow = matches.map((m) => fuse(m, fuseCfg, 0.5).p);
-  const cfgLow = { ...cfg, otherRows: cfg.otherRows * 1.5 };
+  const cfgLow = { ...cfg, otherRows: cfg.otherRows * LOW_OTHER_ROWS_FACTOR };
+  base.ev = { cfg, lowFactor: LOW_OTHER_ROWS_FACTOR };
+  views.forEach((v, i) => { v.pLow = pLow[i]!; });
   const resultIdx = status === 'played' ? c.matches.map((m) => SIGN_IDX[m.result!]) : null;
   base.path = steps.map((s) => {
     const low = evaluate(s.selection, pLow, q, cfgLow);

@@ -11,6 +11,7 @@
     "refresh": "tsx src/tools/refresh.ts",
     "make:sheet": "tsx src/tools/make-sheet.ts",
     "build:data": "tsx src/tools/build-data.ts",
+    "build:web": "tsx src/tools/build-web.ts",
     "backtest": "tsx src/tools/backtest.ts",
     "serve": "tsx src/tools/serve.ts",
     "typecheck": "tsc --noEmit",
@@ -18,6 +19,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
+    "esbuild": "^0.28.2",
     "playwright": "^1.52.0",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0",
