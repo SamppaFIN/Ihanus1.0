@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:21:44.842Z",
+ "generatedAt": "2026-12-04T00:22:50.243Z",
  "today": "2026-12-04",
  "budgetEur": 40,
  "assumptions": {
@@ -128,7 +128,7 @@
    "date": "2026-12-06",
    "closesAt": "2026-12-06T16:13:00.000Z",
    "status": "open",
-   "turnoverEur": 2158,
+   "turnoverEur": 2170,
    "turnoverEstimated": false,
    "guaranteeEur": 50000,
    "bonusPoolEur": null,
@@ -564,17 +564,17 @@
      "home": "At. Madrid",
      "away": "Betis",
      "crowd": [
-      0.7071,
-      0.202,
-      0.0909
+      0.7,
+      0.2,
+      0.1
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.7071,
-      0.202,
-      0.0909
+      0.7,
+      0.2,
+      0.1
      ],
      "basis": "crowd",
      "ratio": [
@@ -587,7 +587,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 71 %, tasapeli 20 %, vierasvoitto 9 %.",
+       "Pelaajat veikkaavat: kotivoitto 70 %, tasapeli 20 %, vierasvoitto 10 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -608,17 +608,17 @@
      "home": "SV Elversbe",
      "away": "VfB Stuttga",
      "crowd": [
-      0.12,
-      0.22,
-      0.66
+      0.1188,
+      0.2178,
+      0.6634
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.12,
-      0.22,
-      0.66
+      0.1188,
+      0.2178,
+      0.6634
      ],
      "basis": "crowd",
      "ratio": [
@@ -871,9 +871,9 @@
      "home": "Estoril",
      "away": "V. Guimarae",
      "crowd": [
-      0.32,
-      0.26,
-      0.42
+      0.3267,
+      0.2574,
+      0.4158
      ],
      "crowdEstimated": false,
      "market": [
@@ -883,24 +883,24 @@
      ],
      "model": null,
      "p": [
-      0.2848083359042407,
-      0.2614626750148642,
-      0.4537289890808951
+      0.2857494626595718,
+      0.26111861407102194,
+      0.45313192326940627
      ],
      "basis": "market",
      "ratio": [
-      0.8900260497007522,
-      1.0056256731340931,
-      1.0803071168592742
+      0.8746540026310737,
+      1.0144468301127503,
+      1.0897833652462874
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat ja meidän arvio ovat samaa mieltä",
       "tone": "neutral",
       "lines": [
-       "Meidän arvio: kotivoitto 28 %, tasapeli 26 %, vierasvoitto 45 %. Todennäköisin tulos on vierasvoitto, noin 5 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 29 %, tasapeli 26 %, vierasvoitto 45 %. Todennäköisin tulos on vierasvoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Estoril - Vitoria Guimaraes). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 32 %, tasapeli 26 %, vierasvoitto 42 %.",
+       "Pelaajat veikkaavat: kotivoitto 33 %, tasapeli 26 %, vierasvoitto 42 %.",
        "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -927,7 +927,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 28 %, pelaajista 32 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 29 %, pelaajista 33 % veikkaa tätä"
         },
         {
          "sign": "X",
@@ -961,9 +961,9 @@
      "home": "FC Famalica",
      "away": "Acade.Viseu",
      "crowd": [
-      0.51,
-      0.34,
-      0.15
+      0.5051,
+      0.3434,
+      0.1515
      ],
      "crowdEstimated": false,
      "market": [
@@ -973,15 +973,15 @@
      ],
      "model": null,
      "p": [
-      0.4825480288111882,
-      0.28812349764276746,
-      0.2293284735460444
+      0.48181378915700834,
+      0.2885323311365973,
+      0.22965387970639428
      ],
      "basis": "market",
      "ratio": [
-      0.9461726055121337,
-      0.8474220518904925,
-      1.5288564903069628
+      0.9538978205444631,
+      0.8402222805375578,
+      1.5158671927814804
      ],
      "result": null,
      "explain": {
@@ -1153,7 +1153,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-04T00:09:11.994Z",
    "freshness": {
-    "crowd": "2026-12-04T00:09:01.014Z",
+    "crowd": "2026-12-04T00:22:44.980Z",
     "odds": "2026-12-04T00:09:11.994Z",
     "tables": "2026-12-04T00:17:04.823Z",
     "absences": "2026-12-04T00:17:04.823Z",
@@ -6809,7 +6809,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-04T00:09:11.974Z",
    "freshness": {
-    "crowd": "2026-12-04T00:09:01.013Z",
+    "crowd": "2026-12-04T00:22:44.979Z",
     "odds": "2026-12-04T00:09:11.974Z",
     "tables": "2026-12-04T00:15:51.605Z",
     "absences": "2026-12-04T00:15:51.605Z",
@@ -11461,7 +11461,7 @@
    "calibration": null,
    "oddsFetchedAt": null,
    "freshness": {
-    "crowd": "2026-12-04T00:09:01.016Z",
+    "crowd": "2026-12-04T00:22:44.982Z",
     "odds": null,
     "tables": "2026-12-04T00:15:42.632Z",
     "absences": null,
@@ -16295,18 +16295,18 @@
    "date": "2026-12-05",
    "closesAt": "2026-12-05T14:58:00.000Z",
    "status": "open",
-   "turnoverEur": 108306,
+   "turnoverEur": 108310,
    "turnoverEstimated": false,
    "guaranteeEur": null,
    "bonusPoolEur": 300000,
    "rowPriceEur": 0.25,
    "rowPriceEstimated": false,
-   "avgRowEv": 0.16250000000000003,
+   "avgRowEv": 0.1625,
    "pools": [
     300000,
-    11263.824000000002,
-    7743.879000000001,
-    11967.813000000002
+    11264.24,
+    7744.165,
+    11968.255000000001
    ],
    "source": "Yle Teksti-TV 479 (pelijakauma 22.05)",
    "note": null,
@@ -17704,17 +17704,17 @@
     {
      "rows": 1,
      "costEur": 0.25,
-     "evEur": 1.182951560436037,
-     "roi": 4.731806241744148,
-     "valueMultiple": 7.279701910375611,
+     "evEur": 1.182921100970326,
+     "roi": 4.731684403881304,
+     "valueMultiple": 7.279514467509698,
      "pAtLeast": [
       0.000009613886477113604,
       0.00021465008062765187,
       0.002132699964284128,
       0.012639125600749087
      ],
-     "valueMultipleLow": 4.029388751798614,
-     "roiLow": 2.6191026886691,
+     "valueMultipleLow": 4.029266506501255,
+     "roiLow": 2.619023229225816,
      "selection": [
       "1",
       "2",
@@ -17735,17 +17735,17 @@
     {
      "rows": 2,
      "costEur": 0.5,
-     "evEur": 2.3647309556973957,
-     "roi": 4.729461911394791,
-     "valueMultiple": 7.2760952482996775,
+     "evEur": 2.364677003594234,
+     "roi": 4.729354007188468,
+     "valueMultiple": 7.275929241828413,
      "pAtLeast": [
       0.000016751961375947786,
       0.00035735327498111305,
       0.00336625979389926,
       0.01879277192420967
      ],
-     "valueMultipleLow": 4.019189822270037,
-     "roiLow": 2.6124733844755244,
+     "valueMultipleLow": 4.019077421637836,
+     "roiLow": 2.6124003240645934,
      "selection": [
       "1",
       "2",
@@ -17769,17 +17769,17 @@
     {
      "rows": 4,
      "costEur": 1,
-     "evEur": 4.563325553717729,
-     "roi": 4.563325553717729,
-     "valueMultiple": 7.020500851873428,
+     "evEur": 4.563233924541559,
+     "roi": 4.563233924541559,
+     "valueMultiple": 7.020359883910091,
      "pAtLeast": [
       0.000028687319726511642,
       0.000583672356027791,
       0.0051999837610791026,
       0.027271656381491555
      ],
-     "valueMultipleLow": 3.9093564083161314,
-     "roiLow": 2.541081665405486,
+     "valueMultipleLow": 3.909257112265121,
+     "roiLow": 2.541017122972329,
      "selection": [
       "1",
       "2",
@@ -17803,17 +17803,17 @@
     {
      "rows": 8,
      "costEur": 2,
-     "evEur": 8.782492914174894,
-     "roi": 4.391246457087447,
-     "valueMultiple": 6.755763780134532,
+     "evEur": 8.782289798783603,
+     "roi": 4.391144899391802,
+     "valueMultiple": 6.755607537525848,
      "pAtLeast": [
       0.0000674450886041143,
       0.0011209773654340621,
       0.008490851407671597,
       0.039048079416623256
      ],
-     "valueMultipleLow": 3.857577264318529,
-     "roiLow": 2.5074252218070443,
+     "valueMultipleLow": 3.857469961574334,
+     "roiLow": 2.507355475023317,
      "selection": [
       "1",
       "2",
@@ -17837,17 +17837,17 @@
     {
      "rows": 12,
      "costEur": 3,
-     "evEur": 12.805838319518301,
-     "roi": 4.268612773172767,
-     "valueMultiple": 6.567096574111948,
+     "evEur": 12.80556347629607,
+     "roi": 4.268521158765357,
+     "valueMultiple": 6.56695562886978,
      "pAtLeast": [
       0.00009038949886317822,
       0.0014715771097299484,
       0.010878765969667617,
       0.04863110907556383
      ],
-     "valueMultipleLow": 3.781405908219566,
-     "roiLow": 2.4579138403427185,
+     "valueMultipleLow": 3.7813062716277916,
+     "roiLow": 2.4578490765580647,
      "selection": [
       "1",
       "2",
@@ -17871,17 +17871,17 @@
     {
      "rows": 18,
      "costEur": 4.5,
-     "evEur": 18.735723462988897,
-     "roi": 4.163494102886421,
-     "valueMultiple": 6.405375542902185,
+     "evEur": 18.735258496671676,
+     "roi": 4.16339077703815,
+     "valueMultiple": 6.405216580058692,
      "pAtLeast": [
       0.0002492433148697356,
       0.003619751291348518,
       0.023636024241937514,
       0.09255838665942698
      ],
-     "valueMultipleLow": 3.747624247649753,
-     "roiLow": 2.43595576097234,
+     "valueMultipleLow": 3.747518219956893,
+     "roiLow": 2.4358868429719807,
      "selection": [
       "1",
       "2",
@@ -17905,17 +17905,17 @@
     {
      "rows": 36,
      "costEur": 9,
-     "evEur": 36.1518236169561,
-     "roi": 4.0168692907729,
-     "valueMultiple": 6.179798908881383,
+     "evEur": 36.15101820749524,
+     "roi": 4.016779800832804,
+     "valueMultiple": 6.179661232050468,
      "pAtLeast": [
       0.00038895484737453795,
       0.005351525996274112,
       0.03290324710096109,
       0.1207425718455858
      ],
-     "valueMultipleLow": 3.6028973769688277,
-     "roiLow": 2.3418832950297386,
+     "valueMultipleLow": 3.6028040921790323,
+     "roiLow": 2.341822659916371,
      "selection": [
       "1",
       "2",
@@ -17939,17 +17939,17 @@
     {
      "rows": 54,
      "costEur": 13.5,
-     "evEur": 53.31692222879786,
-     "roi": 3.949401646577619,
-     "valueMultiple": 6.076002533196336,
+     "evEur": 53.31577677040943,
+     "roi": 3.949316797808106,
+     "valueMultiple": 6.075871996627855,
      "pAtLeast": [
       0.0005302907412799368,
       0.007103435245104399,
       0.04227821567598267,
       0.14925444152351697
      ],
-     "valueMultipleLow": 3.550517836338993,
-     "roiLow": 2.3078365936203458,
+     "valueMultipleLow": 3.5504285880766266,
+     "roiLow": 2.3077785822498074,
      "selection": [
       "1",
       "2",
@@ -17973,17 +17973,17 @@
     {
      "rows": 108,
      "costEur": 27,
-     "evEur": 101.29178769772831,
-     "roi": 3.751547692508456,
-     "valueMultiple": 5.771611834628392,
+     "evEur": 101.28946722495579,
+     "roi": 3.7514617490724365,
+     "valueMultiple": 5.771479613957594,
      "pAtLeast": [
       0.001187433142975269,
       0.013863401032810719,
       0.07161417185682908,
       0.2199672716999325
      ],
-     "valueMultipleLow": 3.4980902672229925,
-     "roiLow": 2.2737586736949456,
+     "valueMultipleLow": 3.497997600499305,
+     "roiLow": 2.2736984403245484,
      "selection": [
       "1",
       "2",
@@ -18009,7 +18009,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-04T00:09:11.941Z",
    "freshness": {
-    "crowd": "2026-12-04T00:09:01.012Z",
+    "crowd": "2026-12-04T00:22:44.977Z",
     "odds": "2026-12-04T00:09:11.941Z",
     "tables": "2026-12-04T00:13:58.729Z",
     "absences": "2026-12-04T00:13:58.729Z",
@@ -26647,7 +26647,7 @@
    "date": "2026-12-04",
    "closesAt": "2026-12-04T19:28:00.000Z",
    "status": "open",
-   "turnoverEur": 4190,
+   "turnoverEur": 4201,
    "turnoverEstimated": false,
    "guaranteeEur": null,
    "bonusPoolEur": null,
@@ -27709,7 +27709,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-04T00:09:11.915Z",
    "freshness": {
-    "crowd": "2026-12-04T00:09:01.025Z",
+    "crowd": "2026-12-04T00:22:44.989Z",
     "odds": "2026-12-04T00:09:11.915Z",
     "tables": "2026-12-04T00:11:39.164Z",
     "absences": "2026-12-04T00:11:39.164Z",
@@ -32416,7 +32416,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-02T00:11:18.522Z",
    "freshness": {
-    "crowd": "2026-12-04T00:09:01.024Z",
+    "crowd": "2026-12-04T00:22:44.987Z",
     "odds": "2026-12-02T00:11:18.522Z",
     "tables": null,
     "absences": null,
@@ -33811,7 +33811,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-02T00:11:18.436Z",
    "freshness": {
-    "crowd": "2026-12-04T00:09:01.022Z",
+    "crowd": "2026-12-04T00:22:44.986Z",
     "odds": "2026-12-02T00:11:18.436Z",
     "tables": null,
     "absences": null,
@@ -34275,7 +34275,7 @@
    "calibration": null,
    "oddsFetchedAt": null,
    "freshness": {
-    "crowd": "2026-12-04T00:09:01.019Z",
+    "crowd": "2026-12-04T00:22:44.984Z",
     "odds": null,
     "tables": null,
     "absences": null,
