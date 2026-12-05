@@ -36,6 +36,7 @@ h4 { font-size: .95rem; margin: .8rem 0 .3rem; text-transform: uppercase; letter
 
 /* Yläpalkki */
 .bar { flex-wrap: wrap; position: sticky; top: 0; z-index: 5; display: flex; gap: .5rem; justify-content: space-between; align-items: center; padding: .5rem .9rem; background: var(--navy); }
+.bar-links { display: flex; flex-wrap: wrap; gap: .4rem; }
 .tools { display: flex; flex-wrap: wrap; gap: .4rem; }
 .btn { font: inherit; font-weight: 700; min-height: 3rem; min-width: 3rem; padding: .3rem .9rem; border-radius: .6rem; border: 3px solid #fff; background: var(--navy-d); color: #fff; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
 .btn.primary { background: #fff; color: var(--navy-d); }
@@ -163,6 +164,7 @@ table { border-collapse: collapse; width: 100%; }
 /* Vetolappu */
 .slip-sum { font-size: 1.05rem; margin: .2rem 0 .5rem; }
 h2 .state { display: inline-block; vertical-align: middle; margin-left: .4rem; font-size: .7rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: .05rem .5rem; border: 2px solid var(--navy); border-radius: .3rem; color: var(--navy-d); }
+#slip { display: none; }
 .slip-actions { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-bottom: .6rem; }
 .btn.small { min-height: 2.6rem; padding: .2rem .8rem; font-size: .9rem; border-color: var(--navy); background: #fff; color: var(--navy-d); }
 .slip-msg { font-weight: 700; color: var(--good); font-size: .9rem; }
@@ -186,8 +188,6 @@ h2 .state { display: inline-block; vertical-align: middle; margin-left: .4rem; f
 .pkb.sug::after { content: '•'; position: absolute; right: .3rem; bottom: -.2rem; font-size: 1.3rem; line-height: 1; color: #d98200; }
 .pkb[aria-pressed='true'].sug::after { color: #ffcf66; }
 .dotkey { color: #d98200; font-weight: 800; }
-.cslip { display: flex; align-items: center; gap: .6rem; padding: .5rem .7rem 0; flex-wrap: wrap; }
-.cs-l { font-weight: 700; }
 .mini { display: inline-flex; align-items: center; justify-content: center; min-width: 2.1rem; height: 2.1rem; padding: 0 .35rem; border: 3px solid var(--navy-d); border-radius: .45rem; background: var(--navy-d); color: #fff; font-weight: 800; font-size: 1.15rem; letter-spacing: .04em; }
 .mini.none { background: #fff; color: var(--bad); border-color: var(--bad); }
 .mini.big { min-width: 2.6rem; height: 2.6rem; font-size: 1.4rem; }
@@ -336,6 +336,11 @@ html[data-embed="side"] .dock .btn.small { font-size: .85em; }
   .bar { position: static; }
 }
 @media (max-width: 560px) {
+  .bar { padding: .35rem .5rem; gap: .3rem; }
+  .bar .btn { min-height: 2.4rem; min-width: 2.4rem; padding: .1rem .5rem; font-size: .8rem; border-width: 2px; }
+  .bar-links, .tools { flex-wrap: nowrap; gap: .3rem; }
+}
+@media (max-width: 560px) {
   .srow { grid-template-columns: 2.2rem minmax(0, 1fr); grid-template-areas: 'n t' '. b'; }
   .srow .sn { grid-area: n; }
   .srow .stm { grid-area: t; }
@@ -393,6 +398,7 @@ html[data-embed="side"] .dock .btn.small { font-size: .85em; }
 
 /* Tulostus: A4, mustavalkoisenkin pitää toimia (sanat + tummat/vaaleat), kortti ei katkea kesken. Tiivis: ~1,5 korttia/sivu */
 @media print {
+  #slip { display: block; }
   @page { size: A4; margin: 8mm; }
   html { font-size: 10.8pt !important; }
   .noprint, .bar { display: none !important; }

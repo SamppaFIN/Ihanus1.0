@@ -2,46 +2,9 @@
 <html lang="fi">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Silmäys · Ihanus1.0</title>
-  <meta name="description" content="Vakion kaikki kohteet yhdellä silmäyksellä: ehdotettu rivi, todennäköisyydet, sijat, kunto, viimeiset ottelut ja poissaolot. Isolla tekstillä ja tulostettavana.">
-  <meta name="theme-color" content="#0b3a6b">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3a6b'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3E1X2%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="silmays.css">
-  <script>/* upotustila (pääsivun sivupaneeli): ?embed=side|peek|full — asetetaan ennen ensimmäistä piirtoa */
-  (function () { try { var m = new URLSearchParams(location.search).get('embed'); if (m === 'side' || m === 'peek' || m === 'full') document.documentElement.setAttribute('data-embed', m); } catch (e) {} })();</script>
+  <meta http-equiv="refresh" content="0; url=index.html">
+  <script>location.replace('index.html' + location.search + location.hash);</script>
 </head>
-<body>
-  <header class="bar noprint">
-    <a class="btn ghost" id="back" href="index.html">← Pääsivu</a>
-    <button class="btn ghost embed-only" id="embed-close" type="button">✕ Pienennä</button>
-    <a class="btn ghost embed-only" id="standalone" href="silmays.html" target="_top">Oma sivu ↗</a>
-    <div class="tools" role="group" aria-label="Tekstin koko ja tulostus">
-      <button class="btn" id="fs-minus" type="button" aria-label="Pienennä tekstiä">A−</button>
-      <button class="btn" id="fs-plus" type="button" aria-label="Suurenna tekstiä">A+</button>
-      <button class="btn primary" id="print" type="button">Tulosta</button>
-    </div>
-  </header>
-
-  <main id="top">
-    <h1 id="title">Vakio · yhteenveto</h1>
-    <p id="sub" class="sub">Ladataan…</p>
-    <nav id="rounds" class="rounds noprint" aria-label="Valitse kierros"></nav>
-
-    <section id="slip" aria-labelledby="h-slip"></section>
-    <section id="fresh" aria-labelledby="h-fresh"></section>
-    <section id="overview" aria-labelledby="h-ov"></section>
-    <section id="cards" aria-label="Ottelut"></section>
-    <section id="notes"></section>
-
-    <footer class="foot">
-      <p id="printed"></p>
-      <p class="noprint"><a href="#top">↑ Ylös</a> · <a href="analyysi.html">Koko analyysi</a> · <a href="index.html">Pääsivu</a></p>
-    </footer>
-  </main>
-  <aside id="dock" class="dock noprint" aria-label="Vetolappu"></aside>
-  <script src="common.js" defer></script>
-  <script src="engine.js" defer></script>
-  <script src="silmays.js" defer></script>
-</body>
+<body><p>Silmäys on nyt pääsivu: <a href="index.html">index.html</a></p></body>
 </html>
