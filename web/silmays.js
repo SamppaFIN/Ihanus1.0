@@ -179,7 +179,7 @@ function renderRounds() {
 
 function renderHead(r) {
   const so = $('#standalone');
-  if (so) so.href = `silmays.html?round=${encodeURIComponent(r.id)}`;
+  if (so) so.href = `index.html?round=${encodeURIComponent(r.id)}`;
   $('#title').textContent = r.label;
   const when = r.closesAt ? `Pelaaminen päättyy <b>${esc(whenFi(r.closesAt))}</b>` : `Pelipäivä ${esc(dateFi(r.date))}`;
   const left = hoursToClose(r);
