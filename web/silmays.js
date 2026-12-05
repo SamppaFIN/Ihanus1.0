@@ -466,13 +466,15 @@ function renderSlip(r) {
   const sugNote = S.slip.guess
     ? 'Lähtötilanne on valistunut arvaus datasta; budjetin voi vaihtaa ja arvauksen tehdä uudelleen.'
     : S.slip.sugKind === 'prob' ? 'Lähtötilanne on kunkin ottelun todennäköisin merkki.' : 'Rivisuositusta ei ole: valitse merkit itse.';
+  /* Ruudulla lappu on vain oikeassa reunassa / alapaneelissa; tämä osio näkyy vain tulosteessa (sivu 1) */
   el.innerHTML = `<h2 id="h-slip">Vetolappu <span class="state noprint" id="slip-state"></span></h2>
     <div class="stats-slot"></div>
-    <p class="gnote" id="gnote"></p>
-    <div class="slip-actions noprint">${ACTIONS}</div>
-    <ol class="slip">${rows}</ol>
-    <p class="legend noprint">Napauta merkkiä valitaksesi tai poistaaksesi sen. Useampi merkki samassa ottelussa on systeemi: rivien määrä ja hinta kasvavat, luvut päivittyvät heti. Piste <span class="dotkey">•</span> on moottorin ehdottama (arvokkain) merkki; "kattaa" kertoo, kuinka todennäköisesti ottelu osuu lapulla (oma arvio). ${esc(sugNote)} Lappu tallentuu tähän selaimeen.</p>
-    <details class="why noprint"><summary>Mitä luvut tarkoittavat</summary><ul>
+    <p class="gnote"></p>
+    <ol class="slip">${rows}</ol>`;
+  $('#why').innerHTML = `<details class="why noprint"><summary>Mitä luvut ja arvaus tarkoittavat</summary>
+    <p class="gnote"></p>
+    <p>Vetolappu on oikealla (puhelimessa alapaneelissa): napauta merkkiä valitaksesi tai poistaaksesi sen. Useampi merkki samassa ottelussa on systeemi: rivien määrä ja hinta kasvavat, luvut päivittyvät heti. Pienet luvut merkkien alla ovat oman arvion prosentit, ★ = pelaajat aliarvostavat merkkiä, piste = moottorin ehdottama (arvokkain) merkki. ${esc(sugNote)} Lappu tallentuu tähän selaimeen.</p>
+    <ul>
       <li><b>Odotettu voitto</b>: keskimäärin kuinka paljon tämä lappu voittaa euroina, kun otetaan huomioon sekä osumatodennäköisyys että se, kuinka monen kanssa potti jaetaan. <b>Palautus / panos</b> on sama jaettuna hinnalla (100 % = panos tulee keskimäärin takaisin). <b>Varovasti</b> = luottamus omaan arvioon puolitettu ja muita pelaajia 1,5 kertaa enemmän.</li>
       <li><b>Arvokerroin</b>: lapun rivin odotettu voitto suhteessa keskimääräiseen riviin (×1,0).</li>
       <li><b>13 / 12 / 11 / 10 oikein</b>: todennäköisyys, että jokin lapun rivi osuu vähintään näin monta ottelua oikein. Muodossa 1 / N = keskimäärin kerran N:stä.</li>
@@ -632,12 +634,10 @@ function applySlip() {
   });
   document.querySelectorAll('.bud-sel').forEach((e) => { e.value = String(getBudget()); });
   const g = S.slip.guess;
-  const note = $('#gnote');
-  if (note) {
-    note.textContent = !g ? ''
-      : S.slip.edited ? `Muokattu arvauksesta. Paina Arvaus palauttaaksesi arvauksen (budjetti ${g.budget} €).`
-        : `Arvaus ${g.budget} €:lla (${nf(0).format(g.rows)} ${g.rows === 1 ? 'rivi' : 'riviä'}): joka ottelussa todennäköisin merkki, pelaajien aliarvostamiin kallistuen.${g.hedged.length ? ` Varmistettu ottelut ${g.hedged.join(', ')}: niissä suosikki on epävarmin, tai mukana on avainpoissaolo, ailahteleva joukkue tai mallin ja kertoimien ristiriita.` : ' Budjetti riittää vain yhteen riviin.'}`;
-  }
+  const noteText = !g ? ''
+    : S.slip.edited ? `Muokattu arvauksesta. Paina Arvaus palauttaaksesi arvauksen (budjetti ${g.budget} €).`
+      : `Arvaus ${g.budget} €:lla (${nf(0).format(g.rows)} ${g.rows === 1 ? 'rivi' : 'riviä'}): joka ottelussa todennäköisin merkki, pelaajien aliarvostamiin kallistuen.${g.hedged.length ? ` Varmistettu ottelut ${g.hedged.join(', ')}: niissä suosikki on epävarmin, tai mukana on avainpoissaolo, ailahteleva joukkue tai mallin ja kertoimien ristiriita.` : ' Budjetti riittää vain yhteen riviin.'}`;
+  document.querySelectorAll('.gnote').forEach((e) => { e.textContent = noteText; });
   const state = $('#slip-state');
   if (state) state.textContent = S.slip.edited ? 'Muokattu' : g ? `Arvaus ${g.budget} €` : 'Ehdotettu rivi';
 }
@@ -718,8 +718,7 @@ function renderCards(r) {
     const head = `<div class="card-h"><span class="nr">${m.n}</span><div class="who"><h2>${esc(nameOf(m, x, 'home'))} – ${esc(nameOf(m, x, 'away'))}</h2><span class="lg">${x ? esc(x.leagueLabel) : ''}</span></div>
       <div class="picks"><div class="pk"><small>Lappu</small><span class="mini big" data-mini="${m.n}"></span></div>${ch && ch.kind === 'row' ? `<div class="pk"><small>Ehdotus</small>${sgBox(ch.signs[i], 'dark')}</div>` : ''}${best >= 0 ? `<div class="pk"><small>Todennäköisin</small>${sgBox(SG[best], '')}</div>` : ''}${m.result ? `<div class="pk"><small>Tulos</small>${sgBox(m.result, 'res')}</div>` : ''}</div></div>`;
     const lead = m.explain && m.explain.headline ? `<p class="lead tone-${esc(m.explain.tone || '')}">${esc(m.explain.headline)}</p>` : '';
-    const cslip = `<div class="cslip noprint"><span class="cs-l">Lappuun:</span><span class="sbtns" role="group" aria-label="Ottelun ${m.n} merkit">${pickBtns(m)}</span></div>`;
-    const probs = `${cslip}<div class="probs">${probRow('Oma arvio', m.p, m.basis === 'crowd' ? 'ei omaa arviota' : '', m.n)}${probRow('Kertoimet', m.market, '', m.n)}${probRow('Tilastomalli', m.model, '', m.n)}${probRow('Pelaajat', m.crowd, m.crowdEstimated ? 'arvio' : '', m.n)}</div>`;
+    const probs = `<div class="probs">${probRow('Oma arvio', m.p, m.basis === 'crowd' ? 'ei omaa arviota' : '', m.n)}${probRow('Kertoimet', m.market, '', m.n)}${probRow('Tilastomalli', m.model, '', m.n)}${probRow('Pelaajat', m.crowd, m.crowdEstimated ? 'arvio' : '', m.n)}</div>`;
     const flags = flagsFor(r, m, x).map(([k, t]) => `<li class="fl ${k}">${esc(t)}</li>`).join('');
     const teams = x
       ? `<div class="teams">${teamBlock('KOTI', nameOf(m, x, 'home'), x.home, x.homeAbsences, lg)}${teamBlock('VIERAS', nameOf(m, x, 'away'), x.away, x.awayAbsences, lg)}</div>`

@@ -164,6 +164,7 @@ table { border-collapse: collapse; width: 100%; }
 /* Vetolappu */
 .slip-sum { font-size: 1.05rem; margin: .2rem 0 .5rem; }
 h2 .state { display: inline-block; vertical-align: middle; margin-left: .4rem; font-size: .7rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: .05rem .5rem; border: 2px solid var(--navy); border-radius: .3rem; color: var(--navy-d); }
+#slip { display: none; }
 .slip-actions { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-bottom: .6rem; }
 .btn.small { min-height: 2.6rem; padding: .2rem .8rem; font-size: .9rem; border-color: var(--navy); background: #fff; color: var(--navy-d); }
 .slip-msg { font-weight: 700; color: var(--good); font-size: .9rem; }
@@ -187,8 +188,6 @@ h2 .state { display: inline-block; vertical-align: middle; margin-left: .4rem; f
 .pkb.sug::after { content: '•'; position: absolute; right: .3rem; bottom: -.2rem; font-size: 1.3rem; line-height: 1; color: #d98200; }
 .pkb[aria-pressed='true'].sug::after { color: #ffcf66; }
 .dotkey { color: #d98200; font-weight: 800; }
-.cslip { display: flex; align-items: center; gap: .6rem; padding: .5rem .7rem 0; flex-wrap: wrap; }
-.cs-l { font-weight: 700; }
 .mini { display: inline-flex; align-items: center; justify-content: center; min-width: 2.1rem; height: 2.1rem; padding: 0 .35rem; border: 3px solid var(--navy-d); border-radius: .45rem; background: var(--navy-d); color: #fff; font-weight: 800; font-size: 1.15rem; letter-spacing: .04em; }
 .mini.none { background: #fff; color: var(--bad); border-color: var(--bad); }
 .mini.big { min-width: 2.6rem; height: 2.6rem; font-size: 1.4rem; }
@@ -399,6 +398,7 @@ html[data-embed="side"] .dock .btn.small { font-size: .85em; }
 
 /* Tulostus: A4, mustavalkoisenkin pitää toimia (sanat + tummat/vaaleat), kortti ei katkea kesken. Tiivis: ~1,5 korttia/sivu */
 @media print {
+  #slip { display: block; }
   @page { size: A4; margin: 8mm; }
   html { font-size: 10.8pt !important; }
   .noprint, .bar { display: none !important; }
