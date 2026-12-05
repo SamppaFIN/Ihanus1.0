@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-06-sunnuntaivakio-3",
-  "fetchedAt": "2026-12-05T13:18:29.695Z",
+  "fetchedAt": "2026-12-05T14:41:39.538Z",
   "updated": {
-    "tables": "2026-12-05T13:18:29.695Z",
-    "absences": "2026-12-05T13:18:29.695Z"
+    "tables": "2026-12-05T14:41:39.538Z",
+    "absences": "2026-12-05T14:41:39.538Z"
   },
   "sources": [
     {
@@ -61,7 +61,7 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Tottenham",
-        "pos": 8,
+        "pos": 9,
         "played": 13,
         "w": 5,
         "d": 4,
@@ -82,7 +82,7 @@
         },
         "season": {
           "all": {
-            "pos": 8,
+            "pos": 9,
             "played": 13,
             "w": 5,
             "d": 4,
@@ -113,6 +113,21 @@
           }
         },
         "upsets": [
+          {
+            "date": "2026-10-24",
+            "venue": "V",
+            "opp": "Chelsea",
+            "gf": 2,
+            "ga": 0,
+            "res": "V",
+            "oppPos": 6,
+            "oppVenue": "K",
+            "oppVenuePos": 2,
+            "oppVenueGf": 19,
+            "oppVenueGa": 13,
+            "cls": "upset_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/chelsea-tottenham/GKNFEr23/"
+          },
           {
             "date": "2026-09-19",
             "venue": "K",
@@ -199,7 +214,7 @@
             "gf": 0,
             "ga": 1,
             "res": "H",
-            "oppPos": 7,
+            "oppPos": 8,
             "oppVenue": "K",
             "oppVenuePos": 6,
             "oppVenueGf": 10,
@@ -229,12 +244,12 @@
             "gf": 2,
             "ga": 0,
             "res": "V",
-            "oppPos": 9,
+            "oppPos": 6,
             "oppVenue": "K",
-            "oppVenuePos": 5,
-            "oppVenueGf": 16,
+            "oppVenuePos": 2,
+            "oppVenueGf": 19,
             "oppVenueGa": 13,
-            "cls": "expected_win",
+            "cls": "upset_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/chelsea-tottenham/GKNFEr23/"
           },
           {
@@ -298,12 +313,12 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/tottenham-everton/K2LQ0MxS/"
           }
         ],
-        "expected": 6,
-        "surprises": 1,
+        "expected": 5,
+        "surprises": 2,
         "drawsWeaker": 3,
         "drawsStronger": 0,
-        "predictability": 2,
-        "volatility": 1
+        "predictability": 0,
+        "volatility": 3
       },
       "away": {
         "name": "Arsenal",
@@ -368,7 +383,7 @@
             "res": "H",
             "oppPos": 4,
             "oppVenue": "K",
-            "oppVenuePos": 4,
+            "oppVenuePos": 5,
             "oppVenueGf": 15,
             "oppVenueGa": 2,
             "cls": "upset_loss",
@@ -385,9 +400,9 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 6,
+            "oppPos": 7,
             "oppVenue": "K",
-            "oppVenuePos": 3,
+            "oppVenuePos": 4,
             "oppVenueGf": 15,
             "oppVenueGa": 4,
             "cls": "draw_weaker",
@@ -490,7 +505,7 @@
             "gf": 2,
             "ga": 1,
             "res": "V",
-            "oppPos": 7,
+            "oppPos": 8,
             "oppVenue": "V",
             "oppVenuePos": 9,
             "oppVenueGf": 7,
@@ -507,7 +522,7 @@
             "res": "H",
             "oppPos": 4,
             "oppVenue": "K",
-            "oppVenuePos": 4,
+            "oppVenuePos": 5,
             "oppVenueGf": 15,
             "oppVenueGa": 2,
             "cls": "upset_loss",
@@ -4202,29 +4217,29 @@
         },
         {
           "name": "Tottenham",
-          "pos": 8,
-          "expected": 6,
-          "surprises": 1,
+          "pos": 9,
+          "expected": 5,
+          "surprises": 2,
           "drawsWeaker": 3,
-          "predictability": 2,
-          "volatility": 1,
+          "predictability": 0,
+          "volatility": 3,
           "games": 10
         }
       ],
       "volatile": [
         {
-          "name": "Arsenal",
-          "pos": 1,
-          "expected": 6,
-          "surprises": 1,
+          "name": "Tottenham",
+          "pos": 9,
+          "expected": 5,
+          "surprises": 2,
           "drawsWeaker": 3,
-          "predictability": 2,
-          "volatility": 1,
+          "predictability": 0,
+          "volatility": 3,
           "games": 10
         },
         {
-          "name": "Tottenham",
-          "pos": 8,
+          "name": "Arsenal",
+          "pos": 1,
           "expected": 6,
           "surprises": 1,
           "drawsWeaker": 3,
