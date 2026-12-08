@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-12-lauantaivakio-1",
-  "fetchedAt": "2026-12-08T09:39:18.904Z",
+  "fetchedAt": "2026-12-08T09:48:48.668Z",
   "updated": {
-    "tables": "2026-12-08T09:39:18.904Z",
-    "absences": "2026-12-08T09:39:18.904Z"
+    "tables": "2026-12-08T09:48:48.668Z",
+    "absences": "2026-12-08T09:48:48.668Z"
   },
   "sources": [
     {
@@ -32,28 +32,37 @@
       "part": "absences"
     },
     {
+      "label": "Transfermarkt — Valioliiga (loukkaantuneet)",
+      "url": "https://www.transfermarkt.com/premier-league/verletztespieler/wettbewerb/GB1",
+      "part": "absences"
+    },
+    {
       "label": "FotMob — Championship (poissaolot)",
       "url": "https://www.fotmob.com/leagues/48/overview/championship",
+      "part": "absences"
+    },
+    {
+      "label": "Transfermarkt — Championship (loukkaantuneet)",
+      "url": "https://www.transfermarkt.com/championship/verletztespieler/wettbewerb/GB2",
       "part": "absences"
     },
     {
       "label": "FotMob — League One (poissaolot)",
       "url": "https://www.fotmob.com/leagues/108/overview/league-one",
       "part": "absences"
+    },
+    {
+      "label": "Transfermarkt — League One (loukkaantuneet)",
+      "url": "https://www.transfermarkt.com/league-one/verletztespieler/wettbewerb/GB3",
+      "part": "absences"
     }
   ],
   "notes": [
-    "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (HTTP 202 https://www.transfermarkt.com/premier-league/verletztespieler/wettbewerb/GB1)",
-    "Transfermarkt (Championship): poissaolot, haku epäonnistui (HTTP 202 https://www.transfermarkt.com/championship/verletztespieler/wettbewerb/GB2)",
-    "Transfermarkt (League One): poissaolot, haku epäonnistui (HTTP 202 https://www.transfermarkt.com/league-one/verletztespieler/wettbewerb/GB3)",
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
     "tables": [],
     "absences": [
-      "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (HTTP 202 https://www.transfermarkt.com/premier-league/verletztespieler/wettbewerb/GB1)",
-      "Transfermarkt (Championship): poissaolot, haku epäonnistui (HTTP 202 https://www.transfermarkt.com/championship/verletztespieler/wettbewerb/GB2)",
-      "Transfermarkt (League One): poissaolot, haku epäonnistui (HTTP 202 https://www.transfermarkt.com/league-one/verletztespieler/wettbewerb/GB3)",
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
     ]
   },
@@ -690,6 +699,54 @@
       },
       "homeAbsences": [
         {
+          "player": "Matheus Nunes",
+          "full": "Matheus Nunes",
+          "position": "oikea puolustaja",
+          "pos": "OP",
+          "kind": "injury",
+          "reason": "unknown injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": 6,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/matheus-nunes/profil/spieler/601883"
+            }
+          ],
+          "injury": "unknown injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
+          "player": "Antoine Semenyo",
+          "full": "Antoine Semenyo",
+          "position": "oikea laitahyökkääjä",
+          "pos": "OH",
+          "kind": "injury",
+          "reason": "Knee injury",
+          "since": null,
+          "returns": "2026-12-19",
+          "chance": null,
+          "importance": 5,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/antoine-semenyo/profil/spieler/583255"
+            }
+          ],
+          "injury": "Knee injury",
+          "ret": {
+            "Transfermarkt": "2026-12-19"
+          },
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
           "player": "Rayan Cherki",
           "full": "Rayan Cherki",
           "position": "hyökkäävä keskikenttä",
@@ -768,13 +825,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8455/overview/chelsea"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/maxence-lacroix/profil/spieler/434224"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-28",
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -843,8 +905,8 @@
         {
           "player": "Reece James",
           "full": "Reece James",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "oikea puolustaja",
+          "pos": "OP",
           "kind": "injury",
           "reason": "Knee injury - Unknown return date",
           "since": "2026-10-10",
@@ -861,13 +923,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8455/overview/chelsea"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/reece-james/profil/spieler/472423"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-01",
             "FotMob": "Mid January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Knee surgery",
           "firstSeen": null
         },
         {
@@ -899,6 +966,29 @@
           },
           "injury": null,
           "firstSeen": null
+        },
+        {
+          "player": "Jamie Gittens",
+          "full": "Jamie Gittens",
+          "position": "vasen laitahyökkääjä",
+          "pos": "VH",
+          "kind": "injury",
+          "reason": "Ankle injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": 1,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/jamie-gittens/profil/spieler/670882"
+            }
+          ],
+          "injury": "Ankle injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
         }
       ]
     },
@@ -1541,13 +1631,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/cody-gakpo/profil/spieler/434675"
             }
           ],
           "ret": {
             "FotMob": "Mid December 2026",
             "FPL": "Expected back 12 Dec"
           },
-          "injury": null,
+          "injury": "Muscle injury",
           "firstSeen": null
         },
         {
@@ -1571,13 +1665,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/ryan-gravenberch/profil/spieler/478573"
             }
           ],
           "ret": {
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Heel injury",
           "firstSeen": null
         },
         {
@@ -1654,13 +1752,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/giovanni-leoni/profil/spieler/1086619"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-01",
             "FotMob": "Mid December 2026",
             "FPL": "Expected back 12 Dec"
           },
-          "injury": null,
+          "injury": "Cruciate ligament tear",
           "firstSeen": null
         },
         {
@@ -1684,17 +1787,22 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/hugo-ekitike/profil/spieler/709726"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-31",
             "FotMob": "Mid February 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Achilles tendon rupture",
           "firstSeen": null
         },
         {
-          "player": "Jaros",
+          "player": "Vítězslav Jaroš",
           "full": "Vitezslav Jaros",
           "position": "maalivahti",
           "pos": "MV",
@@ -1710,11 +1818,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/vitezslav-jaros/profil/spieler/486604"
             }
           ],
           "ret": {
             "FPL": "Unknown return date"
           },
+          "injury": "Knee surgery",
           "firstSeen": null
         }
       ],
@@ -1792,13 +1905,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8463/overview/leeds-united"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/mateo-joseph/profil/spieler/834742"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-02-01",
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Cruciate ligament tear",
           "firstSeen": null
         }
       ]
@@ -2379,7 +2497,7 @@
           "firstSeen": null
         },
         {
-          "player": "King",
+          "player": "Josh King",
           "full": "Josh King",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
@@ -2395,9 +2513,14 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/josh-king/profil/spieler/1011131"
             }
           ],
           "ret": {},
+          "injury": "Knock",
           "firstSeen": null
         },
         {
@@ -2424,13 +2547,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/oscar-bobb/profil/spieler/661207"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-02-05",
             "FotMob": "Early January 2027",
             "FPL": "Expected back 16 Jan"
           },
-          "injury": null,
+          "injury": "Groin injury",
           "firstSeen": null
         },
         {
@@ -2454,12 +2582,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/ryan-sessegnon/profil/spieler/392775"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027"
           },
-          "injury": null,
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -2483,12 +2615,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/hugo-larsson/profil/spieler/931838"
             }
           ],
           "ret": {
             "FotMob": "Late December 2026"
           },
-          "injury": null,
+          "injury": "Knock",
           "firstSeen": null
         },
         {
@@ -2512,13 +2648,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/joachim-andersen/profil/spieler/260827"
             }
           ],
           "ret": {
             "FotMob": "Early December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Knee injury",
           "firstSeen": null
         },
         {
@@ -2542,13 +2682,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/benjamin-lecomte/profil/spieler/127181"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-06-30",
             "FotMob": "Early July 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Achilles tendon rupture",
           "firstSeen": null
         },
         {
@@ -2572,13 +2717,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/emile-smith-rowe/profil/spieler/392765"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-11",
             "FotMob": "Early December 2026",
             "FPL": "Expected back 12 Dec"
           },
-          "injury": null,
+          "injury": "Hip problems",
           "firstSeen": null
         }
       ],
@@ -2604,13 +2754,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9937/overview/brentford"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/aaron-hickey/profil/spieler/591949"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-03",
             "FotMob": "Late December 2026",
             "FPL": "Expected back 12 Dec"
           },
-          "injury": null,
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -2664,13 +2819,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9937/overview/brentford"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/nathan-collins/profil/spieler/469050"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-25",
             "FotMob": "Early December 2026",
             "FPL": "Expected back 12 Dec"
           },
-          "injury": null,
+          "injury": "Knee injury",
           "firstSeen": null
         },
         {
@@ -3479,13 +3639,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10261/overview/newcastle-united"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/ewen-jaouen/profil/spieler/923757"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-12",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -4103,11 +4268,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8602/overview/wolverhampton-wanderers"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/ghislain-konan/profil/spieler/422850"
             }
           ],
           "ret": {
             "FotMob": "Late December 2026"
           },
+          "injury": "unknown injury",
           "firstSeen": null
         },
         {
@@ -4253,11 +4423,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10004/overview/millwall"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/ryan-leonard/profil/spieler/145843"
             }
           ],
           "ret": {
             "FotMob": "Mid December 2026"
           },
+          "injury": "unknown injury",
           "firstSeen": null
         },
         {
@@ -4277,11 +4452,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10004/overview/millwall"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/tristan-crama/profil/spieler/732529"
             }
           ],
           "ret": {
             "FotMob": "Mid December 2026"
           },
+          "injury": "Ankle injury",
           "firstSeen": null
         }
       ]
@@ -5070,6 +5250,29 @@
           "firstSeen": null
         },
         {
+          "player": "Franco Umeh",
+          "full": "Franco Umeh",
+          "position": "oikea laitahyökkääjä",
+          "pos": "OH",
+          "kind": "injury",
+          "reason": "Tendon irritation",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/franco-umeh/profil/spieler/943560"
+            }
+          ],
+          "injury": "Tendon irritation",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
           "player": "Jayden Meghoma",
           "full": "Jayden Meghoma",
           "position": "vasen puolustaja",
@@ -5244,6 +5447,29 @@
           "firstSeen": null
         },
         {
+          "player": "Lee Buchanan",
+          "full": "Lee Buchanan",
+          "position": "vasen puolustaja",
+          "pos": "VP",
+          "kind": "injury",
+          "reason": "Cruciate ligament injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/lee-buchanan/profil/spieler/532539"
+            }
+          ],
+          "injury": "Cruciate ligament injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
           "player": "Marc Leonard",
           "full": "Marc Leonard",
           "position": "puolustava keskikenttä",
@@ -5260,12 +5486,64 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8658/overview/birmingham-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/marc-leonard/profil/spieler/463751"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-31",
             "FotMob": "Early February 2027"
           },
+          "injury": "Achilles tendon rupture",
           "firstSeen": null
+        },
+        {
+          "player": "Max Bird",
+          "full": "Max Bird",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Calf injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/max-bird/profil/spieler/486464"
+            }
+          ],
+          "injury": "Calf injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
+          "player": "Taylor Gardner-Hickman",
+          "full": "Taylor Gardner-Hickman",
+          "position": "puolustava keskikenttä",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Hamstring muscle injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/taylor-gardner-hickman/profil/spieler/546944"
+            }
+          ],
+          "injury": "Hamstring muscle injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
         }
       ]
     },
@@ -5973,11 +6251,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8344/overview/cardiff-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/dylan-lawlor/profil/spieler/987074"
             }
           ],
           "ret": {
             "FotMob": "Mid December 2026"
           },
+          "injury": "Knee injury",
           "firstSeen": null
         },
         {
@@ -6021,11 +6304,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8344/overview/cardiff-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/isaak-davies/profil/spieler/547039"
             }
           ],
           "ret": {
             "FotMob": "Late December 2026"
           },
+          "injury": "Muscle injury",
           "firstSeen": null
         },
         {
@@ -6079,6 +6367,52 @@
       ],
       "awayAbsences": [
         {
+          "player": "Caspar Jander",
+          "full": "Caspar Jander",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Muscle injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/caspar-jander/profil/spieler/696116"
+            }
+          ],
+          "injury": "Muscle injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
+          "player": "Cyle Larin",
+          "full": "Cyle Larin",
+          "position": "keskushyökkääjä",
+          "pos": "KH",
+          "kind": "injury",
+          "reason": "Hamstring injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/cyle-larin/profil/spieler/343463"
+            }
+          ],
+          "injury": "Hamstring injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
           "player": "Flynn Downes",
           "full": "Flynn Downes",
           "position": "puolustava keskikenttä",
@@ -6101,6 +6435,29 @@
             "FotMob": "Mid February 2027"
           },
           "firstSeen": null
+        },
+        {
+          "player": "Keven Schlotterbeck",
+          "full": "Keven Schlotterbeck",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Shoulder injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/keven-schlotterbeck/profil/spieler/413843"
+            }
+          ],
+          "injury": "Shoulder injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
         }
       ]
     },
@@ -6808,6 +7165,29 @@
           "firstSeen": null
         },
         {
+          "player": "Micah Mbick",
+          "full": "Micah Mbick",
+          "position": "keskushyökkääjä",
+          "pos": "KH",
+          "kind": "injury",
+          "reason": "Knee injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/micah-mbick/profil/spieler/1203715"
+            }
+          ],
+          "injury": "Knee injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
           "player": "Nathaniel Chalobah",
           "full": "Nathaniel Chalobah",
           "position": "puolustava keskikenttä",
@@ -6878,6 +7258,31 @@
             "FotMob": "About 1-2 weeks"
           },
           "firstSeen": null
+        },
+        {
+          "player": "Zach Mitchell",
+          "full": "Zach Mitchell",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Knee surgery",
+          "since": null,
+          "returns": "2027-06-30",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/zach-mitchell/profil/spieler/796307"
+            }
+          ],
+          "injury": "Knee surgery",
+          "ret": {
+            "Transfermarkt": "2027-06-30"
+          },
+          "firstSeen": "2026-12-08T09:48:48.668Z"
         }
       ],
       "awayAbsences": [
@@ -6924,11 +7329,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10003/overview/swansea-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/cameron-burgess/profil/spieler/255788"
             }
           ],
           "ret": {
             "FotMob": "Out for season"
           },
+          "injury": "Achilles tendon rupture",
           "firstSeen": null
         },
         {
@@ -6954,6 +7364,29 @@
             "FotMob": "Mid December 2026"
           },
           "firstSeen": null
+        },
+        {
+          "player": "Josh Key",
+          "full": "Josh Key",
+          "position": "oikea puolustaja",
+          "pos": "OP",
+          "kind": "injury",
+          "reason": "Hamstring muscle injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/josh-key/profil/spieler/533912"
+            }
+          ],
+          "injury": "Hamstring muscle injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
         },
         {
           "player": "Moussa Kounfolo Yeo",
@@ -7575,6 +8008,29 @@
           "firstSeen": null
         },
         {
+          "player": "Augustus Kargbo",
+          "full": "Augustus Kargbo",
+          "position": "hyökkääjä",
+          "pos": "K",
+          "kind": "injury",
+          "reason": "Hamstring injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/augustus-kargbo/profil/spieler/549791"
+            }
+          ],
+          "injury": "Hamstring injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
           "player": "Balázs Tóth",
           "full": "Balázs Tóth",
           "position": "maalivahti",
@@ -7591,11 +8047,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8655/overview/blackburn-rovers"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/balazs-toth/profil/spieler/400044"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027"
           },
+          "injury": "Broken arm",
           "firstSeen": null
         },
         {
@@ -7663,11 +8124,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8655/overview/blackburn-rovers"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/mathias-jorgensen/profil/spieler/542796"
             }
           ],
           "ret": {
             "FotMob": "Mid December 2026"
           },
+          "injury": "Muscle injury",
           "firstSeen": null
         },
         {
@@ -7763,11 +8229,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10170/overview/derby-county"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/charlie-taylor/profil/spieler/195633"
             }
           ],
           "ret": {
             "FotMob": "Unknown"
           },
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -7787,11 +8258,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10170/overview/derby-county"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/craig-forsyth/profil/spieler/45492"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027"
           },
+          "injury": "Knee injury",
           "firstSeen": null
         },
         {
@@ -7835,11 +8311,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10170/overview/derby-county"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/derry-murkin/profil/spieler/457341"
             }
           ],
           "ret": {
             "FotMob": "Unknown"
           },
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -7859,12 +8340,86 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10170/overview/derby-county"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/henrik-meister/profil/spieler/914934"
             }
           ],
           "ret": {
             "FotMob": "Late December 2026"
           },
+          "injury": "Shoulder injury",
           "firstSeen": null
+        },
+        {
+          "player": "Joe Ward",
+          "full": "Joe Ward",
+          "position": "oikea laitakeskikenttä",
+          "pos": "OH",
+          "kind": "injury",
+          "reason": "Inflammation of the nerve roots in the back",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/joe-ward/profil/spieler/370559"
+            }
+          ],
+          "injury": "Inflammation of the nerve roots in the back",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
+          "player": "Matt Clarke",
+          "full": "Matt Clarke",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Calf injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/matt-clarke/profil/spieler/307497"
+            }
+          ],
+          "injury": "Calf injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
+          "player": "Patrick Agyemang",
+          "full": "Patrick Agyemang",
+          "position": "keskushyökkääjä",
+          "pos": "KH",
+          "kind": "injury",
+          "reason": "Achilles tendon rupture",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/patrick-agyemang/profil/spieler/1089574"
+            }
+          ],
+          "injury": "Achilles tendon rupture",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
         },
         {
           "player": "Sondre Klingen Langås",
@@ -7883,11 +8438,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10170/overview/derby-county"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/sondre-langas/profil/spieler/737837"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027"
           },
+          "injury": "Groin surgery",
           "firstSeen": null
         }
       ]
@@ -8650,6 +9210,52 @@
       ],
       "awayAbsences": [
         {
+          "player": "Cameron Pring",
+          "full": "Cameron Pring",
+          "position": "vasen puolustaja",
+          "pos": "VP",
+          "kind": "injury",
+          "reason": "Ankle injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/cameron-pring/profil/spieler/547382"
+            }
+          ],
+          "injury": "Ankle injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
+          "player": "Lorent Tolaj",
+          "full": "Lorent Tolaj",
+          "position": "keskushyökkääjä",
+          "pos": "KH",
+          "kind": "injury",
+          "reason": "unknown injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/lorent-tolaj/profil/spieler/507498"
+            }
+          ],
+          "injury": "unknown injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
           "player": "Luke McNally",
           "full": "Luke McNally",
           "position": "keskipuolustaja",
@@ -9297,7 +9903,7 @@
           "drawsStronger": 6
         }
       },
-      "homeAbsences": null,
+      "homeAbsences": [],
       "awayAbsences": [
         {
           "player": "Armando Broja",
@@ -9316,11 +9922,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8191/overview/burnley"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/armando-broja/profil/spieler/571743"
             }
           ],
           "ret": {
             "FotMob": "Doubtful"
           },
+          "injury": "Muscle injury",
           "firstSeen": null
         },
         {
@@ -9348,6 +9959,29 @@
           "firstSeen": null
         },
         {
+          "player": "Bashir Humphreys",
+          "full": "Bashir Humphreys",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Knee injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/bashir-humphreys/profil/spieler/612517"
+            }
+          ],
+          "injury": "Knee injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
           "player": "Dastan Satpaev",
           "full": "Dastan Satpaev",
           "position": "vasen laitahyökkääjä",
@@ -9364,11 +9998,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8191/overview/burnley"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/dastan-satpaev/profil/spieler/1179146"
             }
           ],
           "ret": {
             "FotMob": "Mid December 2026"
           },
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -9388,11 +10027,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8191/overview/burnley"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/hannibal/profil/spieler/607224"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027"
           },
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -9418,6 +10062,29 @@
             "FotMob": "Doubtful"
           },
           "firstSeen": null
+        },
+        {
+          "player": "Jacob Bruun Larsen",
+          "full": "Jacob Bruun Larsen",
+          "position": "vasen laitahyökkääjä",
+          "pos": "VH",
+          "kind": "injury",
+          "reason": "fatigue fracture",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/jacob-bruun-larsen/profil/spieler/293281"
+            }
+          ],
+          "injury": "fatigue fracture",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
         },
         {
           "player": "Jordan Beyer",
@@ -10043,8 +10710,104 @@
           "drawsStronger": 2
         }
       },
-      "homeAbsences": [],
-      "awayAbsences": []
+      "homeAbsences": [
+        {
+          "player": "Herbie Kane",
+          "full": "Herbie Kane",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Torn thigh muscle",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/herbie-kane/profil/spieler/314253"
+            }
+          ],
+          "injury": "Torn thigh muscle",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
+          "player": "Jack Whatmough",
+          "full": "Jack Whatmough",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Calf injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/jack-whatmough/profil/spieler/237505"
+            }
+          ],
+          "injury": "Calf injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
+          "player": "Marcus McGuane",
+          "full": "Marcus McGuane",
+          "position": "puolustava keskikenttä",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Cruciate ligament injury",
+          "since": null,
+          "returns": "2027-06-30",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/marcus-mcguane/profil/spieler/340320"
+            }
+          ],
+          "injury": "Cruciate ligament injury",
+          "ret": {
+            "Transfermarkt": "2027-06-30"
+          },
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        }
+      ],
+      "awayAbsences": [
+        {
+          "player": "Oliver Dovin",
+          "full": "Oliver Dovin",
+          "position": "maalivahti",
+          "pos": "MV",
+          "kind": "injury",
+          "reason": "Shoulder injury",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/oliver-dovin/profil/spieler/527329"
+            }
+          ],
+          "injury": "Shoulder injury",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        }
+      ]
     },
     {
       "n": 13,
@@ -10612,7 +11375,31 @@
           "drawsStronger": 4
         }
       },
-      "homeAbsences": [],
+      "homeAbsences": [
+        {
+          "player": "Shandon Baptiste",
+          "full": "Shandon Baptiste",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Cruciate ligament tear",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/shandon-baptiste/profil/spieler/533916"
+            }
+          ],
+          "injury": "Cruciate ligament tear",
+          "ret": {},
+          "firstSeen": "2026-12-08T09:48:48.668Z"
+        }
+      ],
       "awayAbsences": []
     }
   ],
