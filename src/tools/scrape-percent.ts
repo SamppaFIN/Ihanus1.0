@@ -43,6 +43,12 @@ async function main() {
     // pelipäivä: sulkeutumisajasta, muuten otsikosta; --date pakottaa
     const date = arg('date') ?? (page.closesAt ? new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Helsinki' }).format(new Date(page.closesAt)) : playDateFor(page.title, today));
     const existing = findExisting(all, page, today);
+    // Vajaasti jäsentynyt uusi kuponki (ottelunumerot eivät ole 1..n, esim. vain 1 ja 5) ei tule dataan: se rikkoisi kierroslistan.
+    // Jo olemassa olevaa kuponkia päivitetään silti osasivun perusteella.
+    if (!existing && !page.matches.every((m, i) => m.n === i + 1)) {
+      console.warn(`⚠ ${page.title} krs ${page.krs}: vain osa otteluista jäsentyi (${page.matches.map((m) => m.n).join(', ')}) — kuponkia ei luoda vielä.`);
+      continue;
+    }
     const id = existing?.id ?? couponId(date, page);
     const { coupon, created, warnings } = mergeYleIntoCoupon(existing, page, date);
     writeFileSync(join(dir, `${id}.json`), JSON.stringify(coupon, null, 2) + '\n');

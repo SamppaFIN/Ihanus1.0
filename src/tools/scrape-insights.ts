@@ -1,6 +1,6 @@
 // Ottelukohtaiset taustatiedot kuponin kaikille kohteille → data/insights/<kuponki>.json
 //   - sarjataulukot (kokonais/koti/vieras) ja kauden tulokset: BetExplorer (staattinen HTML)
-//   - poissaolot: Valioliiga Fantasy Premier Leaguen JSON, muut sarjat FotMobin joukkuesivut
+//   - poissaolot: useasta lähteestä yhdistettynä (FPL, FotMobin joukkuesivut, Transfermarktin loukkaantuneet-taulukko)
 // Ei API-avaimia. Kaikki lähteet ovat "paras yritys": puuttuva osa jätetään pois ja merkitään huomautuksiin.
 //
 // Käyttö: npm run scrape:insights [-- --id <kuponki>]   (ilman --id: tämän päivän ja tulevat kupongit joille sarja tiedetään)
@@ -10,9 +10,9 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import type { Coupon } from '../engine/types.js';
 import { bestMatch } from '../scrape/names.js';
-import { getText } from '../scrape/http.js';
-import { leagueUrl, parseResults, parseStandings, resultsUrl, seasonStartYear, standingsAjaxUrl, standingsTs, type ResultRow, type TableKind } from '../scrape/be-standings.js';
-import { FOTMOB, FOTMOB_LEAGUES, FPL_BOOTSTRAP, FPL_FIXTURES, parseFotmobLeague, parseFotmobTeam, parseFplAbsences, type Absence, type FplAbsences } from '../scrape/absences.js';
+import { getText, getTextCurl } from '../scrape/http.js';
+import { SPORT_PREFIXES, leagueUrl, parseResults, parseStandings, resultsUrl, seasonStartYear, standingsAjaxUrl, standingsTs, type ResultRow, type TableKind } from '../scrape/be-standings.js';
+import { FOTMOB, FOTMOB_LEAGUES, FPL_BOOTSTRAP, FPL_FIXTURES, FPL_URL, TM_LEAGUES, fillFromFpl, mergeAbsenceLists, parseFotmobLeague, parseFotmobTeam, parseFplAbsences, parseTransfermarkt, sameAbsence, sortAbsences, tmAbsences, tmInjuryUrl, type Absence, type FplAbsences } from '../scrape/absences.js';
 import { buildTeamInsight, rankTeams, type LeagueRanking, type LeagueTables, type TeamInsight } from '../pipeline/insights.js';
 
 const root = new URL('../../', import.meta.url).pathname;
@@ -102,14 +102,16 @@ interface RunCtx {
   fpl: FplAbsences | null | undefined;
   fotmobTeams: Map<string, Array<{ id: number; name: string; pageUrl: string }> | null>;
   fotmobAbs: Map<number, Absence[] | null>;
+  /** Transfermarkt: liiga → seura → poissaolot (null = haku epäonnistui) */
+  tm: Map<string, Map<string, Absence[]> | null>;
 }
-const newCtx = (): RunCtx => ({ leagueCache: new Map(), fpl: undefined, fotmobTeams: new Map(), fotmobAbs: new Map() });
+const newCtx = (): RunCtx => ({ leagueCache: new Map(), fpl: undefined, fotmobTeams: new Map(), fotmobAbs: new Map(), tm: new Map() });
 
 /** Yhdistä uusi poissaololista edelliseen: säilytä "ensimmäinen havainto" ja merkitse uudet. */
 export function mergeFirstSeen(next: Absence[] | null, prev: Absence[] | null | undefined, now: string): Absence[] | null {
   if (!next) return null;
   return next.map((a) => {
-    const old = prev?.find((p) => p.player === a.player && p.source === a.source);
+    const old = prev?.find((p) => sameAbsence(p, a));
     // prev == null: ensimmäinen haku → tiedetään vain että tieto on olemassa, ei milloin se ilmestyi
     return { ...a, firstSeen: old ? (old.firstSeen ?? null) : prev ? now : null };
   });
@@ -165,8 +167,9 @@ export async function updateInsights(id: string, parts: ReadonlySet<Part>, ctx: 
         tSources.push({ label: `BetExplorer — ${labelOf(om.league)} (taulukot, tulokset)`, url: resultsUrl(om.league), part: 'tables' });
         const h = resolveName(hName, lg.tables.overall);
         const a = resolveName(aName, lg.tables.overall);
-        if (h) home = buildTeamInsight(h, 'home', lg.results, lg.tables);
-        if (a) away = buildTeamInsight(a, 'away', lg.results, lg.tables);
+        const opts = { history: true, hockey: SPORT_PREFIXES.some((p) => om.league!.startsWith(p)) };
+        if (h) home = buildTeamInsight(h, 'home', lg.results, lg.tables, opts);
+        if (a) away = buildTeamInsight(a, 'away', lg.results, lg.tables, opts);
         if (!h || !a) tNotes.push(`Ottelu ${om.n}: joukkuetta ei löytynyt taulukosta (${!h ? hName : ''}${!h && !a ? ', ' : ''}${!a ? aName : ''})`);
         for (const t of [home, away]) if (t) byLeague.set(om.league, [...(byLeague.get(om.league) ?? []), t]);
       } else if (prevM) {
@@ -185,9 +188,15 @@ export async function updateInsights(id: string, parts: ReadonlySet<Part>, ctx: 
     let homeAbs: Absence[] | null = prevM?.homeAbsences ?? null;
     let awayAbs: Absence[] | null = prevM?.awayAbsences ?? null;
     if (doAbs) {
-      let nh: Absence[] | null = null;
-      let na: Absence[] | null = null;
-      if (om.league === 'england/premier-league') {
+      const league = om.league;
+      const hn = home?.name ?? hName;
+      const an = away?.name ?? aName;
+      const lists: Record<'h' | 'a', Absence[][]> = { h: [], a: [] };
+      let fplSquadH: Parameters<typeof fillFromFpl>[1] | null = null;
+      let fplSquadA: Parameters<typeof fillFromFpl>[1] | null = null;
+
+      // 1) Fantasy Premier League (vain Valioliiga)
+      if (league === 'england/premier-league') {
         absAny = true;
         if (ctx.fpl === undefined) {
           try {
@@ -196,52 +205,99 @@ export async function updateInsights(id: string, parts: ReadonlySet<Part>, ctx: 
             ctx.fpl = parseFplAbsences(boot, fx);
           } catch (e) {
             ctx.fpl = null;
-            aNotes.push(`Valioliigan poissaolot: haku epäonnistui (${(e as Error).message})`);
+            aNotes.push(`FPL (Valioliigan poissaolot): haku epäonnistui (${(e as Error).message})`);
           }
         }
         if (ctx.fpl) {
           const fp = ctx.fpl;
-          aSources.push({ label: 'Fantasy Premier League (poissaolot, pelatut minuutit)', url: 'https://fantasy.premierleague.com/', part: 'absences' });
-          const pick = (n: string) => {
-            const k = bestMatch(n, fp.teamNames, 0.7)?.candidate;
-            return k ? (fp.byTeam.get(k) ?? []) : null;
-          };
-          nh = pick(home?.name ?? hName);
-          na = pick(away?.name ?? aName);
+          aSources.push({ label: 'Fantasy Premier League (poissaolot, pelatut minuutit)', url: FPL_URL, part: 'absences' });
+          const key = (n: string) => bestMatch(n, fp.teamNames, 0.7)?.candidate ?? null;
+          const kh = key(hn);
+          const ka = key(an);
+          if (kh) {
+            lists.h.push(fp.byTeam.get(kh) ?? []);
+            fplSquadH = fp.squads.get(kh) ?? null;
+          }
+          if (ka) {
+            lists.a.push(fp.byTeam.get(ka) ?? []);
+            fplSquadA = fp.squads.get(ka) ?? null;
+          }
           absOk = true;
         }
-      } else if (FOTMOB_LEAGUES[om.league]) {
+      }
+
+      // 2) FotMob (joukkuesivut)
+      const fm = FOTMOB_LEAGUES[league];
+      if (fm) {
         absAny = true;
-        const fm = FOTMOB_LEAGUES[om.league]!;
-        if (!ctx.fotmobTeams.has(om.league)) {
+        if (!ctx.fotmobTeams.has(league)) {
           try {
-            ctx.fotmobTeams.set(om.league, parseFotmobLeague(await getText(`${FOTMOB}/leagues/${fm.id}/table/${fm.slug}`, { desktop: true })));
+            ctx.fotmobTeams.set(league, parseFotmobLeague(await getText(`${FOTMOB}/leagues/${fm.id}/table/${fm.slug}`, { desktop: true })));
           } catch (e) {
-            ctx.fotmobTeams.set(om.league, null);
-            aNotes.push(`${labelOf(om.league)}: poissaolot, haku epäonnistui (${(e as Error).message})`);
+            ctx.fotmobTeams.set(league, null);
+            aNotes.push(`FotMob (${labelOf(league)}): poissaolot, haku epäonnistui (${(e as Error).message})`);
           }
         }
-        const refs = ctx.fotmobTeams.get(om.league);
-        if (refs) aSources.push({ label: `FotMob — ${labelOf(om.league)} (poissaolot)`, url: `${FOTMOB}/leagues/${fm.id}/overview/${fm.slug}`, part: 'absences' });
+        const refs = ctx.fotmobTeams.get(league);
+        if (refs) aSources.push({ label: `FotMob — ${labelOf(league)} (poissaolot)`, url: `${FOTMOB}/leagues/${fm.id}/overview/${fm.slug}`, part: 'absences' });
         const abs = async (n: string): Promise<Absence[] | null> => {
           if (!refs) return null;
           const ref = refs.find((r) => r.name === n) ?? refs.find((r) => r.name === bestMatch(n, refs.map((x) => x.name), 0.7)?.candidate);
           if (!ref) return null;
           if (!ctx.fotmobAbs.has(ref.id)) {
             try {
-              ctx.fotmobAbs.set(ref.id, parseFotmobTeam(await getText(`${FOTMOB}${ref.pageUrl}`, { desktop: true }), ref.id));
+              ctx.fotmobAbs.set(ref.id, parseFotmobTeam(await getText(`${FOTMOB}${ref.pageUrl}`, { desktop: true }), ref.id, `${FOTMOB}${ref.pageUrl}`));
             } catch (e) {
               ctx.fotmobAbs.set(ref.id, null);
-              aNotes.push(`${n}: poissaolot, haku epäonnistui (${(e as Error).message})`);
+              aNotes.push(`FotMob: ${n}: poissaolot, haku epäonnistui (${(e as Error).message})`);
             }
           }
           return ctx.fotmobAbs.get(ref.id) ?? null;
         };
-        nh = await abs(home?.name ?? hName);
-        na = await abs(away?.name ?? aName);
-        if (nh || na) absOk = true;
-      } else {
-        aNotes.push(`${labelOf(om.league)}: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)`);
+        const fh = await abs(hn);
+        const fa = await abs(an);
+        if (fh) lists.h.push(fh);
+        if (fa) lists.a.push(fa);
+        if (fh || fa) absOk = true;
+      }
+
+      // 3) Transfermarkt (sarjan loukkaantuneiden taulukko, kaikki seurat yhdellä sivulla)
+      const tmUrl = tmInjuryUrl(league);
+      if (tmUrl && TM_LEAGUES[league]) {
+        absAny = true;
+        if (!ctx.tm.has(league)) {
+          try {
+            const rows = parseTransfermarkt(await getTextCurl(tmUrl));
+            if (!rows.length) throw new Error('taulukko tyhjä tai muoto muuttunut');
+            ctx.tm.set(league, tmAbsences(rows));
+          } catch (e) {
+            ctx.tm.set(league, null);
+            aNotes.push(`Transfermarkt (${labelOf(league)}): poissaolot, haku epäonnistui (${(e as Error).message})`);
+          }
+        }
+        const byClub = ctx.tm.get(league);
+        if (byClub) {
+          aSources.push({ label: `Transfermarkt — ${labelOf(league)} (loukkaantuneet)`, url: tmUrl, part: 'absences' });
+          const clubs = [...byClub.keys()];
+          const pick = (n: string) => {
+            const c = bestMatch(n, clubs, 0.7)?.candidate;
+            return c ? (byClub.get(c) ?? []) : [];
+          };
+          lists.h.push(pick(hn));
+          lists.a.push(pick(an));
+          absOk = true;
+        }
+      }
+
+      const finish = (ls: Absence[][], squad: typeof fplSquadH): Absence[] | null => {
+        if (!ls.length) return null;
+        const merged = mergeAbsenceLists(ls);
+        return sortAbsences(squad ? fillFromFpl(merged, squad) : merged);
+      };
+      let nh: Absence[] | null = finish(lists.h, fplSquadH);
+      let na: Absence[] | null = finish(lists.a, fplSquadA);
+      if (!fm && !tmUrl && league !== 'england/premier-league') {
+        aNotes.push(`${labelOf(league)}: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)`);
       }
       // onnistunut haku korvaa, epäonnistunut jättää edellisen näkyviin
       if (nh) homeAbs = mergeFirstSeen(nh, prevM?.homeAbsences, now);
@@ -254,7 +310,7 @@ export async function updateInsights(id: string, parts: ReadonlySet<Part>, ctx: 
 
   const rankings = doTables ? [...byLeague.entries()].map(([lg, ts]) => rankTeams(lg, labelOf(lg), ts)) : prev!.rankings;
   if (matches.some((m) => m.homeAbsences || m.awayAbsences)) {
-    aNotes.push('Poissaolojen "tiedon lisäyspäivä" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. "Uusi" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa.');
+    aNotes.push('Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. "Tiedon lisäyspäivä" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. "Uusi" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa.');
   }
   const notesBy = {
     tables: doTables ? [...new Set(tNotes)] : (prev?.notesBy?.tables ?? []),

@@ -111,40 +111,127 @@ function recTable(t, role) {
   return `<div class="tw"><table class="rec"><thead><tr><th></th><th>Sija</th><th title="Voitot">V</th><th title="Tasapelit">T</th><th title="Häviöt">H</th><th>Maalit</th><th>Pist.</th></tr></thead><tbody>${row('Kausi', t.season.all, true)}${row('Kotona', t.season.home, role === 'KOTI')}${row('Vieraissa', t.season.away, role === 'VIERAS')}</tbody></table></div>`;
 }
 
-function absBlock(list) {
+/* Pelipaikat: lyhenteet (kuten käsin tehdyssä lomakkeessa) */
+const POS_LEGEND = [['MV', 'maalivahti'], ['OP', 'oikea puolustaja'], ['KP', 'keskipuolustaja (toppari)'], ['VP', 'vasen puolustaja'], ['KK', 'keskikenttä'], ['OH', 'oikea laitahyökkääjä'], ['VH', 'vasen laitahyökkääjä'], ['KH', 'keskushyökkääjä'], ['K', 'kärki'], ['P', 'puolustaja (tarkempaa paikkaa ei tiedossa)'], ['H', 'hyökkääjä (tarkempaa paikkaa ei tiedossa)']];
+const POS_FROM_FI = { maalivahti: 'MV', puolustaja: 'P', keskipuolustaja: 'KP', 'vasen puolustaja': 'VP', 'oikea puolustaja': 'OP', 'vasen laitapuolustaja': 'VP', 'oikea laitapuolustaja': 'OP', keskikenttäpelaaja: 'KK', 'puolustava keskikenttä': 'KK', 'hyökkäävä keskikenttä': 'KK', 'vasen laitahyökkääjä': 'VH', 'oikea laitahyökkääjä': 'OH', 'vasen laitakeskikenttä': 'VH', 'oikea laitakeskikenttä': 'OH', keskushyökkääjä: 'KH', hyökkääjä: 'H' };
+const posAbbr = (a) => a.pos || POS_FROM_FI[String(a.position || '').toLowerCase()] || '–';
+const SRC_SHORT = { FPL: 'FPL', FotMob: 'FotMob', Transfermarkt: 'Transfermarkt' };
+
+/** Vamman laatu (Transfermarkt, englanniksi) suomeksi */
+const TM_BODY = [[/cruciate/, 'ristisidevamma'], [/achilles/, 'akillesjännevamma'], [/hamstring/, 'takareisivamma'], [/knee/, 'polvivamma'], [/ankle/, 'nilkkavamma'], [/groin|adductor/, 'nivusvamma'], [/hip/, 'lonkkavamma'], [/thigh/, 'reisivamma'], [/calf/, 'pohjevamma'], [/shin/, 'säärivamma'], [/heel/, 'kantapäävamma'], [/foot|toe|metatars/, 'jalkavamma'], [/muscle|muscular/, 'lihasvamma'], [/hernia/, 'nivustyrä'], [/menisc/, 'nivelkierukkavamma'], [/shoulder/, 'olkapäävamma'], [/concuss/, 'aivotärähdys'], [/back/, 'selkävamma'], [/^ill\b|illness|virus|flu\b/, 'sairaus'], [/knock/, 'isku'], [/unknown/, 'vamma (laatu tuntematon)']];
+function bodyFi(en) {
+  const t = String(en || '').toLowerCase();
+  const hit = TM_BODY.find(([re]) => re.test(t));
+  if (!hit) return en || '';
+  return hit[1] + (/surgery/.test(t) ? ' (leikkaus)' : '');
+}
+/** Mitä on vialla: ensisijaisen lähteen sanoin, tarkennettuna Transfermarktin vammalla jos lähde ei kerro syytä */
+function whatFi(a) {
+  if (a.kind === 'suspension') return 'pelikielto';
+  if (a.source === 'Transfermarkt') return bodyFi(a.injury || a.reason);
+  const w = reasonFi(a)[0];
+  if (a.injury && (!w || /syytä ei ilmoitettu|^poissa$|^vamma \(ei tarkennettu\)$/.test(w))) return bodyFi(a.injury);
+  return w;
+}
+/** Lähteen oma paluuarvio suomeksi: [teksti, lähde] */
+function retFi(src, raw) {
+  if (!raw) return null;
+  if (src === 'Transfermarkt') return /^\d{4}-\d{2}-\d{2}$/.test(raw) ? dateFi(raw) : raw;
+  const t = /^Suspended/i.test(raw) ? reasonFi({ source: 'FPL', reason: raw })[1] : src === 'FotMob' ? reasonFi({ source: 'FotMob', kind: 'injury', reason: `Unavailable – expected return: ${raw}` })[1] : reasonFi({ source: 'FPL', reason: `Injury - ${raw}` })[1];
+  return t.replace(/^palaa (arviolta )?/, '').replace(/^paluupäivä tuntematon$/, 'tuntematon');
+}
+const SRC_ABBR = { FPL: 'FPL', FotMob: 'FotMob', Transfermarkt: 'TM' };
+/** Paluuarvio lähteittäin; samat arviot yhdistetään */
+function returnsFi(a) {
+  const ret = a.ret && Object.keys(a.ret).length ? a.ret : a.returns ? { [a.source]: a.returns } : {};
+  const by = new Map();
+  for (const k of ['Transfermarkt', 'FotMob', 'FPL']) {
+    const t = ret[k] ? retFi(k, ret[k]) : null;
+    if (t) by.set(t, [...(by.get(t) || []), SRC_ABBR[k]]);
+  }
+  return [...by].map(([t, ks]) => `${esc(t)} <i class="rs">(${ks.join(', ')})</i>`).join(' · ');
+}
+function srcLinks(a) {
+  const list = a.sources && a.sources.length ? a.sources : [{ name: a.source, url: '' }];
+  return list.map((x) => (x.url ? `<a class="src" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">${esc(SRC_SHORT[x.name] || x.name)}</a>` : `<span class="src">${esc(SRC_SHORT[x.name] || x.name)}</span>`)).join(' ');
+}
+/** Mistä lähteistä tämän sarjan poissaolot on tarkistettu (tyhjä lista ≠ "ei tietoa") */
+function absSourceNames(ins, x) {
+  if (!ins || !ins.sources || !x) return [];
+  const out = [];
+  for (const s of ins.sources) {
+    if (s.part !== 'absences') continue;
+    const l = String(s.label);
+    const name = /^Fantasy/.test(l) ? 'FPL' : /^FotMob/.test(l) ? 'FotMob' : /^Transfermarkt/.test(l) ? 'Transfermarkt' : null;
+    if (!name) continue;
+    if (name === 'FPL' ? x.league === 'england/premier-league' : l.includes(x.leagueLabel)) out.push(name);
+  }
+  return [...new Set(out)];
+}
+
+/** Poissaolotaulukko: pelaaja, pelipaikka (lyhenne), tärkeys 1–10, tila, päivämäärä, paluu ja lähteet linkkeinä. */
+function absTable(list, srcNames) {
   if (list == null) return '<p class="none">Poissaolotietoa ei ole saatavilla tästä sarjasta.</p>';
-  if (!list.length) return '<p class="none ok">Ei ilmoitettuja poissaoloja.</p>';
+  if (!list.length) return `<p class="none ok">Ei poissaoloja${srcNames && srcNames.length ? ` (tarkistettu: ${esc(srcNames.join(', '))})` : ''}.</p>`;
   const sorted = [...list].sort((a, b) => (b.importance ?? -1) - (a.importance ?? -1));
-  const cap = 8;
-  const items = sorted.slice(0, cap).map((a) => {
-    const [what, when] = reasonFi(a);
+  const rows = sorted.map((a) => {
     const flags = [isNew(a) ? '<span class="tag new">UUSI</span>' : '', isKey(a) ? '<span class="tag key">AVAIN</span>' : '', a.kind === 'suspension' ? '<span class="tag sus">PELIKIELTO</span>' : '', a.kind === 'doubtful' ? '<span class="tag dbt">EPÄVARMA</span>' : ''].join('');
-    const meta = [a.position, what, when, a.importance != null ? `tärkeys ${a.importance}/10 (${impWord(a)})` : '', a.since ? `tieto lisätty ${dateFi(a.since)}` : ''].filter(Boolean).join(' · ');
-    return `<li><b>${esc(a.player)}</b> ${flags}<small>${esc(meta)}</small></li>`;
+    const imp = a.importance != null ? `<b>${a.importance}</b><small>/10</small>` : '–';
+    const ret = returnsFi(a);
+    const what = [esc(whatFi(a)), a.since ? `lisätty ${esc(fdate(a.since))}` : ''].filter(Boolean).join(' · ');
+    return `<tr><td class="pl"><b>${esc(a.player)}</b> ${flags}<small>${what}</small>${ret ? `<small>Paluu: ${ret}</small>` : ''}<small class="srcs">Lähde: ${srcLinks(a)}</small></td><td class="po" title="${esc(a.position || '')}">${esc(posAbbr(a))}</td><td class="im" title="${a.importance != null ? esc(impWord(a)) : 'ei peliaikatietoa'}">${imp}</td></tr>`;
   }).join('');
-  return `<ul class="abs">${items}${list.length > cap ? `<li class="more">+ ${list.length - cap} muuta</li>` : ''}</ul>`;
+  return `<div class="tw"><table class="at"><thead><tr><th>Pelaaja</th><th title="Pelipaikka">Paikka</th><th title="Tärkeys 1–10, 10 = paras ja tärkein">Tärk.</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
-function last5(t) {
-  const rows = t.last10.slice(0, 5).map((l) => {
+/** Vastustajan sija ottelupäivänä: kokonais / koti- tai vierastaulukko (sen mukaan missä ottelu pelattiin) */
+function posPair(l) {
+  const tot = l.oppPos ? l.oppPos : '–';
+  const ven = l.oppVenuePos ? l.oppVenuePos : '–';
+  const where = l.oppVenue === 'K' ? 'koti' : 'vieras';
+  return `<span class="pp" title="Vastustaja ottelupäivänä: ${tot}. kokonaistaulukossa, ${ven}. ${where}taulukossa">${tot}/${ven}</span>`;
+}
+const UPSET_TAG = { upset_win: ['yllätysvoitto', 'good'], upset_loss: ['yllätystappio', 'warn'], draw_weaker: ['yllätystasapeli', 'warn'] };
+function matchRows(lines, tags) {
+  return lines.map((l) => {
     const w = RES_WORD[l.res];
-    return `<tr><td>${esc(fdate(l.date))}</td><td>${l.venue === 'K' ? 'Koti' : 'Vieras'}</td><td class="opp">${esc(l.opp)} <small>(${l.oppPos ? l.oppPos + '. sija' : '–'})</small></td><td class="sc"><span class="res ${l.res}">${w}</span> ${l.gf}–${l.ga}${l.ot ? ' <small>(JA)</small>' : ''}</td></tr>`;
+    const tg = tags && UPSET_TAG[l.cls] ? `<span class="q-tag ${UPSET_TAG[l.cls][1]}">${UPSET_TAG[l.cls][0]}</span>` : '';
+    return `<tr><td>${esc(fdate(l.date))}</td><td>${l.venue === 'K' ? 'Koti' : 'Vieras'}</td><td class="opp">${esc(l.opp)} ${posPair(l)}</td><td class="sc"><span class="res ${l.res}">${w}</span> ${l.gf}–${l.ga}${l.ot ? ' <small>(JA)</small>' : ''}${tg ? `<br>${tg}` : ''}</td></tr>`;
   }).join('');
-  return `<div class="tw"><table class="l5"><caption class="sr">Viimeiset 5 ottelua</caption><thead><tr><th>Pvm</th><th>Paikka</th><th>Vastustaja</th><th>Tulos</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+const l5Head = '<thead><tr><th>Pvm</th><th>Paikka</th><th>Vastustaja <small>(tot/koti tai vieras)</small></th><th>Tulos</th></tr></thead>';
+function last5(t) {
+  return `<div class="tw"><table class="l5"><caption class="sr">Viimeiset 5 ottelua</caption>${l5Head}<tbody>${matchRows(t.last10.slice(0, 5), true)}</tbody></table></div><p class="foot-note">Sulkeissa vastustajan sija ottelupäivänä: <b>kokonais/koti- tai vierastaulukko</b> (1/2 = kokonaistaulukossa 1., vierastaulukossa 2.).</p>`;
+}
+/** Koko kauden yllätykset samalla rivimuodolla */
+function upsetsBlock(t) {
+  const ups = (t.upsets || []).filter((l) => l.cls === 'upset_win' || l.cls === 'upset_loss');
+  if (!ups.length) return '';
+  return `<details class="ups-d"><summary>Kauden yllätykset (${ups.length})</summary><div class="tw"><table class="l5"><caption class="sr">Kauden yllätykset</caption>${l5Head}<tbody>${matchRows(ups, true)}</tbody></table></div></details>`;
+}
+/** Luonteen perustelu: koko kausi (viimeiset 10 painotettu) + viimeiset 10 sellaisenaan */
+function charLine(t) {
+  const sc = t.seasonChar;
+  const l10 = `viim. 10: ${t.expected} odotettua tulosta, ${t.surprises} yllätystä, ${t.drawsWeaker} tasapeliä heikomman kanssa`;
+  if (!sc) return l10;
+  return `koko kausi (${sc.rated} ottelua, viim. 10 painotettu): ${sc.surprises} yllätystä, ${sc.drawsWeaker} tasapeliä heikomman kanssa, ${sc.expected} odotettua tulosta<br><small>${l10}</small>`;
 }
 
-function teamBlock(role, name, t, abs, lg) {
+function teamBlock(role, name, t, abs, lg, srcNames) {
   const head = `<h3><span class="role">${role}</span> ${esc(name)}</h3>`;
-  if (!t) return `<div class="team">${head}<p class="none">Sarjataulukkotietoa ei saatu.</p>${absBlock(abs)}</div>`;
+  if (!t) return `<div class="team"><div class="box bx-stat">${head}<p class="none">Sarjataulukkotietoa ei saatu.</p></div><div class="box bx-abs"><h4>Poissa</h4>${absTable(abs, srcNames)}</div></div>`;
   const ch = characterOf(t, lg);
   const form = t.last10.slice(0, 5).reverse().map((l) => `<i class="fd ${l.res}" title="${esc(RES_WORD[l.res])} ${l.gf}–${l.ga} (${esc(l.opp)})">${l.res}</i>`).join('');
   const hockeyNote = t.last10.some((l) => l.ot) ? '<p class="foot-note">JA = ratkesi jatkoajalla; Vakiossa lasketaan tasapeliksi.</p>' : '';
-  return `<div class="team">${head}
-    ${recTable(t, role)}
-    <div class="kv"><span>Kunto</span><span class="formline"><span class="fds" aria-label="Viimeiset 5 tulosta, vanhin ensin">${form}</span> <b>${t.formPts}/${t.formMax} p · ${formWord(t)}</b></span></div>
-    <div class="kv"><span>Luonne</span><span>${ch ? `<b class="char ${ch[1]}">${ch[0]}</b> · ` : ''}viim. 10: ${t.expected} odotettua tulosta, ${t.surprises} yllätystä, ${t.drawsWeaker} tasapeliä heikomman kanssa</span></div>
-    <h4>Viimeiset 5 ottelua</h4>${last5(t)}${hockeyNote}
-    <h4>Poissa${abs && abs.length ? ` (${abs.length})` : ''}</h4>${absBlock(abs)}
+  return `<div class="team">
+    <div class="box bx-stat">${head}
+      ${recTable(t, role)}
+      <div class="kv"><span>Kunto</span><span class="formline"><span class="fds" aria-label="Viimeiset 5 tulosta, vanhin ensin">${form}</span> <b>${t.formPts}/${t.formMax} p · ${formWord(t)}</b></span></div>
+      <div class="kv"><span>Luonne</span><span>${ch ? `<b class="char ${ch[1]}">${ch[0]}</b> · ` : ''}${charLine(t)}</span></div>
+      ${upsetsBlock(t)}
+    </div>
+    <div class="box bx-last"><h4>Viimeiset 5 ottelua</h4>${last5(t)}${hockeyNote}</div>
+    <div class="box bx-abs"><h4>Poissa${abs && abs.length ? ` (${abs.length})` : ''}</h4>${absTable(abs, srcNames)}</div>
   </div>`;
 }
 
@@ -695,17 +782,48 @@ function renderFresh(r) {
   $('#fresh').innerHTML = `<h2 id="h-fresh">Tiedot päivitetty</h2><table class="fresh"><thead><tr><th>Tieto</th><th>Haettu</th><th>Tila</th></tr></thead><tbody>${body}</tbody></table><p class="legend">Päivitykset tihenevät sulkeutumista kohti: loukkaantumiset ja peliprosentit viimeisenä tuntina puolen tunnin välein. Sivu päivittyy automaattisesti, kun uusi data on julkaistu; avaa sivu uudelleen nähdäksesi tuoreimman.</p>`;
 }
 
+/** Sarjatilanne yhdessä solussa: sija, voitot-tasapelit-tappiot, maalit (tehdyt–päästetyt) */
+function recCell(rec, hi) {
+  if (!rec || !rec.played) return '<span class="sx">–</span>';
+  return `<span class="sx${hi ? ' hi' : ''}"><b>${rec.pos ? rec.pos + '.' : '–'}</b> <span class="vth">${rec.w}-${rec.d}-${rec.l}</span> <span class="gl">${rec.gf}–${rec.ga}</span></span>`;
+}
+function statCells(x) {
+  if (!x || !x.home || !x.away) return '<td class="st o">–</td><td class="st a">–</td><td class="st b">–</td><td class="st c">–</td>';
+  const one = (t, side) => ({ p: t.season && t.season.all ? t.season.all.played : t.played, all: t.season && t.season.all, home: t.season && t.season.home, away: t.season && t.season.away, side });
+  const H = one(x.home, 'home');
+  const A = one(x.away, 'away');
+  const stack = (f) => `${f(H, 'home')}${f(A, 'away')}`;
+  return `<td class="st o" data-l="Ott.">${stack((v) => `<span class="sx"><b>${v.p}</b></span>`)}</td>
+    <td class="st a" data-l="TOT">${stack((v) => recCell(v.all))}</td>
+    <td class="st b" data-l="KOTI">${stack((v) => recCell(v.home, v.side === 'home'))}</td>
+    <td class="st c" data-l="VIERAS">${stack((v) => recCell(v.away, v.side === 'away'))}</td>`;
+}
+
 function renderOverview(r) {
   const rows = r.matches.map((m, i) => {
     const x = insOf(r, m);
     const best = m.p ? argmax(m.p) : -1;
     const probs = [0, 1, 2].map((k) => `<td class="p" data-l="${SG[k]}">${m.p ? (k === best ? `<b>${pct(m.p[k])}</b>` : pct(m.p[k])) : '–'}</td>`).join('');
-    const pos = x && x.home && x.away ? `${x.home.pos}. – ${x.away.pos}.` : '–';
-    const ab = x ? `${x.homeAbsences ? x.homeAbsences.length : '?'} / ${x.awayAbsences ? x.awayAbsences.length : '?'}` : '–';
     const result = m.result ? `<br><small>Tulos ${esc(m.result)}</small>` : '';
-    return `<tr><td class="n"><a href="#ottelu-${m.n}">${m.n}</a></td><td class="t"><a href="#ottelu-${m.n}">${esc(nameOf(m, x, 'home'))} – ${esc(nameOf(m, x, 'away'))}</a>${x ? `<small>${esc(x.leagueLabel)}</small>` : ''}</td>${probs}<td class="sg"><span class="mini" data-mini="${m.n}"></span>${result}</td><td class="hs">${esc(pos)}</td><td class="hs">${esc(ab)}</td></tr>`;
+    return `<tr><td class="n"><a href="#ottelu-${m.n}">${m.n}</a></td><td class="t"><a href="#ottelu-${m.n}"><span class="tn">${esc(nameOf(m, x, 'home'))}</span><span class="tn">${esc(nameOf(m, x, 'away'))}</span></a>${x ? `<small>${esc(x.leagueLabel)}</small>` : ''}</td>${statCells(x)}${probs}<td class="sg"><span class="mini" data-mini="${m.n}"></span>${result}</td></tr>`;
   }).join('');
-  $('#overview').innerHTML = `<h2 id="h-ov">Kaikki ottelut</h2><table class="ov"><caption>Oma arvio prosentteina: 1 = kotivoitto, X = tasapeli, 2 = vierasvoitto. Lihavoitu = todennäköisin.</caption><thead><tr><th>#</th><th>Ottelu</th><th class="p">1</th><th class="p">X</th><th class="p">2</th><th>Lappu</th><th class="hs">Sijat<small>koti – vieras</small></th><th class="hs">Poissa<small>koti / vieras</small></th></tr></thead><tbody>${rows}</tbody></table>`;
+  const sub = '<small>sija · V-T-H · maalit</small>';
+  $('#overview').innerHTML = `<h2 id="h-ov">Kaikki ottelut</h2><table class="ov"><caption>Sarjatilanne joukkueittain (ylempi rivi koti, alempi vieras): <b>Ott.</b> = pelatut ottelut, <b>TOT</b> = koko kausi, <b>KOTI</b> / <b>VIERAS</b> = koti- ja vierastaulukko (lihavoitu = ottelun paikka). Oma arvio prosentteina: 1 = kotivoitto, X = tasapeli, 2 = vierasvoitto, lihavoitu = todennäköisin.</caption><thead><tr><th>#</th><th>Ottelu</th><th class="stc" title="Pelatut ottelut">Ott.</th><th class="stc">TOT${sub}</th><th class="stc">KOTI${sub}</th><th class="stc">VIERAS${sub}</th><th class="p">1</th><th class="p">X</th><th class="p">2</th><th>Lappu</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+/** Poissaolot omana taulukkonaan: kierroksen jokainen ottelu, kummankin joukkueen loukkaantuneet ja sairaat */
+function renderAbs(r) {
+  const ins = r.insights;
+  const blocks = r.matches.map((m) => {
+    const x = insOf(r, m);
+    if (!x) return '';
+    const sn = absSourceNames(ins, x);
+    const col = (role, name, list) => `<div class="am-col"><h4><span class="role">${role}</span> ${esc(name)}${list && list.length ? ` <span class="cnt">(${list.length})</span>` : ''}</h4>${absTable(list, sn)}</div>`;
+    return `<article class="am"><h3><a href="#ottelu-${m.n}"><span class="nr">${m.n}</span> ${esc(nameOf(m, x, 'home'))} – ${esc(nameOf(m, x, 'away'))}</a></h3><div class="am-cols">${col('KOTI', nameOf(m, x, 'home'), x.homeAbsences)}${col('VIERAS', nameOf(m, x, 'away'), x.awayAbsences)}</div></article>`;
+  }).join('');
+  if (!blocks) { $('#abs').innerHTML = ''; return; }
+  const legend = POS_LEGEND.map(([k, v]) => `<li><b>${k}</b> ${esc(v)}</li>`).join('');
+  $('#abs').innerHTML = `<h2 id="h-abs">Poissaolot</h2><p class="legend">Loukkaantuneet, sairaat ja pelikieltoon joutuneet kierroksen jokaisesta ottelusta: pelipaikka ja <b>tärkeys 1–10</b> (10 = paras ja tärkein; laskettu pelatuista minuuteista, vain Valioliiga). Tiedot haetaan useasta lähteestä (FPL, FotMob, Transfermarkt), ja jokaisen pelaajan lähteet ovat linkkeinä (<a href="#lahteet">lähdelista</a>).</p>${blocks}<div class="pos-legend"><h4>Pelipaikkojen lyhenteet</h4><ul>${legend}</ul></div>`;
 }
 
 function renderCards(r) {
@@ -721,7 +839,7 @@ function renderCards(r) {
     const probs = `<div class="probs">${probRow('Oma arvio', m.p, m.basis === 'crowd' ? 'ei omaa arviota' : '', m.n)}${probRow('Kertoimet', m.market, '', m.n)}${probRow('Tilastomalli', m.model, '', m.n)}${probRow('Pelaajat', m.crowd, m.crowdEstimated ? 'arvio' : '', m.n)}</div>`;
     const flags = flagsFor(r, m, x).map(([k, t]) => `<li class="fl ${k}">${esc(t)}</li>`).join('');
     const teams = x
-      ? `<div class="teams">${teamBlock('KOTI', nameOf(m, x, 'home'), x.home, x.homeAbsences, lg)}${teamBlock('VIERAS', nameOf(m, x, 'away'), x.away, x.awayAbsences, lg)}</div>`
+      ? `<div class="teams">${teamBlock('KOTI', nameOf(m, x, 'home'), x.home, x.homeAbsences, lg, absSourceNames(ins, x))}${teamBlock('VIERAS', nameOf(m, x, 'away'), x.away, x.awayAbsences, lg, absSourceNames(ins, x))}</div>`
       : '<p class="none">Tälle ottelulle ei ole sarjataulukko- eikä poissaolotietoja (esim. cup-ottelu tai sarja jota lähteet eivät kata).</p>';
     return `<article class="card" id="ottelu-${m.n}">${head}${lead}${probs}${flags ? `<ul class="flags">${flags}</ul>` : ''}${teams}</article>`;
   }).join('');
@@ -732,9 +850,10 @@ function renderNotes(r) {
   const how = `<div class="how"><h2>Näin luet tämän</h2><ul>
     <li><b>Oma arvio</b>: kertoimista ja tilastomallista yhdistetty todennäköisyys. <b>Pelaajat</b>: muiden pelaajien rivit prosentteina. Jos oma arvio on selvästi suurempi kuin pelaajien, merkki on edullinen, koska sen osuessa voitto jaetaan harvempien kesken.</li>
     <li><b>Rivissä</b> on ehdotettu rivi, <b>todennäköisin</b> on pelkästään todennäköisin merkki. Ne voivat olla eri merkkejä.</li>
-    <li><b>Kunto</b>: 5 viimeisestä ottelusta saadut pisteet (voitto 3, tasapeli 1), enintään 15. <b>Ennustettava / ailahteleva</b>: miten usein joukkue on tehnyt odotetun tuloksen sarjasijojen perusteella.</li>
+    <li><b>Kunto</b>: 5 viimeisestä ottelusta saadut pisteet (voitto 3, tasapeli 1), enintään 15.</li>
+    <li><b>Ennustettava</b>: ei häviä huonommalle ja suoritukset ovat tasaisia. <b>Ailahteleva</b>: häviää huonommalle tai voittaa paremman, myös yllätystasapelit (tasapeli heikomman kanssa) huomioiden. Luonne lasketaan koko kauden otteluista niin, että 10 viimeistä painaa eniten; vastustajan sija on ottelupäivän sija (kokonais- ja koti- tai vierastaulukko), ei nykyinen. Alkukauden ottelut, joissa jommallakummalla on alle 4 ottelua pelattuna, jätetään pois.</li>
     <li><b>UUSI</b>: poissaolo ilmestyi listalle viimeisen ${NEW_ABSENCE_HOURS} tunnin aikana. <b>AVAIN</b>: pelaaja on pelannut suuren osan joukkueen minuuteista (Valioliiga).</li></ul></div>`;
-  const src = ins && ins.sources && ins.sources.length ? `<p class="links noprint">Lähteet: ${ins.sources.map((s) => link(s.url, s.label)).join(' · ')}</p>` : '';
+  const src = ins && ins.sources && ins.sources.length ? `<p class="links noprint" id="lahteet">Lähteet: ${ins.sources.map((s) => link(s.url, s.label)).join(' · ')}</p>` : '';
   const notes = ins && ins.notes && ins.notes.length ? `<ul class="ins-notes">${ins.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : '';
   $('#notes').innerHTML = how + src + notes;
   $('#printed').textContent = `Tulostettu ${new Date().toLocaleString('fi-FI', { dateStyle: 'short', timeStyle: 'short' })}. Ihanus1.0 – ei takuuta voitosta, pelaa harkiten.`;
@@ -748,6 +867,7 @@ function render() {
   renderSlip(r);
   renderFresh(r);
   renderOverview(r);
+  renderAbs(r);
   renderCards(r);
   renderNotes(r);
   applySlip();

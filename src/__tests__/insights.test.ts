@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { parseResults, parseStandings, standingsTs } from '../scrape/be-standings.js';
-import { buildTeamInsight, classify, rankTeams, teamLines, type LeagueTables } from '../pipeline/insights.js';
-import { parseFplAbsences, positionFromCodes } from '../scrape/absences.js';
+import { buildHistory, buildTeamInsight, classify, rankTeams, teamLines, type LeagueTables } from '../pipeline/insights.js';
+import { mergeAbsenceLists, parseFplAbsences, parseTransfermarkt, positionFromCodes, sameName, tmAbsences, type Absence } from '../scrape/absences.js';
 import type { ResultRow, StandingRow } from '../scrape/be-standings.js';
 
 const resultsHtml = `<table class="table-main"><tr><th class="h-text-left" colspan="2">18. Round</th><th>1</th></tr>
@@ -125,5 +125,134 @@ describe('poissaolot', () => {
     expect(positionFromCodes('CDM,CM')).toBe('puolustava keskikenttä');
     expect(positionFromCodes('GK')).toBe('maalivahti');
     expect(positionFromCodes(null)).toBeNull();
+  });
+});
+
+const rr = (date: string, home: string, away: string, hg: number, ag: number, ot = false): ResultRow => ({ round: null, date, home, away, hg, ag, ot, url: '' });
+
+describe('ottelupäivän sarjataulukko (buildHistory)', () => {
+  // 1.8.: A 2–0 B, C 1–1 D;  8.8.: A 0–1 C, B 3–0 D
+  const res = [rr('2026-08-08', 'B', 'D', 3, 0), rr('2026-08-08', 'A', 'C', 0, 1), rr('2026-08-01', 'C', 'D', 1, 1), rr('2026-08-01', 'A', 'B', 2, 0)];
+  const h = buildHistory(res);
+
+  it('päivän taulukko lasketaan ennen sen päivän otteluita', () => {
+    const first = h('2026-08-01')!;
+    expect([...first.overall.values()].every((r) => r.played === 0)).toBe(true);
+    const second = h('2026-08-08')!;
+    expect(second.overall.get('A')).toMatchObject({ rank: 1, played: 1, gf: 2, ga: 0 });
+    // C ja D 1 p, maaliero 0, tehdyt 1 → nimi ratkaisee; B (−2) viimeinen
+    expect(['C', 'D', 'B'].map((n) => second.overall.get(n)!.rank)).toEqual([2, 3, 4]);
+  });
+  it('koti- ja vierastaulukko erikseen', () => {
+    const second = h('2026-08-08')!;
+    expect(second.home.get('A')).toMatchObject({ rank: 1, played: 1 });
+    expect(second.home.get('B')).toMatchObject({ played: 0 });
+    expect(second.away.get('D')).toMatchObject({ rank: 1, played: 1 });
+    expect(second.away.get('B')).toMatchObject({ rank: 4, played: 1, ga: 2 });
+  });
+  it('tuntematon päivä → null', () => {
+    expect(h('2026-09-09')).toBeNull();
+  });
+  it('jääkiekko: jatkoaikavoitto 2 p, jatkoaikatappio 1 p', () => {
+    const hk = buildHistory([rr('2026-10-02', 'C', 'D', 1, 0), rr('2026-10-01', 'A', 'B', 3, 2, true)], true);
+    const s = hk('2026-10-02')!;
+    expect(s.overall.get('A')!.rank).toBe(1);
+    expect(s.overall.get('B')!.rank).toBe(2); // 1 p > 0 p
+    expect(s.overall.get('C')!.rank).toBe(3);
+  });
+  it('viralliset pistevähennykset otetaan huomioon', () => {
+    // A voitti B:n (3 p) mutta virallisessa taulukossa on −1 p (4 p vähennys) → A putoaa ilman pisteitä olevien C:n ja D:n taakse
+    const official: StandingRow[] = [
+      { name: 'A', rank: 4, played: 1, w: 1, d: 0, l: 0, gf: 1, ga: 0, pts: -1 },
+      { name: 'B', rank: 3, played: 1, w: 0, d: 0, l: 1, gf: 0, ga: 1, pts: 0 },
+    ];
+    const res = [rr('2026-08-02', 'C', 'D', 0, 0), rr('2026-08-01', 'A', 'B', 1, 0)];
+    expect(buildHistory(res)('2026-08-02')!.overall.get('A')!.rank).toBe(1);
+    expect(buildHistory(res, false, official)('2026-08-02')!.overall.get('A')!.rank).toBe(4);
+  });
+});
+
+describe('luonne ottelupäivän sijoilla', () => {
+  const tbl = (names: string[]): StandingRow[] => names.map((name, i) => ({ name, rank: i + 1, played: 10, w: 5, d: 3, l: 2, gf: 15 - i, ga: 8 + i, pts: 18 - i }));
+  const now: LeagueTables = { overall: tbl(['A', 'B', 'C', 'D']), home: tbl(['A', 'B', 'C', 'D']), away: tbl(['A', 'B', 'C', 'D']) };
+
+  it('alkukauden ottelu (alle 4 pelattua) jää luokittelematta, myöhempi luokitellaan ottelupäivän sijalla', () => {
+    // 5 kierrosta A–D vastaan eri pareilla, jotta kaikilla on ≥4 ottelua ennen viimeistä päivää
+    const res: ResultRow[] = [];
+    const teams = ['A', 'B', 'C', 'D'];
+    let day = 1;
+    for (let round = 0; round < 5; round++) {
+      for (const [i, j] of [[0, 1], [2, 3]] as const) res.push(rr(`2026-09-${String(day).padStart(2, '0')}`, teams[(i + round) % 4]!, teams[(j + round) % 4]!, 1, 0));
+      day++;
+    }
+    const lines = teamLines('A', res, now, buildHistory(res));
+    expect(lines).toHaveLength(5);
+    const oldest = lines[lines.length - 1]!;
+    expect(oldest.cls).toBe('unrated');
+    expect(lines[0]!.cls).not.toBe('unrated');
+    expect(lines[0]!.ownPos).toBeGreaterThan(0);
+    expect(lines[0]!.oppPos).toBeGreaterThan(0);
+  });
+  it('ilman historiaa vanha käytös säilyy (nykyiset sijat, ei unrated)', () => {
+    const res = [rr('2026-11-01', 'C', 'D', 2, 0)];
+    expect(teamLines('C', res, now)[0]!.cls).toBe('expected_win');
+  });
+  it('kauden luonne: ottelupäivän sijat tallentuvat, alkukauden ottelut eivät laske luokiteltuihin', () => {
+    const res = [rr('2026-11-01', 'A', 'B', 1, 0)];
+    const t = buildTeamInsight('A', 'home', res, now, { history: true });
+    expect(t).not.toBeNull();
+    expect(t!.seasonChar).toBeDefined();
+    expect(t!.seasonChar!.rated).toBe(0); // 0 ottelua pelattu ennen ottelua → unrated
+  });
+});
+
+describe('Transfermarkt ja usean lähteen poissaolot', () => {
+  const tmHtml = `<table class="items"><tbody>
+<tr class="odd"><td><table class="inline-table"><tr><td rowspan="2"><img></td><td class="hauptlink"><a title="Matheus Nunes" href="/matheus-nunes/profil/spieler/1">Matheus Nunes</a></td></tr><tr><td>Right-Back</td></tr></table></td><td class="zentriert"><a title="Manchester City" href="/manchester-city/startseite/verein/281"><img></a></td><td class="links">Hamstring injury</td><td class="zentriert">28/12/2026</td><td class="rechts">€45.00m</td></tr>
+<tr class="even"><td><table class="inline-table"><tr><td rowspan="2"><img></td><td class="hauptlink"><a title="Rayan Cherki" href="/rayan-cherki/profil/spieler/2">Rayan Cherki</a></td></tr><tr><td>Attacking Midfield</td></tr></table></td><td class="zentriert"><a title="Manchester City" href="/manchester-city/startseite/verein/281"><img></a></td><td class="links">unknown injury</td><td class="zentriert"></td><td class="rechts">€50.00m</td></tr>
+</tbody></table>`;
+
+  it('Transfermarkt: pelaaja, paikka, vamma, paluupäivä ja linkki luetaan', () => {
+    const rows = parseTransfermarkt(tmHtml);
+    expect(rows).toHaveLength(2);
+    expect(rows[0]).toMatchObject({ player: 'Matheus Nunes', position: 'Right-Back', club: 'Manchester City', injury: 'Hamstring injury', until: '2026-12-28', valueEur: 45_000_000 });
+    expect(rows[0]!.url).toBe('https://www.transfermarkt.com/matheus-nunes/profil/spieler/1');
+    expect(rows[1]!.until).toBeNull();
+  });
+  it('Transfermarkt → poissaolo: pelipaikan lyhenne, lähde linkkeineen ja oma paluuarvio', () => {
+    const m = tmAbsences(parseTransfermarkt(tmHtml)).get('Manchester City')!;
+    expect(m[0]).toMatchObject({ player: 'Matheus Nunes', pos: 'OP', position: 'oikea puolustaja', source: 'Transfermarkt', ret: { Transfermarkt: '2026-12-28' } });
+    expect(m[0]!.sources![0]!.url).toContain('transfermarkt.com');
+    expect(m[1]!.pos).toBe('KK');
+  });
+  it('nimien täsmäytys: sukunimi ⊂ koko nimi, lyhenne ja aksentit; eri pelaajat eivät yhdisty', () => {
+    expect(sameName('Hickey', 'Aaron Hickey')).toBe(true);
+    expect(sameName('J.Timber', 'Jurriën Timber')).toBe(true);
+    expect(sameName('Matheus Nunes', 'Nunes')).toBe(true);
+    expect(sameName('Cherki', 'Rayan Cherki')).toBe(true);
+    expect(sameName('Nunes', 'Gabriel Martinelli')).toBe(false);
+    expect(sameName('X', 'Y')).toBe(false);
+    expect(sameName('X', 'X')).toBe(true);
+  });
+  it('yhdistäminen: ensisijaisen lähteen tiedot pysyvät, lähteet ja paluuarviot kerätään, tarkin paikka voittaa', () => {
+    const base = { kind: 'injury' as const, since: null, chance: null, importance: null, key: [], full: null, injury: null };
+    const fpl: Absence = { ...base, player: 'Nunes', position: 'keskikenttäpelaaja', pos: 'KK', reason: 'Knee injury - Expected back 20 Dec', returns: 'Expected back 20 Dec', source: 'FPL', sources: [{ name: 'FPL', url: 'https://fantasy.premierleague.com/statistics' }], importance: 6, ret: { FPL: 'Expected back 20 Dec' } };
+    const tm = tmAbsences(parseTransfermarkt(tmHtml)).get('Manchester City')![0]!;
+    const out = mergeAbsenceLists([[fpl], [tm]]);
+    expect(out).toHaveLength(1);
+    const a = out[0]!;
+    expect(a.source).toBe('FPL');
+    expect(a.player).toBe('Matheus Nunes'); // pisin nimi
+    expect(a.importance).toBe(6);
+    expect(a.pos).toBe('OP'); // tarkka paikka (OP) voittaa epätarkan (KK ei ole "tiukka" mutta OP on)
+    expect(a.sources!.map((x) => x.name)).toEqual(['FPL', 'Transfermarkt']);
+    expect(a.ret).toEqual({ Transfermarkt: '2026-12-28', FPL: 'Expected back 20 Dec' });
+    expect(a.injury).toBe('Hamstring injury');
+  });
+  it('yhdistäminen: eri pelaajat pysyvät erillään eikä syötettä muuteta', () => {
+    const tm = tmAbsences(parseTransfermarkt(tmHtml)).get('Manchester City')!;
+    const before = JSON.stringify(tm);
+    expect(mergeAbsenceLists([tm, []])).toHaveLength(2);
+    expect(JSON.stringify(tm)).toBe(before);
   });
 });

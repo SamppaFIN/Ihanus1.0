@@ -36,7 +36,7 @@ function initTheme() {
 /* ---------- Taustatiedot: poissaolot, viimeiset ottelut, ennustettavuus ---------- */
 const fdate = (iso) => { const [, m, d] = iso.split('-').map(Number); return `${d}.${m}.`; };
 const KIND_FI = { injury: 'loukkaantunut', doubtful: 'epävarma', suspension: 'pelikielto', unavailable: 'poissa' };
-const CLS_FI = { expected_win: ['Odotettu voitto', 'good'], expected_loss: ['Odotettu tappio', ''], upset_win: ['Yllätysvoitto', 'good'], upset_loss: ['Yllätystappio', 'warn'], draw_weaker: ['Tasapeli heikomman kanssa', 'warn'], draw_stronger: ['Tasapeli vahvemman kanssa', ''] };
+const CLS_FI = { expected_win: ['Odotettu voitto', 'good'], expected_loss: ['Odotettu tappio', ''], upset_win: ['Yllätysvoitto', 'good'], upset_loss: ['Yllätystappio', 'warn'], draw_weaker: ['Tasapeli heikomman kanssa', 'warn'], draw_stronger: ['Tasapeli vahvemman kanssa', ''], unrated: ['Alkukausi, ei luokiteltu', ''] };
 const RES_FI = { V: 'V', T: 'T', H: 'H' };
 const insOf = (r, m) => (r.insights && r.insights.matches.find((x) => x.n === m.n)) || null;
 const num1 = (x) => nf(x % 1 ? 1 : 0).format(x);
