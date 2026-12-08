@@ -68,17 +68,68 @@ table { border-collapse: collapse; width: 100%; }
 .fresh .na { color: var(--muted); font-style: italic; }
 
 /* Yhteenvetotaulukko */
-.ov th, .ov td { padding: .4rem .35rem; border-bottom: 2px solid var(--line); text-align: left; vertical-align: middle; }
+.ov th, .ov td { padding: .35rem .25rem; border-bottom: 2px solid var(--line); text-align: left; vertical-align: middle; }
 .ov thead th { background: var(--paper); font-size: .8rem; line-height: 1.2; }
 .ov td.n { font-weight: 800; font-size: 1.1rem; width: 2rem; }
 .ov td.n a, .ov td.t a { text-decoration: none; color: var(--ink); }
 .ov td.t { font-weight: 700; }
 .ov caption { text-align: left; font-size: .85rem; color: var(--muted); padding-bottom: .3rem; }
-.ov .p { text-align: center; font-size: 1.05rem; padding-left: .15rem; padding-right: .15rem; }
-.ov td.p b { font-size: 1.2rem; text-decoration: underline; text-decoration-thickness: 3px; }
+.ov .p { text-align: center; font-size: .95rem; padding-left: .1rem; padding-right: .1rem; }
+.ov td.p b { font-size: 1.1rem; text-decoration: underline; text-decoration-thickness: 3px; }
 .ov td.sg { text-align: center; }
 .ov td.hs { font-size: .95rem; white-space: nowrap; }
 .ov tbody tr:nth-child(even) { background: #fafcff; }
+.ov td.t .tn { display: block; white-space: nowrap; }
+.ov td.t .tn + .tn { margin-top: .1rem; }
+.ov td.t small { display: block; font-weight: 400; color: var(--muted); font-size: .78rem; margin-top: .1rem; }
+.ov th.stc { text-align: left; }
+.ov th.stc small { display: block; font-weight: 400; text-transform: none; color: var(--muted); font-size: .66rem; white-space: nowrap; }
+.ov td.st { font-size: .76rem; line-height: 1.45; white-space: nowrap; }
+.ov td.st .sx { display: block; padding: 0 .12rem; border-radius: .25rem; }
+.ov td.st .sx b { font-size: .9rem; }
+.ov td.st .sx.hi { background: var(--newbg); font-weight: 700; }
+.ov td.st .vth { margin: 0 .05rem; }
+.ov td.st .gl { color: var(--muted); }
+.ov td.st.o { text-align: center; }
+#overview { overflow-x: auto; }
+
+/* Laatikot ja yllätystagit */
+.box { border: 2px solid var(--line); border-radius: .5rem; padding: .45rem .55rem .55rem; margin-top: .6rem; min-width: 0; }
+.team > .box:first-child { margin-top: 0; }
+.box h4 { margin-top: 0; }
+.bx-stat { background: #f7faff; border-color: var(--navy); }
+.q-tag { display: inline-block; font-size: .7rem; font-weight: 700; padding: 0 .35rem; border-radius: .3rem; border: 1.5px solid currentColor; margin-top: .1rem; }
+.q-tag.good { color: var(--good); }
+.q-tag.warn { color: var(--warn); }
+.ups-d { margin-top: .4rem; }
+.ups-d summary { cursor: pointer; font-weight: 700; color: var(--navy); min-height: 2rem; display: flex; align-items: center; }
+.l5 th small { text-transform: none; font-weight: 400; }
+
+/* Poissaolotaulukko */
+.at { font-size: .9rem; }
+.at th { text-align: left; font-size: .72rem; text-transform: uppercase; color: var(--muted); padding: .15rem .25rem; border-bottom: 2px solid var(--line); }
+.at td { padding: .3rem .25rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.at td.pl small { display: block; color: var(--muted); font-size: .8rem; line-height: 1.3; }
+.at td.pl small.srcs { margin-top: .1rem; }
+.at td.po { text-align: center; font-weight: 800; width: 2.6rem; white-space: nowrap; }
+.at td.im { text-align: center; width: 3.2rem; white-space: nowrap; font-size: 1.05rem; }
+.at td.im small { color: var(--muted); font-size: .75rem; display: inline; }
+.pp { color: var(--muted); font-weight: 400; font-size: .85em; white-space: nowrap; }
+.pp::before { content: '('; }
+.pp::after { content: ')'; }
+.cnt { color: var(--muted); font-weight: 400; }
+.src { font-size: .78rem; font-weight: 700; }
+.rs { font-style: normal; color: var(--muted); font-size: .75em; }
+.am { border: 2px solid var(--line); border-radius: .5rem; margin: .6rem 0; break-inside: avoid; }
+.am h3 { margin: 0; padding: .35rem .6rem; background: var(--paper); font-size: 1.05rem; border-bottom: 2px solid var(--line); }
+.am h3 a { color: var(--ink); text-decoration: none; display: flex; align-items: center; gap: .5rem; }
+.am-cols { display: grid; grid-template-columns: 1fr 1fr; }
+.am-col { padding: .4rem .6rem .6rem; min-width: 0; }
+.am-col + .am-col { border-left: 2px solid var(--line); }
+.am-col h4 { margin: 0 0 .3rem; }
+.pos-legend { margin-top: .6rem; }
+.pos-legend ul { columns: 2; list-style: none; padding-left: .2rem; font-size: .9rem; }
+.pos-legend li { break-inside: avoid; margin: .1rem 0; }
 
 /* Ottelukortti */
 .card { border: 3px solid var(--navy); border-radius: .9rem; margin: 1.1rem 0; background: #fff; overflow: hidden; scroll-margin-top: 4.2rem; }
@@ -357,6 +408,8 @@ html[data-embed="side"] .dock .btn.small { font-size: .85em; }
 
 /* Kapea näyttö */
 @media (max-width: 760px) {
+  .am-cols { grid-template-columns: 1fr; }
+  .am-col + .am-col { border-left: 0; border-top: 2px solid var(--line); }
   .teams { grid-template-columns: 1fr; }
   .team + .team { border-left: 0; border-top: 3px solid var(--navy); }
   .pr { grid-template-columns: 1fr; gap: .15rem; }
@@ -378,20 +431,32 @@ html[data-embed="side"] .dock .btn.small { font-size: .85em; }
   .fresh th { font-size: 1rem; }
   .fresh td[colspan] { display: block; }
   .hs { display: none; }
-  /* Yhteenveto kapealla näytöllä: jokainen ottelu kaksirivisenä, ei vaakavieritystä isollakaan tekstillä */
+  /* Yhteenveto kapealla näytöllä: jokainen ottelu kolmirivisenä (nimet, todennäköisyydet, sarjatilanne), ei vaakavieritystä isollakaan tekstillä */
   .ov, .ov tbody { display: block; }
   .ov thead { display: none; }
   .ov caption { display: block; }
-  .ov tr { display: grid; grid-template-columns: 2rem repeat(3, minmax(0, 1fr)) 3rem; grid-template-areas: 'n t t t sg' '. a b c sg'; align-items: center; border-bottom: 2px solid var(--line); padding: .25rem 0; }
+  .ov tr { display: grid; grid-template-columns: 2rem repeat(6, minmax(0, 1fr)) 3rem; grid-template-areas: 'n t t t t t t sg' '. p1 p1 p2 p2 p3 p3 sg' '. o a a b b c c'; align-items: start; border-bottom: 2px solid var(--line); padding: .25rem 0; }
   .ov td { border: 0; padding: .1rem .2rem; }
   .ov td:nth-child(1) { grid-area: n; }
   .ov td:nth-child(2) { grid-area: t; }
-  .ov td:nth-child(3) { grid-area: a; }
-  .ov td:nth-child(4) { grid-area: b; }
-  .ov td:nth-child(5) { grid-area: c; }
-  .ov td:nth-child(6) { grid-area: sg; }
-  .ov td.p { text-align: left; font-size: .95rem; }
+  .ov td:nth-child(3) { grid-area: o; }
+  .ov td:nth-child(4) { grid-area: a; }
+  .ov td:nth-child(5) { grid-area: b; }
+  .ov td:nth-child(6) { grid-area: c; }
+  .ov td:nth-child(7) { grid-area: p1; }
+  .ov td:nth-child(8) { grid-area: p2; }
+  .ov td:nth-child(9) { grid-area: p3; }
+  .ov td:nth-child(10) { grid-area: sg; }
+  .ov td.p { text-align: left; font-size: .95rem; align-self: center; }
   .ov td.p::before { content: attr(data-l) ' '; color: var(--muted); font-weight: 700; font-size: .8rem; }
+  .ov td.st { font-size: .72rem; padding: .1rem .1rem; line-height: 1.3; white-space: nowrap; }
+  .ov td.st::before { content: attr(data-l); display: block; color: var(--muted); font-weight: 700; font-size: .66rem; letter-spacing: .03em; }
+  .ov td.st .sx { margin-top: .1rem; min-height: 2.7em; }
+  .ov td.st .sx b { font-size: 1em; }
+  .ov td.st .gl { display: block; }
+  .ov td.st.o { text-align: left; }
+  .ov td.t small { display: inline; margin-left: .4rem; }
+  .pos-legend ul { columns: 1; }
   .kv { grid-template-columns: 1fr; gap: 0; }
   .picks { width: 100%; justify-content: flex-start; }
 }
@@ -462,6 +527,26 @@ html[data-embed="side"] .dock .btn.small { font-size: .85em; }
   .mini { min-width: 1.6rem; height: 1.6rem; font-size: .95rem; border-width: 2px; }
   .mini, .pk .mini { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .seg.picked { outline: 2px solid #000; outline-offset: -2px; }
+  .box { padding: .2rem .35rem .3rem; margin-top: .3rem; border-width: 1px; }
+  .bx-stat { background: #fff; }
+  .ups-d { display: none; }
+  .card .bx-abs { display: none; }
+  .at { font-size: .74rem; }
+  .at th { font-size: .62rem; padding: .05rem .2rem; }
+  .at td { padding: .06rem .2rem; }
+  .at td.pl small { display: inline; font-size: .68rem; margin-left: .25rem; line-height: 1.2; }
+  .at td.pl small.srcs { display: none; }
+  .at td.pl .tag { font-size: .6rem; padding: 0 .2rem; }
+  .at td.po, .at td.im { font-size: .74rem; width: auto; }
+  .am-col h4 { font-size: .75rem; margin: 0 0 .1rem; }
+  .am { margin: .25rem 0; border-width: 1px; }
+  .am h3 { padding: .15rem .4rem; font-size: .95rem; }
+  .am-cols { grid-template-columns: 1fr 1fr !important; }
+  .am-col { padding: .2rem .4rem .3rem; }
+  .am-col + .am-col { border-left: 1px solid var(--line) !important; border-top: 0 !important; }
+  .pos-legend { break-inside: avoid; }
+  .pos-legend ul { font-size: .74rem; }
+  .ov td.st { font-size: .74rem; }
   .abs { gap: .15rem; }
   .abs li { padding: .1rem .3rem; font-size: .82rem; break-inside: avoid; }
   .abs li small { display: inline; margin-left: .25rem; }
