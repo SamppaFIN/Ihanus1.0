@@ -295,9 +295,8 @@ export function parseTransfermarkt(html: string): TmRow[] {
   const i = html.indexOf('class="items"');
   if (i < 0) return [];
   const out: TmRow[] = [];
-  const re = /<tr class="(?:odd|even)">(.*?)<\/tr>\s*(?=<tr class="(?:odd|even)"|<\/tbody>)/gs;
-  for (const m of html.slice(i).matchAll(re)) {
-    const r = m[1]!;
+  // Rivi = kaksi päärivi-luokkaa erottavaa väli. Selaimen DOM lisää pelaajan sisäkkäiseen taulukkoon <tbody>:n, joten rivin loppua ei haeta </tr>:stä.
+  for (const r of html.slice(i).split(/<tr class="(?:odd|even)">/).slice(1)) {
     const who = r.match(/<a title="([^"]+)" href="(\/[^"]+\/profil\/spieler\/\d+)"/);
     const club = r.match(/<a title="([^"]+)" href="\/[^"]+\/startseite\/verein\/\d+"/);
     if (!who || !club) continue;

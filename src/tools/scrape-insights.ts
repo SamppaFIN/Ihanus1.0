@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import type { Coupon } from '../engine/types.js';
 import { bestMatch } from '../scrape/names.js';
-import { getText, getTextCurl } from '../scrape/http.js';
+import { getText, getTextBrowser, getTextCurl } from '../scrape/http.js';
 import { SPORT_PREFIXES, leagueUrl, parseResults, parseStandings, resultsUrl, seasonStartYear, standingsAjaxUrl, standingsTs, type ResultRow, type TableKind } from '../scrape/be-standings.js';
 import { FOTMOB, FOTMOB_LEAGUES, FPL_BOOTSTRAP, FPL_FIXTURES, FPL_URL, TM_LEAGUES, fillFromFpl, mergeAbsenceLists, parseFotmobLeague, parseFotmobTeam, parseFplAbsences, parseTransfermarkt, sameAbsence, sortAbsences, tmAbsences, tmInjuryUrl, type Absence, type FplAbsences } from '../scrape/absences.js';
 import { buildTeamInsight, rankTeams, type LeagueRanking, type LeagueTables, type TeamInsight } from '../pipeline/insights.js';
@@ -267,7 +267,12 @@ export async function updateInsights(id: string, parts: ReadonlySet<Part>, ctx: 
         absAny = true;
         if (!ctx.tm.has(league)) {
           try {
-            const rows = parseTransfermarkt(await getTextCurl(tmUrl));
+            const html = await getTextCurl(tmUrl).catch((e: unknown) => {
+              // Konesalien IP-osoitteet saavat haasteen (202/403) → haetaan oikealla selaimella
+              if (!/HTTP (202|403|429)\b/.test(String((e as Error).message))) throw e;
+              return getTextBrowser(tmUrl, { waitFor: 'table.items' });
+            });
+            const rows = parseTransfermarkt(html);
             if (!rows.length) throw new Error('taulukko tyhjä tai muoto muuttunut');
             ctx.tm.set(league, tmAbsences(rows));
           } catch (e) {

@@ -219,6 +219,11 @@ describe('Transfermarkt ja usean lähteen poissaolot', () => {
     expect(rows[0]!.url).toBe('https://www.transfermarkt.com/matheus-nunes/profil/spieler/1');
     expect(rows[1]!.until).toBeNull();
   });
+  it('Transfermarkt: selaimen DOM (sisäkkäisessä taulukossa <tbody>) jäsentyy samoin', () => {
+    const dom = tmHtml.replaceAll('<table class="inline-table">', '<table class="inline-table"><tbody>').replaceAll('</tr></table>', '</tr></tbody></table>');
+    expect(dom).toContain('</tbody></table>');
+    expect(parseTransfermarkt(dom)).toEqual(parseTransfermarkt(tmHtml));
+  });
   it('Transfermarkt → poissaolo: pelipaikan lyhenne, lähde linkkeineen ja oma paluuarvio', () => {
     const m = tmAbsences(parseTransfermarkt(tmHtml)).get('Manchester City')!;
     expect(m[0]).toMatchObject({ player: 'Matheus Nunes', pos: 'OP', position: 'oikea puolustaja', source: 'Transfermarkt', ret: { Transfermarkt: '2026-12-28' } });

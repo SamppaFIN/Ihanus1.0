@@ -41,3 +41,31 @@ export async function getTextCurl(url: string, opt: { delayMs?: number } = {}): 
   if (code !== 200) throw new Error(`HTTP ${code} ${url}`);
   return stdout.slice(0, i);
 }
+
+/**
+ * Sivu oikealla selaimella: läpäisee JS-haasteen, jonka Transfermarkt antaa (HTTP 202) konesalien IP-osoitteille eli GitHub Actionsille.
+ * Käyttää koneen Chromea (Actionsin ubuntu-latestissa valmiina), muuten Playwrightin omaa Chromiumia.
+ */
+export async function getTextBrowser(url: string, opt: { waitFor?: string; delayMs?: number } = {}): Promise<string> {
+  await sleep(opt.delayMs ?? 1500);
+  const { chromium } = await import('playwright');
+  let browser: Awaited<ReturnType<typeof chromium.launch>> | undefined;
+  for (const channel of ['chrome', undefined] as const) {
+    try {
+      browser = await chromium.launch({ headless: true, ...(channel ? { channel } : {}) });
+      break;
+    } catch {
+      /* kokeillaan seuraavaa */
+    }
+  }
+  if (!browser) throw new Error(`selainta ei löytynyt (${url})`);
+  try {
+    const ctx = await browser.newContext({ userAgent: UA_DESKTOP, locale: 'en-GB' });
+    const page = await ctx.newPage();
+    await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45_000 });
+    if (opt.waitFor) await page.waitForSelector(opt.waitFor, { timeout: 40_000 });
+    return await page.content();
+  } finally {
+    await browser.close();
+  }
+}
