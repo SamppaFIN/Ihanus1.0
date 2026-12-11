@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-13-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-10T07:42:28.933Z",
+  "fetchedAt": "2026-12-11T00:45:53.828Z",
   "updated": {
-    "tables": "2026-12-10T07:42:28.933Z",
-    "absences": "2026-12-10T07:42:28.933Z"
+    "tables": "2026-12-11T00:45:53.828Z",
+    "absences": "2026-12-11T00:45:53.828Z"
   },
   "sources": [
     {
@@ -690,18 +690,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9825/overview/arsenal"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/martin-zubimendi/profil/spieler/423440"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-11",
             "FotMob": "Back in training",
             "FPL": "Expected back 13 Dec"
           },
-          "injury": "Thigh problems",
+          "injury": null,
           "firstSeen": null
         }
       ],
@@ -2299,6 +2294,28 @@
         }
       },
       "homeAbsences": [
+        {
+          "player": "Sadiki",
+          "full": "Noah Sadiki",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 75% chance of playing",
+          "since": "2026-12-10",
+          "returns": null,
+          "chance": 75,
+          "importance": 9,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-11T00:45:53.828Z"
+        },
         {
           "player": "E.Le Fée",
           "full": "Enzo Le Fée",
@@ -5516,9 +5533,9 @@
           "position": "puolustava keskikenttä",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -5530,9 +5547,33 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
+        },
+        {
+          "player": "Ivan Varfolomeev",
+          "full": "Ivan Varfolomeev",
+          "position": "puolustava keskikenttä",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: About 1-2 weeks",
+          "since": null,
+          "returns": "About 1-2 weeks",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8430/overview/lincoln-city"
+            }
+          ],
+          "ret": {
+            "FotMob": "About 1-2 weeks"
+          },
+          "firstSeen": "2026-12-11T00:45:53.828Z"
         },
         {
           "player": "Tendayi Darikwa",
@@ -5540,9 +5581,9 @@
           "position": "oikea puolustaja",
           "pos": "OP",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Unknown",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Unknown",
           "chance": null,
           "importance": null,
           "key": [],
@@ -5559,7 +5600,7 @@
           ],
           "ret": {
             "Transfermarkt": "2027-06-30",
-            "FotMob": "Mid December 2026"
+            "FotMob": "Unknown"
           },
           "injury": "Cruciate ligament tear",
           "firstSeen": null

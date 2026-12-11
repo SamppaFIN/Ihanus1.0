@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-13-sunnuntaivakio-3",
-  "fetchedAt": "2026-12-10T07:44:55.036Z",
+  "fetchedAt": "2026-12-11T00:48:26.665Z",
   "updated": {
-    "tables": "2026-12-10T07:44:55.036Z",
-    "absences": "2026-12-10T07:44:55.036Z"
+    "tables": "2026-12-11T00:48:26.665Z",
+    "absences": "2026-12-11T00:48:26.665Z"
   },
   "sources": [
     {
@@ -1483,7 +1483,7 @@
           "position": "vasen laitapuolustaja",
           "pos": "VP",
           "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
+          "reason": "Knee injury - 75% chance of playing",
           "since": "2026-12-03",
           "returns": "Doubtful",
           "chance": 75,
@@ -1511,19 +1511,15 @@
           "full": "Takehiro Tomiyasu",
           "position": "keskipuolustaja",
           "pos": "KP",
-          "kind": "doubtful",
-          "reason": "Calf injury - 50% chance of playing",
-          "since": "2026-09-21",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Early December 2026",
+          "since": null,
           "returns": "Early December 2026",
-          "chance": 50,
+          "chance": null,
           "importance": 2,
           "key": [],
-          "source": "FPL",
+          "source": "FotMob",
           "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
@@ -1532,7 +1528,6 @@
           "ret": {
             "FotMob": "Early December 2026"
           },
-          "injury": null,
           "firstSeen": null
         },
         {
@@ -1569,6 +1564,28 @@
           },
           "injury": "Cruciate ligament tear",
           "firstSeen": null
+        },
+        {
+          "player": "Chilwell",
+          "full": "Ben Chilwell",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "doubtful",
+          "reason": "Illness - 75% chance of playing",
+          "since": "2026-12-10",
+          "returns": null,
+          "chance": 75,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-11T00:48:26.665Z"
         },
         {
           "player": "Ismaïla Sarr",

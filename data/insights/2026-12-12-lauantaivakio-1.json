@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-12-lauantaivakio-1",
-  "fetchedAt": "2026-12-10T07:39:54.575Z",
+  "fetchedAt": "2026-12-11T00:43:24.940Z",
   "updated": {
-    "tables": "2026-12-10T07:39:54.575Z",
-    "absences": "2026-12-10T07:39:54.575Z"
+    "tables": "2026-12-11T00:43:24.940Z",
+    "absences": "2026-12-11T00:43:24.940Z"
   },
   "sources": [
     {
@@ -2425,7 +2425,7 @@
             }
           ],
           "ret": {},
-          "injury": "Knock",
+          "injury": "Ankle injury",
           "firstSeen": null
         },
         {
@@ -2553,17 +2553,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/joachim-andersen/profil/spieler/260827"
             }
           ],
           "ret": {
             "FotMob": "Early December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Knee injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -2622,18 +2618,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/emile-smith-rowe/profil/spieler/392765"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-11",
             "FotMob": "Early December 2026",
             "FPL": "Expected back 12 Dec"
           },
-          "injury": "Hip problems",
+          "injury": null,
           "firstSeen": null
         }
       ],
@@ -3563,11 +3554,11 @@
           "full": "Tino Livramento",
           "position": "oikea puolustaja",
           "pos": "OP",
-          "kind": "doubtful",
-          "reason": "Hamstring injury - 75% chance of playing",
+          "kind": "injury",
+          "reason": "Hamstring injury - Unknown return date",
           "since": "2026-12-06",
-          "returns": "Late December 2026",
-          "chance": 75,
+          "returns": "Unknown return date",
+          "chance": 0,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -3582,7 +3573,8 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026"
+            "FotMob": "Late December 2026",
+            "FPL": "Unknown return date"
           },
           "injury": null,
           "firstSeen": null
@@ -4241,9 +4233,9 @@
           "position": "maalivahti",
           "pos": "MV",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -4255,7 +4247,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
         },
@@ -4265,9 +4257,9 @@
           "position": "oikea puolustaja",
           "pos": "OP",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -4279,7 +4271,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
         },
@@ -4289,9 +4281,9 @@
           "position": "oikea puolustaja",
           "pos": "OP",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -4307,7 +4299,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "injury": "unknown injury",
           "firstSeen": null
@@ -5030,9 +5022,9 @@
           "position": "hyökkääjä",
           "pos": "K",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -5044,7 +5036,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
         },
@@ -5170,14 +5162,14 @@
           "firstSeen": null
         },
         {
-          "player": "Keshi Anderson",
-          "full": "Keshi Anderson",
+          "player": "Josh Murphy",
+          "full": "Josh Murphy",
           "position": "vasen laitahyökkääjä",
           "pos": "VH",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: About 1-2 weeks",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "About 1-2 weeks",
           "chance": null,
           "importance": null,
           "key": [],
@@ -5189,7 +5181,31 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "About 1-2 weeks"
+          },
+          "firstSeen": "2026-12-11T00:43:24.940Z"
+        },
+        {
+          "player": "Keshi Anderson",
+          "full": "Keshi Anderson",
+          "position": "vasen laitahyökkääjä",
+          "pos": "VH",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
+          "returns": "Doubtful",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8462/overview/portsmouth"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
           },
           "firstSeen": null
         },
@@ -5223,9 +5239,9 @@
           "position": "hyökkääjä",
           "pos": "K",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [
@@ -5239,7 +5255,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
         },
@@ -6110,10 +6126,10 @@
           "full": "Dylan Lawlor",
           "position": "keskipuolustaja",
           "pos": "KP",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Doubtful",
           "chance": null,
           "importance": null,
           "key": [],
@@ -6129,7 +6145,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Doubtful"
           },
           "injury": "Knee injury",
           "firstSeen": null
@@ -6140,9 +6156,9 @@
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -6154,7 +6170,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
         },
@@ -6193,9 +6209,9 @@
           "position": "oikea puolustaja",
           "pos": "OP",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -6207,7 +6223,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
         },
@@ -6329,6 +6345,30 @@
           "injury": "Shoulder injury",
           "ret": {},
           "firstSeen": "2026-12-08T09:48:48.668Z"
+        },
+        {
+          "player": "Lewis Dobbin",
+          "full": "Lewis Dobbin",
+          "position": "hyökkääjä",
+          "pos": "K",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: About 1-2 weeks",
+          "since": null,
+          "returns": "About 1-2 weeks",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8466/overview/southampton"
+            }
+          ],
+          "ret": {
+            "FotMob": "About 1-2 weeks"
+          },
+          "firstSeen": "2026-12-11T00:43:24.940Z"
         }
       ]
     },
@@ -7210,9 +7250,9 @@
           "position": "hyökkäävä keskikenttä",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -7224,7 +7264,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
         },
@@ -7867,10 +7907,10 @@
           "full": "Adam Forshaw",
           "position": "puolustava keskikenttä",
           "pos": "KK",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Doubtful",
           "chance": null,
           "importance": null,
           "key": [],
@@ -7882,7 +7922,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Doubtful"
           },
           "firstSeen": null
         },
@@ -7992,9 +8032,9 @@
           "position": "hyökkääjä",
           "pos": "K",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -8010,7 +8050,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "injury": "Muscle injury",
           "firstSeen": null
@@ -8047,10 +8087,10 @@
           "full": "Ryan Alebiosu",
           "position": "oikea puolustaja",
           "pos": "OP",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Doubtful",
           "chance": null,
           "importance": null,
           "key": [],
@@ -8062,7 +8102,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Doubtful"
           },
           "firstSeen": null
         },
@@ -9085,9 +9125,9 @@
           "position": "oikea puolustaja",
           "pos": "OP",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -9099,7 +9139,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
         }
@@ -9778,6 +9818,32 @@
       "homeAbsences": [],
       "awayAbsences": [
         {
+          "player": "Andréas Hountondji",
+          "full": "Andréas Hountondji",
+          "position": "hyökkääjä",
+          "pos": "K",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: About 1-2 weeks",
+          "since": null,
+          "returns": "About 1-2 weeks",
+          "chance": null,
+          "importance": null,
+          "key": [
+            "joukkueen maalikuninkaita"
+          ],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8191/overview/burnley"
+            }
+          ],
+          "ret": {
+            "FotMob": "About 1-2 weeks"
+          },
+          "firstSeen": "2026-12-11T00:43:24.940Z"
+        },
+        {
           "player": "Armando Broja",
           "full": "Armando Broja",
           "position": "hyökkääjä",
@@ -9859,9 +9925,9 @@
           "position": "vasen laitahyökkääjä",
           "pos": "VH",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Mid December 2026",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Mid December 2026",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": null,
           "key": [],
@@ -9877,7 +9943,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Late December 2026"
           },
           "injury": "Hamstring injury",
           "firstSeen": null
@@ -9981,6 +10047,30 @@
             "FotMob": "Doubtful"
           },
           "firstSeen": null
+        },
+        {
+          "player": "Kyle Walker",
+          "full": "Kyle Walker",
+          "position": "oikea puolustaja",
+          "pos": "OP",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: About 1-2 weeks",
+          "since": null,
+          "returns": "About 1-2 weeks",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8191/overview/burnley"
+            }
+          ],
+          "ret": {
+            "FotMob": "About 1-2 weeks"
+          },
+          "firstSeen": "2026-12-11T00:43:24.940Z"
         }
       ]
     },
@@ -10271,7 +10361,7 @@
       },
       "away": {
         "name": "Leyton Orient",
-        "pos": 8,
+        "pos": 9,
         "played": 16,
         "w": 8,
         "d": 2,
@@ -10292,7 +10382,7 @@
         },
         "season": {
           "all": {
-            "pos": 8,
+            "pos": 9,
             "played": 16,
             "w": 8,
             "d": 2,
@@ -10302,7 +10392,7 @@
             "pts": 26
           },
           "home": {
-            "pos": 7,
+            "pos": 8,
             "played": 9,
             "w": 5,
             "d": 0,
@@ -10697,7 +10787,7 @@
         "pts": 31,
         "venue": {
           "kind": "home",
-          "pos": 6,
+          "pos": 7,
           "played": 8,
           "w": 4,
           "d": 3,
@@ -10718,7 +10808,7 @@
             "pts": 31
           },
           "home": {
-            "pos": 6,
+            "pos": 7,
             "played": 8,
             "w": 4,
             "d": 3,
@@ -11015,7 +11105,7 @@
             "pts": 19
           },
           "home": {
-            "pos": 11,
+            "pos": 12,
             "played": 9,
             "w": 4,
             "d": 2,
@@ -11768,7 +11858,7 @@
         },
         {
           "name": "Leyton Orient",
-          "pos": 8,
+          "pos": 9,
           "expected": 5,
           "surprises": 4,
           "drawsWeaker": 0,
@@ -11780,7 +11870,7 @@
       "volatile": [
         {
           "name": "Leyton Orient",
-          "pos": 8,
+          "pos": 9,
           "expected": 5,
           "surprises": 4,
           "drawsWeaker": 0,
