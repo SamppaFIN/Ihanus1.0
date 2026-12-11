@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-13-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-11T06:49:57.961Z",
+  "fetchedAt": "2026-12-11T20:48:07.833Z",
   "updated": {
-    "tables": "2026-12-11T06:49:57.961Z",
-    "absences": "2026-12-11T06:49:57.961Z"
+    "tables": "2026-12-11T20:48:07.833Z",
+    "absences": "2026-12-11T20:48:07.833Z"
   },
   "sources": [
     {
@@ -637,9 +637,9 @@
           "position": "oikea laitahyökkääjä",
           "pos": "OH",
           "kind": "injury",
-          "reason": "Thigh injury - Expected back 20 Dec",
+          "reason": "Thigh injury - Expected back 27 Dec",
           "since": "2026-10-21",
-          "returns": "Expected back 20 Dec",
+          "returns": "Expected back 27 Dec",
           "chance": 0,
           "importance": 5,
           "key": [
@@ -663,8 +663,8 @@
           ],
           "ret": {
             "Transfermarkt": "2026-12-18",
-            "FotMob": "Back in training",
-            "FPL": "Expected back 20 Dec"
+            "FotMob": "Late December 2026",
+            "FPL": "Expected back 27 Dec"
           },
           "injury": "Hamstring injury",
           "firstSeen": null
@@ -674,11 +674,11 @@
           "full": "Martín Zubimendi Ibáñez",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "injury",
-          "reason": "Hamstring injury - Expected back 13 Dec",
+          "kind": "doubtful",
+          "reason": "Hamstring injury - 75% chance of playing",
           "since": "2026-11-16",
-          "returns": "Expected back 13 Dec",
-          "chance": 0,
+          "returns": "Doubtful",
+          "chance": 75,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -693,8 +693,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Back in training",
-            "FPL": "Expected back 13 Dec"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
@@ -725,7 +724,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -1423,7 +1422,7 @@
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "injury",
-          "reason": "Unspecified injury - Unknown return date",
+          "reason": "Hip injury - Unknown return date",
           "since": "2026-11-29",
           "returns": "Unknown return date",
           "chance": 0,
@@ -1500,7 +1499,7 @@
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Unspecified injury - Unknown return date",
+          "reason": "Knee injury - Unknown return date",
           "since": "2026-11-23",
           "returns": "Unknown return date",
           "chance": 0,
@@ -1593,11 +1592,11 @@
           "full": "Matt O'Riley",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "injury",
-          "reason": "Ankle injury - Unknown return date",
+          "kind": "doubtful",
+          "reason": "Ankle injury - 75% chance of playing",
           "since": "2026-11-27",
-          "returns": "Unknown return date",
-          "chance": 0,
+          "returns": null,
+          "chance": 75,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -1607,9 +1606,7 @@
               "url": "https://fantasy.premierleague.com/statistics"
             }
           ],
-          "ret": {
-            "FPL": "Unknown return date"
-          },
+          "ret": {},
           "firstSeen": null
         },
         {
@@ -1618,10 +1615,10 @@
           "position": "hyökkääjä",
           "pos": "K",
           "kind": "doubtful",
-          "reason": "Lack of match fitness - 25% chance of playing",
+          "reason": "Lack of match fitness - 50% chance of playing",
           "since": "2026-07-23",
           "returns": "Early December 2026",
-          "chance": 25,
+          "chance": 50,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -2289,12 +2286,34 @@
       },
       "homeAbsences": [
         {
+          "player": "Reinildo",
+          "full": "Reinildo Mandava",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 75% chance of playing",
+          "since": "2026-12-11",
+          "returns": null,
+          "chance": 75,
+          "importance": 9,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-11T20:48:07.833Z"
+        },
+        {
           "player": "Sadiki",
           "full": "Noah Sadiki",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
+          "reason": "Calf injury - 75% chance of playing",
           "since": "2026-12-10",
           "returns": null,
           "chance": 75,
@@ -2316,9 +2335,9 @@
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Knee injury - Expected back 13 Dec",
+          "reason": "Knee injury - Unknown return date",
           "since": "2026-11-29",
-          "returns": "Expected back 13 Dec",
+          "returns": "Unknown return date",
           "chance": 0,
           "importance": 8,
           "key": [
@@ -2339,7 +2358,7 @@
           ],
           "ret": {
             "FotMob": "Mid December 2026",
-            "FPL": "Expected back 13 Dec"
+            "FPL": "Unknown return date"
           },
           "injury": null,
           "firstSeen": null
@@ -2387,10 +2406,10 @@
           "position": "hyökkääjä",
           "pos": "K",
           "kind": "doubtful",
-          "reason": "Muscular injury - 50% chance of playing",
+          "reason": "Muscular injury - 75% chance of playing",
           "since": "2026-11-10",
           "returns": "Doubtful",
-          "chance": 50,
+          "chance": 75,
           "importance": 5,
           "key": [
             "joukkueen maalikuninkaita"
@@ -2530,10 +2549,10 @@
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "doubtful",
-          "reason": "Muscular injury - 50% chance of playing",
+          "reason": "Muscular injury - 75% chance of playing",
           "since": "2026-11-01",
           "returns": "Doubtful",
-          "chance": 50,
+          "chance": 75,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -2626,6 +2645,28 @@
           },
           "injury": null,
           "firstSeen": null
+        },
+        {
+          "player": "Igor Jesus",
+          "full": "Igor Jesus Maciel da Cruz",
+          "position": "hyökkääjä",
+          "pos": "H",
+          "kind": "doubtful",
+          "reason": "Illness - 75% chance of playing",
+          "since": "2026-12-11",
+          "returns": null,
+          "chance": 75,
+          "importance": 4,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-11T20:48:07.833Z"
         },
         {
           "player": "Nicolás Domínguez",

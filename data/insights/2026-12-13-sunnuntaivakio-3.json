@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-13-sunnuntaivakio-3",
-  "fetchedAt": "2026-12-11T06:51:44.530Z",
+  "fetchedAt": "2026-12-11T20:53:56.282Z",
   "updated": {
-    "tables": "2026-12-11T06:51:44.530Z",
-    "absences": "2026-12-11T06:51:44.530Z"
+    "tables": "2026-12-11T20:53:56.282Z",
+    "absences": "2026-12-11T20:53:56.282Z"
   },
   "sources": [
     {
@@ -755,13 +755,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/taiwo-awoniyi/profil/spieler/295313"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-04",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Ankle injury",
           "firstSeen": null
         },
         {
@@ -769,11 +774,11 @@
           "full": "Aurèle Amenda",
           "position": "keskipuolustaja",
           "pos": "KP",
-          "kind": "injury",
-          "reason": "Calf injury - Unknown return date",
+          "kind": "doubtful",
+          "reason": "Calf injury - 75% chance of playing",
           "since": "2026-09-17",
-          "returns": "Unknown return date",
-          "chance": 0,
+          "returns": "Early January 2027",
+          "chance": 75,
           "importance": 3,
           "key": [],
           "source": "FPL",
@@ -793,8 +798,7 @@
           ],
           "ret": {
             "Transfermarkt": "2026-12-18",
-            "FotMob": "Early January 2027",
-            "FPL": "Unknown return date"
+            "FotMob": "Early January 2027"
           },
           "injury": "Calf injury",
           "firstSeen": null
@@ -820,13 +824,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/haji-wright/profil/spieler/315291"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-17",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -850,13 +859,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/josh-eccles/profil/spieler/618903"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-01",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Ankle surgery",
           "firstSeen": null
         },
         {
@@ -880,13 +894,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/luke-woolfenden/profil/spieler/527425"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-18",
             "FotMob": "Early December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Knee injury",
           "firstSeen": null
         }
       ],
@@ -932,28 +951,22 @@
           "position": "vasen puolustaja",
           "pos": "VP",
           "kind": "injury",
-          "reason": "Hamstring injury - Expected back 13 Dec",
-          "since": "2026-10-10",
-          "returns": "Expected back 13 Dec",
-          "chance": 0,
+          "reason": "Unavailable – expected return: Mid December 2026",
+          "since": null,
+          "returns": "Mid December 2026",
+          "chance": null,
           "importance": 1,
           "key": [],
-          "source": "FPL",
+          "source": "FotMob",
           "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10252/overview/aston-villa"
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
-            "FPL": "Expected back 13 Dec"
+            "FotMob": "Mid December 2026"
           },
-          "injury": null,
           "firstSeen": null
         }
       ]
@@ -1632,10 +1645,10 @@
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
+          "reason": "Unspecified injury - 25% chance of playing",
           "since": "2026-12-07",
           "returns": "Late December 2026",
-          "chance": 75,
+          "chance": 25,
           "importance": 6,
           "key": [],
           "source": "FPL",
@@ -1686,14 +1699,14 @@
           "firstSeen": null
         },
         {
-          "player": "Rashford",
+          "player": "Marcus Rashford",
           "full": "Marcus Rashford",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
+          "position": "vasen laitahyökkääjä",
+          "pos": "VH",
           "kind": "doubtful",
           "reason": "Hip injury - 75% chance of playing",
           "since": "2026-10-20",
-          "returns": null,
+          "returns": "2026-12-13",
           "chance": 75,
           "importance": 3,
           "key": [],
@@ -1702,9 +1715,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/marcus-rashford/profil/spieler/258923"
             }
           ],
-          "ret": {},
+          "ret": {
+            "Transfermarkt": "2026-12-13"
+          },
+          "injury": "Hip injury",
           "firstSeen": null
         },
         {
@@ -1728,13 +1748,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/carlos-baleba/profil/spieler/973085"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-20",
             "FotMob": "Mid January 2027",
             "FPL": "Expected back 1 Feb"
           },
-          "injury": null,
+          "injury": "Thigh problems",
           "firstSeen": null
         },
         {
