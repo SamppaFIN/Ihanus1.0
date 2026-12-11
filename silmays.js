@@ -813,6 +813,15 @@ function renderOverview(r) {
 
 /** Poissaolot omana taulukkonaan: kierroksen jokainen ottelu, kummankin joukkueen loukkaantuneet ja sairaat */
 function renderAbs(r) {
+  // Välimuistissa oleva vanha index.html ei välttämättä sisällä #abs-osiota → luodaan se tarvittaessa
+  if (!$('#abs')) {
+    const sec = document.createElement('section');
+    sec.id = 'abs';
+    sec.setAttribute('aria-labelledby', 'h-abs');
+    const ov = $('#overview');
+    if (ov) ov.after(sec);
+    else return;
+  }
   const ins = r.insights;
   const blocks = r.matches.map((m) => {
     const x = insOf(r, m);
