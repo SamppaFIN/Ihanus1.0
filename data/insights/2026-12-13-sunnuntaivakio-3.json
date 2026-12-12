@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-13-sunnuntaivakio-3",
-  "fetchedAt": "2026-12-11T20:53:56.282Z",
+  "fetchedAt": "2026-12-12T11:13:01.539Z",
   "updated": {
-    "tables": "2026-12-11T20:53:56.282Z",
-    "absences": "2026-12-11T20:53:56.282Z"
+    "tables": "2026-12-12T11:13:01.539Z",
+    "absences": "2026-12-12T11:13:01.539Z"
   },
   "sources": [
     {
@@ -45,14 +45,10 @@
       "label": "FotMob — Valioliiga (poissaolot)",
       "url": "https://www.fotmob.com/leagues/47/overview/premier-league",
       "part": "absences"
-    },
-    {
-      "label": "Transfermarkt — Valioliiga (loukkaantuneet)",
-      "url": "https://www.transfermarkt.com/premier-league/verletztespieler/wettbewerb/GB1",
-      "part": "absences"
     }
   ],
   "notes": [
+    "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "germany/bundesliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -63,6 +59,7 @@
   "notesBy": {
     "tables": [],
     "absences": [
+      "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
       "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "germany/bundesliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -704,14 +701,14 @@
       },
       "homeAbsences": [
         {
-          "player": "Caleb Yirenkyi",
+          "player": "Yirenkyi",
           "full": "Caleb Yirenkyi",
-          "position": "keskipuolustaja",
-          "pos": "KP",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
           "kind": "doubtful",
           "reason": "Unspecified injury - 75% chance of playing",
           "since": "2026-11-19",
-          "returns": "Doubtful",
+          "returns": null,
           "chance": 75,
           "importance": 5,
           "key": [],
@@ -720,16 +717,9 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
             }
           ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "injury": null,
+          "ret": {},
           "firstSeen": null
         },
         {
@@ -755,29 +745,24 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/taiwo-awoniyi/profil/spieler/295313"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-01-04",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Ankle injury",
+          "injury": null,
           "firstSeen": null
         },
         {
-          "player": "Aurèle Amenda",
+          "player": "Amenda",
           "full": "Aurèle Amenda",
-          "position": "keskipuolustaja",
-          "pos": "KP",
+          "position": "puolustaja",
+          "pos": "P",
           "kind": "doubtful",
           "reason": "Calf injury - 75% chance of playing",
           "since": "2026-09-17",
-          "returns": "Early January 2027",
+          "returns": null,
           "chance": 75,
           "importance": 3,
           "key": [],
@@ -786,21 +771,9 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/aurele-amenda/profil/spieler/635645"
             }
           ],
-          "ret": {
-            "Transfermarkt": "2026-12-18",
-            "FotMob": "Early January 2027"
-          },
-          "injury": "Calf injury",
+          "ret": {},
           "firstSeen": null
         },
         {
@@ -824,18 +797,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/haji-wright/profil/spieler/315291"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-17",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Hamstring injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -859,25 +827,20 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/josh-eccles/profil/spieler/618903"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-01-01",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Ankle surgery",
+          "injury": null,
           "firstSeen": null
         },
         {
-          "player": "Luke Woolfenden",
+          "player": "Woolfenden",
           "full": "Luke Woolfenden",
-          "position": "keskipuolustaja",
-          "pos": "KP",
+          "position": "puolustaja",
+          "pos": "P",
           "kind": "injury",
           "reason": "Knee injury - Unknown return date",
           "since": "2026-08-27",
@@ -890,22 +853,11 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/luke-woolfenden/profil/spieler/527425"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-18",
-            "FotMob": "Early December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Knee injury",
           "firstSeen": null
         }
       ],
@@ -931,18 +883,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10252/overview/aston-villa"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/amadou-onana/profil/spieler/485706"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-06-01",
             "FotMob": "Mid April 2027",
             "FPL": "Unknown return date"
           },
-          "injury": "Cruciate ligament tear",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -1520,6 +1467,35 @@
           "firstSeen": null
         },
         {
+          "player": "Ben Chilwell",
+          "full": "Ben Chilwell",
+          "position": "vasen puolustaja",
+          "pos": "VP",
+          "kind": "doubtful",
+          "reason": "Illness - 75% chance of playing",
+          "since": "2026-12-10",
+          "returns": "Doubtful",
+          "chance": 75,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-11T00:48:26.665Z"
+        },
+        {
           "player": "Chadi Riad",
           "full": "Chadi Riad Dnanou",
           "position": "keskipuolustaja",
@@ -1540,41 +1516,14 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/chadi-riad/profil/spieler/689637"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-06-07",
             "FotMob": "Late June 2027",
             "FPL": "Unknown return date"
           },
-          "injury": "Cruciate ligament tear",
+          "injury": null,
           "firstSeen": null
-        },
-        {
-          "player": "Chilwell",
-          "full": "Ben Chilwell",
-          "position": "puolustaja",
-          "pos": "P",
-          "kind": "doubtful",
-          "reason": "Illness - 75% chance of playing",
-          "since": "2026-12-10",
-          "returns": null,
-          "chance": 75,
-          "importance": 1,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {},
-          "firstSeen": "2026-12-11T00:48:26.665Z"
         },
         {
           "player": "Ismaïla Sarr",
@@ -1706,7 +1655,7 @@
           "kind": "doubtful",
           "reason": "Hip injury - 75% chance of playing",
           "since": "2026-10-20",
-          "returns": "2026-12-13",
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 3,
           "key": [],
@@ -1717,14 +1666,14 @@
               "url": "https://fantasy.premierleague.com/statistics"
             },
             {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/marcus-rashford/profil/spieler/258923"
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-13"
+            "FotMob": "Doubtful"
           },
-          "injury": "Hip injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -1748,18 +1697,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/carlos-baleba/profil/spieler/973085"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-20",
             "FotMob": "Mid January 2027",
             "FPL": "Expected back 1 Feb"
           },
-          "injury": "Thigh problems",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -1783,18 +1727,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/benjamin-sesko/profil/spieler/627442"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-01-02",
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": "Shin injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -1818,18 +1757,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/manuel-ugarte/profil/spieler/476701"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-04-03",
             "FotMob": "Early April 2027",
             "FPL": "Unknown return date"
           },
-          "injury": "Cruciate ligament tear",
+          "injury": null,
           "firstSeen": null
         }
       ]
@@ -3221,7 +3155,7 @@
         "pts": 12,
         "venue": {
           "kind": "away",
-          "pos": 14,
+          "pos": 15,
           "played": 7,
           "w": 2,
           "d": 0,
@@ -3252,7 +3186,7 @@
             "pts": 6
           },
           "away": {
-            "pos": 14,
+            "pos": 15,
             "played": 7,
             "w": 2,
             "d": 0,
@@ -4141,7 +4075,7 @@
             "pts": 14
           },
           "away": {
-            "pos": 11,
+            "pos": 12,
             "played": 6,
             "w": 1,
             "d": 2,
@@ -5944,7 +5878,7 @@
             "pts": 7
           },
           "away": {
-            "pos": 12,
+            "pos": 13,
             "played": 7,
             "w": 1,
             "d": 2,

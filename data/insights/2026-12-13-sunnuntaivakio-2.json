@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-13-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-11T20:48:07.833Z",
+  "fetchedAt": "2026-12-12T11:06:50.472Z",
   "updated": {
     "tables": "2026-12-11T20:48:07.833Z",
-    "absences": "2026-12-11T20:48:07.833Z"
+    "absences": "2026-12-12T11:06:50.472Z"
   },
   "sources": [
     {
@@ -17,23 +17,8 @@
       "part": "tables"
     },
     {
-      "label": "BetExplorer — italy/serie-a (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/italy/serie-a/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — france/ligue-1 (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/france/ligue-1/results/",
-      "part": "tables"
-    },
-    {
       "label": "BetExplorer — netherlands/eredivisie (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/netherlands/eredivisie/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — Championship (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/championship/results/",
       "part": "tables"
     },
     {
@@ -47,35 +32,42 @@
       "part": "absences"
     },
     {
-      "label": "Transfermarkt — Valioliiga (loukkaantuneet)",
-      "url": "https://www.transfermarkt.com/premier-league/verletztespieler/wettbewerb/GB1",
-      "part": "absences"
-    },
-    {
       "label": "FotMob — Championship (poissaolot)",
       "url": "https://www.fotmob.com/leagues/48/overview/championship",
-      "part": "absences"
-    },
-    {
-      "label": "Transfermarkt — Championship (loukkaantuneet)",
-      "url": "https://www.transfermarkt.com/championship/verletztespieler/wettbewerb/GB2",
       "part": "absences"
     }
   ],
   "notes": [
+    "italy/serie-a: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/italy/serie-a/standings/?table=table&table_sub=away&ts=CfujcOgK&dcheck=0&as-ajax=1&l=en)",
+    "italy/serie-a: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
+    "france/ligue-1: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/france/ligue-1/standings/?table=table&table_sub=home&ts=CQF28KxR&dcheck=0&as-ajax=1&l=en)",
+    "france/ligue-1: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
+    "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/)",
+    "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
+    "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "france/ligue-1: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "netherlands/eredivisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
+    "Transfermarkt (Championship): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [],
+    "tables": [
+      "italy/serie-a: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/italy/serie-a/standings/?table=table&table_sub=away&ts=CfujcOgK&dcheck=0&as-ajax=1&l=en)",
+      "italy/serie-a: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
+      "france/ligue-1: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/france/ligue-1/standings/?table=table&table_sub=home&ts=CQF28KxR&dcheck=0&as-ajax=1&l=en)",
+      "france/ligue-1: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
+      "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/)",
+      "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)"
+    ],
     "absences": [
+      "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
       "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "france/ligue-1: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "netherlands/eredivisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
+      "Transfermarkt (Championship): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
     ]
   },
@@ -655,29 +647,24 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9825/overview/arsenal"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/bukayo-saka/profil/spieler/433177"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-18",
             "FotMob": "Late December 2026",
             "FPL": "Expected back 27 Dec"
           },
-          "injury": "Hamstring injury",
+          "injury": null,
           "firstSeen": null
         },
         {
-          "player": "Martín Zubimendi",
+          "player": "Zubimendi",
           "full": "Martín Zubimendi Ibáñez",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "doubtful",
           "reason": "Hamstring injury - 75% chance of playing",
           "since": "2026-11-16",
-          "returns": "Doubtful",
+          "returns": null,
           "chance": 75,
           "importance": 1,
           "key": [],
@@ -686,16 +673,9 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/9825/overview/arsenal"
             }
           ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "injury": null,
+          "ret": {},
           "firstSeen": null
         }
       ],
@@ -703,8 +683,8 @@
         {
           "player": "J.Araujo",
           "full": "Julián Araujo Zúñiga",
-          "position": "oikea puolustaja",
-          "pos": "OP",
+          "position": "puolustaja",
+          "pos": "P",
           "kind": "injury",
           "reason": "Thigh injury - Unknown return date",
           "since": "2026-08-09",
@@ -717,17 +697,11 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
             }
           ],
           "ret": {
-            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
-          "injury": null,
           "firstSeen": null
         },
         {
@@ -751,17 +725,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/juanlu-sanchez/profil/spieler/676042"
             }
           ],
           "ret": {
             "FotMob": "Early March 2027",
             "FPL": "Unknown return date"
           },
-          "injury": "Ankle injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -785,18 +755,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/alex-toth/profil/spieler/998101"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-02-06",
             "FotMob": "Early February 2027",
             "FPL": "Unknown return date"
           },
-          "injury": "Hamstring injury",
+          "injury": null,
           "firstSeen": null
         }
       ]
@@ -1447,29 +1412,6 @@
           "firstSeen": null
         },
         {
-          "player": "Olivier Boscagli",
-          "full": "Olivier Boscagli",
-          "position": "keskipuolustaja",
-          "pos": "KP",
-          "kind": "injury",
-          "reason": "Ill",
-          "since": null,
-          "returns": null,
-          "chance": null,
-          "importance": 7,
-          "key": [],
-          "source": "Transfermarkt",
-          "sources": [
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/olivier-boscagli/profil/spieler/318508"
-            }
-          ],
-          "injury": "Ill",
-          "ret": {},
-          "firstSeen": null
-        },
-        {
           "player": "Andrés",
           "full": "José María Andrés Baixauli",
           "position": "keskikenttäpelaaja",
@@ -1514,17 +1456,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10204/overview/brighton-hove-albion"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/malick-yalcouye/profil/spieler/1178758"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": "Knee injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -1581,7 +1519,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early December 2026",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -1617,7 +1555,7 @@
           "kind": "doubtful",
           "reason": "Lack of match fitness - 50% chance of playing",
           "since": "2026-07-23",
-          "returns": "Early December 2026",
+          "returns": "Late December 2026",
           "chance": 50,
           "importance": 1,
           "key": [],
@@ -1633,7 +1571,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early December 2026"
+            "FotMob": "Late December 2026"
           },
           "injury": null,
           "firstSeen": null
@@ -2286,6 +2224,35 @@
       },
       "homeAbsences": [
         {
+          "player": "Noah Sadiki",
+          "full": "Noah Sadiki",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Calf injury - 75% chance of playing",
+          "since": "2026-12-10",
+          "returns": "Doubtful",
+          "chance": 75,
+          "importance": 9,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-11T00:45:53.828Z"
+        },
+        {
           "player": "Reinildo",
           "full": "Reinildo Mandava",
           "position": "puolustaja",
@@ -2306,28 +2273,6 @@
           ],
           "ret": {},
           "firstSeen": "2026-12-11T20:48:07.833Z"
-        },
-        {
-          "player": "Sadiki",
-          "full": "Noah Sadiki",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Calf injury - 75% chance of playing",
-          "since": "2026-12-10",
-          "returns": null,
-          "chance": 75,
-          "importance": 9,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {},
-          "firstSeen": "2026-12-11T00:45:53.828Z"
         },
         {
           "player": "E.Le Fée",
@@ -2386,18 +2331,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/granit-xhaka/profil/spieler/111455"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-21",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Calf injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -2423,16 +2363,12 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/brian-brobbey/profil/spieler/473169"
             }
           ],
           "ret": {
             "FotMob": "Doubtful"
           },
-          "injury": "Muscle injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -2456,31 +2392,6 @@
           ],
           "ret": {
             "FPL": "Suspended until 20 Dec"
-          },
-          "firstSeen": null
-        },
-        {
-          "player": "Dan Ballard",
-          "full": "Dan Ballard",
-          "position": "keskipuolustaja",
-          "pos": "KP",
-          "kind": "injury",
-          "reason": "Hamstring injury",
-          "since": null,
-          "returns": "2026-12-13",
-          "chance": null,
-          "importance": 4,
-          "key": [],
-          "source": "Transfermarkt",
-          "sources": [
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/dan-ballard/profil/spieler/503686"
-            }
-          ],
-          "injury": "Hamstring injury",
-          "ret": {
-            "Transfermarkt": "2026-12-13"
           },
           "firstSeen": null
         },
@@ -2564,17 +2475,12 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/habib-diarra/profil/spieler/876631"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-13",
             "FotMob": "Doubtful"
           },
-          "injury": "Hamstring injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -2598,18 +2504,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/romaine-mundle/profil/spieler/696181"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-01-02",
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": "Meniscus injury",
+          "injury": null,
           "firstSeen": null
         }
       ],
@@ -2640,7 +2541,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early December 2026",
+            "FotMob": "Late December 2026",
             "FPL": "Expected back 2 Jan"
           },
           "injury": null,
@@ -2689,18 +2590,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/nicolas-dominguez/profil/spieler/497291"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-01-02",
             "FotMob": "Early January 2027",
             "FPL": "Expected back 30 Dec"
           },
-          "injury": "Hamstring injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -2727,7 +2623,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early December 2026",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -3032,7 +2928,7 @@
         "pts": 23,
         "venue": {
           "kind": "away",
-          "pos": 6,
+          "pos": 7,
           "played": 7,
           "w": 3,
           "d": 2,
@@ -3063,7 +2959,7 @@
             "pts": 12
           },
           "away": {
-            "pos": 6,
+            "pos": 7,
             "played": 7,
             "w": 3,
             "d": 2,
@@ -5627,17 +5523,11 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8430/overview/lincoln-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/tendayi-darikwa/profil/spieler/158700"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-06-30",
             "FotMob": "Unknown"
           },
-          "injury": "Cruciate ligament tear",
           "firstSeen": null
         }
       ],
@@ -5659,16 +5549,11 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/ali-ahmed/profil/spieler/995642"
             }
           ],
           "ret": {
             "FotMob": "Doubtful"
           },
-          "injury": "Cruciate ligament tear",
           "firstSeen": null
         },
         {
@@ -5690,16 +5575,11 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/mohamed-toure/profil/spieler/742770"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027"
           },
-          "injury": "Shoulder injury",
           "firstSeen": null
         },
         {
@@ -5719,20 +5599,15 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/oscar-schwartau/profil/spieler/800925"
             }
           ],
           "ret": {
             "FotMob": "Late December 2026"
           },
-          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
-          "player": "Papa Amadou Diallo",
+          "player": "Papa Diallo",
           "full": "Papa Diallo",
           "position": "oikea laitahyökkääjä",
           "pos": "OH",
@@ -5748,16 +5623,11 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/papa-amadou-diallo/profil/spieler/1099726"
             }
           ],
           "ret": {
             "FotMob": "Doubtful"
           },
-          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -5777,16 +5647,11 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/pelle-mattsson/profil/spieler/587298"
             }
           ],
           "ret": {
             "FotMob": "About 1-2 weeks"
           },
-          "injury": "Thigh problems",
           "firstSeen": null
         }
       ]
