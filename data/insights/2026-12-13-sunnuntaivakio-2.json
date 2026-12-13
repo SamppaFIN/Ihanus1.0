@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-13-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-12T11:06:50.472Z",
+  "fetchedAt": "2026-12-13T02:49:19.184Z",
   "updated": {
-    "tables": "2026-12-11T20:48:07.833Z",
-    "absences": "2026-12-12T11:06:50.472Z"
+    "tables": "2026-12-13T02:49:19.184Z",
+    "absences": "2026-12-13T02:49:19.184Z"
   },
   "sources": [
     {
@@ -17,8 +17,23 @@
       "part": "tables"
     },
     {
+      "label": "BetExplorer — italy/serie-a (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/italy/serie-a/results/",
+      "part": "tables"
+    },
+    {
+      "label": "BetExplorer — france/ligue-1 (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/france/ligue-1/results/",
+      "part": "tables"
+    },
+    {
       "label": "BetExplorer — netherlands/eredivisie (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/netherlands/eredivisie/results/",
+      "part": "tables"
+    },
+    {
+      "label": "BetExplorer — Championship (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/england/championship/results/",
       "part": "tables"
     },
     {
@@ -32,42 +47,35 @@
       "part": "absences"
     },
     {
+      "label": "Transfermarkt — Valioliiga (loukkaantuneet)",
+      "url": "https://www.transfermarkt.com/premier-league/verletztespieler/wettbewerb/GB1",
+      "part": "absences"
+    },
+    {
       "label": "FotMob — Championship (poissaolot)",
       "url": "https://www.fotmob.com/leagues/48/overview/championship",
+      "part": "absences"
+    },
+    {
+      "label": "Transfermarkt — Championship (loukkaantuneet)",
+      "url": "https://www.transfermarkt.com/championship/verletztespieler/wettbewerb/GB2",
       "part": "absences"
     }
   ],
   "notes": [
-    "italy/serie-a: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/italy/serie-a/standings/?table=table&table_sub=away&ts=CfujcOgK&dcheck=0&as-ajax=1&l=en)",
-    "italy/serie-a: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
-    "france/ligue-1: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/france/ligue-1/standings/?table=table&table_sub=home&ts=CQF28KxR&dcheck=0&as-ajax=1&l=en)",
-    "france/ligue-1: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
-    "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/)",
-    "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
-    "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "france/ligue-1: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "netherlands/eredivisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
-    "Transfermarkt (Championship): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [
-      "italy/serie-a: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/italy/serie-a/standings/?table=table&table_sub=away&ts=CfujcOgK&dcheck=0&as-ajax=1&l=en)",
-      "italy/serie-a: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
-      "france/ligue-1: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/france/ligue-1/standings/?table=table&table_sub=home&ts=CQF28KxR&dcheck=0&as-ajax=1&l=en)",
-      "france/ligue-1: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)",
-      "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/)",
-      "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-11 20:48 UTC)"
-    ],
+    "tables": [],
     "absences": [
-      "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
       "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "france/ligue-1: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "netherlands/eredivisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
-      "Transfermarkt (Championship): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
     ]
   },
@@ -88,7 +96,7 @@
         "pts": 31,
         "venue": {
           "kind": "home",
-          "pos": 1,
+          "pos": 2,
           "played": 6,
           "w": 5,
           "d": 1,
@@ -109,7 +117,7 @@
             "pts": 31
           },
           "home": {
-            "pos": 1,
+            "pos": 2,
             "played": 6,
             "w": 5,
             "d": 1,
@@ -337,7 +345,7 @@
         "pts": 22,
         "venue": {
           "kind": "away",
-          "pos": 6,
+          "pos": 8,
           "played": 6,
           "w": 3,
           "d": 1,
@@ -358,7 +366,7 @@
             "pts": 22
           },
           "home": {
-            "pos": 9,
+            "pos": 10,
             "played": 8,
             "w": 3,
             "d": 3,
@@ -368,7 +376,7 @@
             "pts": 12
           },
           "away": {
-            "pos": 6,
+            "pos": 8,
             "played": 6,
             "w": 3,
             "d": 1,
@@ -647,13 +655,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9825/overview/arsenal"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/bukayo-saka/profil/spieler/433177"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-18",
             "FotMob": "Late December 2026",
             "FPL": "Expected back 27 Dec"
           },
-          "injury": null,
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -683,8 +696,8 @@
         {
           "player": "J.Araujo",
           "full": "Julián Araujo Zúñiga",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "oikea puolustaja",
+          "pos": "OP",
           "kind": "injury",
           "reason": "Thigh injury - Unknown return date",
           "since": "2026-08-09",
@@ -697,11 +710,17 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
             }
           ],
           "ret": {
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -725,13 +744,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/juanlu-sanchez/profil/spieler/676042"
             }
           ],
           "ret": {
             "FotMob": "Early March 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Ankle injury",
           "firstSeen": null
         },
         {
@@ -755,13 +778,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/alex-toth/profil/spieler/998101"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-02-06",
             "FotMob": "Early February 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Hamstring injury",
           "firstSeen": null
         }
       ]
@@ -772,7 +800,7 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Brighton",
-        "pos": 4,
+        "pos": 5,
         "played": 14,
         "w": 7,
         "d": 3,
@@ -793,7 +821,7 @@
         },
         "season": {
           "all": {
-            "pos": 4,
+            "pos": 5,
             "played": 14,
             "w": 7,
             "d": 3,
@@ -813,7 +841,7 @@
             "pts": 13
           },
           "away": {
-            "pos": 4,
+            "pos": 5,
             "played": 8,
             "w": 3,
             "d": 2,
@@ -1412,6 +1440,29 @@
           "firstSeen": null
         },
         {
+          "player": "Olivier Boscagli",
+          "full": "Olivier Boscagli",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Ill",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": 7,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/olivier-boscagli/profil/spieler/318508"
+            }
+          ],
+          "injury": "Ill",
+          "ret": {},
+          "firstSeen": "2026-12-13T02:49:19.184Z"
+        },
+        {
           "player": "Andrés",
           "full": "José María Andrés Baixauli",
           "position": "keskikenttäpelaaja",
@@ -1456,13 +1507,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10204/overview/brighton-hove-albion"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/malick-yalcouye/profil/spieler/1178758"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Knee injury",
           "firstSeen": null
         },
         {
@@ -1646,7 +1701,7 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Sunderland",
-        "pos": 18,
+        "pos": 17,
         "played": 14,
         "w": 3,
         "d": 3,
@@ -1667,7 +1722,7 @@
         },
         "season": {
           "all": {
-            "pos": 18,
+            "pos": 17,
             "played": 14,
             "w": 3,
             "d": 3,
@@ -2331,13 +2386,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/granit-xhaka/profil/spieler/111455"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-21",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Calf injury",
           "firstSeen": null
         },
         {
@@ -2363,12 +2423,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/brian-brobbey/profil/spieler/473169"
             }
           ],
           "ret": {
             "FotMob": "Doubtful"
           },
-          "injury": null,
+          "injury": "Muscle injury",
           "firstSeen": null
         },
         {
@@ -2504,13 +2568,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/romaine-mundle/profil/spieler/696181"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-02",
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Meniscus injury",
           "firstSeen": null
         }
       ],
@@ -2551,11 +2620,11 @@
           "player": "Igor Jesus",
           "full": "Igor Jesus Maciel da Cruz",
           "position": "hyökkääjä",
-          "pos": "H",
+          "pos": "K",
           "kind": "doubtful",
           "reason": "Illness - 75% chance of playing",
           "since": "2026-12-11",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 4,
           "key": [],
@@ -2564,9 +2633,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": "2026-12-11T20:48:07.833Z"
         },
         {
@@ -2590,13 +2666,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/nicolas-dominguez/profil/spieler/497291"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-02",
             "FotMob": "Early January 2027",
             "FPL": "Expected back 30 Dec"
           },
-          "injury": null,
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -2647,7 +2728,7 @@
         "pts": 18,
         "venue": {
           "kind": "home",
-          "pos": 15,
+          "pos": 16,
           "played": 7,
           "w": 2,
           "d": 3,
@@ -2668,7 +2749,7 @@
             "pts": 18
           },
           "home": {
-            "pos": 15,
+            "pos": 16,
             "played": 7,
             "w": 2,
             "d": 3,
@@ -2918,7 +2999,7 @@
       },
       "away": {
         "name": "Ath Bilbao",
-        "pos": 6,
+        "pos": 7,
         "played": 15,
         "w": 6,
         "d": 5,
@@ -2939,7 +3020,7 @@
         },
         "season": {
           "all": {
-            "pos": 6,
+            "pos": 7,
             "played": 15,
             "w": 6,
             "d": 5,
@@ -2949,7 +3030,7 @@
             "pts": 23
           },
           "home": {
-            "pos": 11,
+            "pos": 12,
             "played": 8,
             "w": 3,
             "d": 3,
@@ -3711,7 +3792,7 @@
       "leagueLabel": "france/ligue-1",
       "home": {
         "name": "Lorient",
-        "pos": 10,
+        "pos": 11,
         "played": 13,
         "w": 5,
         "d": 4,
@@ -3732,7 +3813,7 @@
         },
         "season": {
           "all": {
-            "pos": 10,
+            "pos": 11,
             "played": 13,
             "w": 5,
             "d": 4,
@@ -4018,7 +4099,7 @@
         "pts": 22,
         "venue": {
           "kind": "away",
-          "pos": 6,
+          "pos": 7,
           "played": 6,
           "w": 3,
           "d": 1,
@@ -4049,7 +4130,7 @@
             "pts": 12
           },
           "away": {
-            "pos": 6,
+            "pos": 7,
             "played": 6,
             "w": 3,
             "d": 1,
@@ -4296,7 +4377,7 @@
       "leagueLabel": "netherlands/eredivisie",
       "home": {
         "name": "Groningen",
-        "pos": 11,
+        "pos": 12,
         "played": 15,
         "w": 4,
         "d": 5,
@@ -4317,7 +4398,7 @@
         },
         "season": {
           "all": {
-            "pos": 11,
+            "pos": 12,
             "played": 15,
             "w": 4,
             "d": 5,
@@ -4906,7 +4987,7 @@
             "pts": 9
           },
           "away": {
-            "pos": 17,
+            "pos": 18,
             "played": 10,
             "w": 3,
             "d": 1,
@@ -5162,7 +5243,7 @@
       },
       "away": {
         "name": "Norwich",
-        "pos": 14,
+        "pos": 15,
         "played": 20,
         "w": 8,
         "d": 4,
@@ -5183,7 +5264,7 @@
         },
         "season": {
           "all": {
-            "pos": 14,
+            "pos": 15,
             "played": 20,
             "w": 8,
             "d": 4,
@@ -5523,11 +5604,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8430/overview/lincoln-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/tendayi-darikwa/profil/spieler/158700"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-06-30",
             "FotMob": "Unknown"
           },
+          "injury": "Cruciate ligament tear",
           "firstSeen": null
         }
       ],
@@ -5549,11 +5636,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/ali-ahmed/profil/spieler/995642"
             }
           ],
           "ret": {
             "FotMob": "Doubtful"
           },
+          "injury": "Cruciate ligament tear",
           "firstSeen": null
         },
         {
@@ -5575,11 +5667,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/mohamed-toure/profil/spieler/742770"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027"
           },
+          "injury": "Shoulder injury",
           "firstSeen": null
         },
         {
@@ -5599,15 +5696,20 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/oscar-schwartau/profil/spieler/800925"
             }
           ],
           "ret": {
             "FotMob": "Late December 2026"
           },
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
-          "player": "Papa Diallo",
+          "player": "Papa Amadou Diallo",
           "full": "Papa Diallo",
           "position": "oikea laitahyökkääjä",
           "pos": "OH",
@@ -5623,11 +5725,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/papa-amadou-diallo/profil/spieler/1099726"
             }
           ],
           "ret": {
             "FotMob": "Doubtful"
           },
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -5647,11 +5754,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/pelle-mattsson/profil/spieler/587298"
             }
           ],
           "ret": {
             "FotMob": "About 1-2 weeks"
           },
+          "injury": "Thigh problems",
           "firstSeen": null
         }
       ]
@@ -5664,7 +5776,7 @@
       "predictable": [
         {
           "name": "Sunderland",
-          "pos": 18,
+          "pos": 17,
           "expected": 5,
           "surprises": 3,
           "drawsWeaker": 0,
@@ -5714,7 +5826,7 @@
         },
         {
           "name": "Brighton",
-          "pos": 4,
+          "pos": 5,
           "expected": 3,
           "surprises": 5,
           "drawsWeaker": 2,
@@ -5726,7 +5838,7 @@
       "volatile": [
         {
           "name": "Brighton",
-          "pos": 4,
+          "pos": 5,
           "expected": 3,
           "surprises": 5,
           "drawsWeaker": 2,
@@ -5766,7 +5878,7 @@
         },
         {
           "name": "Sunderland",
-          "pos": 18,
+          "pos": 17,
           "expected": 5,
           "surprises": 3,
           "drawsWeaker": 0,
@@ -5802,7 +5914,7 @@
         },
         {
           "name": "Ath Bilbao",
-          "pos": 6,
+          "pos": 7,
           "expected": 3,
           "surprises": 3,
           "drawsWeaker": 2,
@@ -5814,7 +5926,7 @@
       "volatile": [
         {
           "name": "Ath Bilbao",
-          "pos": 6,
+          "pos": 7,
           "expected": 3,
           "surprises": 3,
           "drawsWeaker": 2,
@@ -5888,7 +6000,7 @@
       "predictable": [
         {
           "name": "Lorient",
-          "pos": 10,
+          "pos": 11,
           "expected": 3,
           "surprises": 4,
           "drawsWeaker": 1,
@@ -5910,7 +6022,7 @@
       "volatile": [
         {
           "name": "Lorient",
-          "pos": 10,
+          "pos": 11,
           "expected": 3,
           "surprises": 4,
           "drawsWeaker": 1,
@@ -5936,7 +6048,7 @@
       "predictable": [
         {
           "name": "Groningen",
-          "pos": 11,
+          "pos": 12,
           "expected": 4,
           "surprises": 2,
           "drawsWeaker": 3,
@@ -5968,7 +6080,7 @@
         },
         {
           "name": "Groningen",
-          "pos": 11,
+          "pos": 12,
           "expected": 4,
           "surprises": 2,
           "drawsWeaker": 3,
@@ -5994,7 +6106,7 @@
         },
         {
           "name": "Norwich",
-          "pos": 14,
+          "pos": 15,
           "expected": 5,
           "surprises": 1,
           "drawsWeaker": 2,
@@ -6016,7 +6128,7 @@
         },
         {
           "name": "Norwich",
-          "pos": 14,
+          "pos": 15,
           "expected": 5,
           "surprises": 1,
           "drawsWeaker": 2,

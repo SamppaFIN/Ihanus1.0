@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-13-sunnuntaivakio-3",
-  "fetchedAt": "2026-12-12T11:13:01.539Z",
+  "fetchedAt": "2026-12-13T02:52:19.744Z",
   "updated": {
     "tables": "2026-12-12T11:13:01.539Z",
-    "absences": "2026-12-12T11:13:01.539Z"
+    "absences": "2026-12-13T02:52:19.744Z"
   },
   "sources": [
     {
@@ -22,16 +22,6 @@
       "part": "tables"
     },
     {
-      "label": "BetExplorer — germany/bundesliga (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/germany/bundesliga/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — france/ligue-1 (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/france/ligue-1/results/",
-      "part": "tables"
-    },
-    {
       "label": "BetExplorer — belgium/jupiler-pro-league (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/results/",
       "part": "tables"
@@ -45,10 +35,18 @@
       "label": "FotMob — Valioliiga (poissaolot)",
       "url": "https://www.fotmob.com/leagues/47/overview/premier-league",
       "part": "absences"
+    },
+    {
+      "label": "Transfermarkt — Valioliiga (loukkaantuneet)",
+      "url": "https://www.transfermarkt.com/premier-league/verletztespieler/wettbewerb/GB1",
+      "part": "absences"
     }
   ],
   "notes": [
-    "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
+    "germany/bundesliga: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/germany/bundesliga/results/)",
+    "germany/bundesliga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-12 11:13 UTC)",
+    "france/ligue-1: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/france/ligue-1/)",
+    "france/ligue-1: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-12 11:13 UTC)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "germany/bundesliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -57,9 +55,13 @@
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [],
+    "tables": [
+      "germany/bundesliga: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/germany/bundesliga/results/)",
+      "germany/bundesliga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-12 11:13 UTC)",
+      "france/ligue-1: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/france/ligue-1/)",
+      "france/ligue-1: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-12 11:13 UTC)"
+    ],
     "absences": [
-      "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
       "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "germany/bundesliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -85,7 +87,7 @@
         "pts": 15,
         "venue": {
           "kind": "home",
-          "pos": 10,
+          "pos": 11,
           "played": 7,
           "w": 4,
           "d": 0,
@@ -106,7 +108,7 @@
             "pts": 15
           },
           "home": {
-            "pos": 10,
+            "pos": 11,
             "played": 7,
             "w": 4,
             "d": 0,
@@ -404,7 +406,7 @@
       },
       "away": {
         "name": "Aston Villa",
-        "pos": 11,
+        "pos": 12,
         "played": 14,
         "w": 4,
         "d": 7,
@@ -414,7 +416,7 @@
         "pts": 19,
         "venue": {
           "kind": "away",
-          "pos": 8,
+          "pos": 10,
           "played": 6,
           "w": 2,
           "d": 3,
@@ -425,7 +427,7 @@
         },
         "season": {
           "all": {
-            "pos": 11,
+            "pos": 12,
             "played": 14,
             "w": 4,
             "d": 7,
@@ -445,7 +447,7 @@
             "pts": 10
           },
           "away": {
-            "pos": 8,
+            "pos": 10,
             "played": 6,
             "w": 2,
             "d": 3,
@@ -745,24 +747,29 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/taiwo-awoniyi/profil/spieler/295313"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-04",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Ankle injury",
           "firstSeen": null
         },
         {
-          "player": "Amenda",
+          "player": "Aurèle Amenda",
           "full": "Aurèle Amenda",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "keskipuolustaja",
+          "pos": "KP",
           "kind": "doubtful",
           "reason": "Calf injury - 75% chance of playing",
           "since": "2026-09-17",
-          "returns": null,
+          "returns": "2026-12-18",
           "chance": 75,
           "importance": 3,
           "key": [],
@@ -771,9 +778,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/aurele-amenda/profil/spieler/635645"
             }
           ],
-          "ret": {},
+          "ret": {
+            "Transfermarkt": "2026-12-18"
+          },
+          "injury": "Calf injury",
           "firstSeen": null
         },
         {
@@ -797,13 +811,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/haji-wright/profil/spieler/315291"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-17",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Hamstring injury",
           "firstSeen": null
         },
         {
@@ -827,20 +846,25 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/josh-eccles/profil/spieler/618903"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-01",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Ankle surgery",
           "firstSeen": null
         },
         {
-          "player": "Woolfenden",
+          "player": "Luke Woolfenden",
           "full": "Luke Woolfenden",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "keskipuolustaja",
+          "pos": "KP",
           "kind": "injury",
           "reason": "Knee injury - Unknown return date",
           "since": "2026-08-27",
@@ -853,11 +877,17 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/luke-woolfenden/profil/spieler/527425"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-18",
             "FPL": "Unknown return date"
           },
+          "injury": "Knee injury",
           "firstSeen": null
         }
       ],
@@ -883,13 +913,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10252/overview/aston-villa"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/amadou-onana/profil/spieler/485706"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-06-01",
             "FotMob": "Mid April 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Cruciate ligament tear",
           "firstSeen": null
         },
         {
@@ -1204,7 +1239,7 @@
             "pts": 11
           },
           "home": {
-            "pos": 17,
+            "pos": 16,
             "played": 7,
             "w": 2,
             "d": 2,
@@ -1467,6 +1502,32 @@
           "firstSeen": null
         },
         {
+          "player": "Jørgen Strand Larsen",
+          "full": "Jørgen Strand Larsen",
+          "position": "hyökkääjä",
+          "pos": "K",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
+          "returns": "Doubtful",
+          "chance": null,
+          "importance": 6,
+          "key": [
+            "joukkueen maalikuninkaita"
+          ],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "firstSeen": "2026-12-13T02:52:19.744Z"
+        },
+        {
           "player": "Ben Chilwell",
           "full": "Ben Chilwell",
           "position": "vasen puolustaja",
@@ -1516,13 +1577,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/chadi-riad/profil/spieler/689637"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-06-07",
             "FotMob": "Late June 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Cruciate ligament tear",
           "firstSeen": null
         },
         {
@@ -1549,7 +1615,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Doubtful",
             "FPL": "Expected back 13 Dec"
           },
           "injury": null,
@@ -1697,13 +1763,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/carlos-baleba/profil/spieler/973085"
             }
           ],
           "ret": {
+            "Transfermarkt": "2026-12-20",
             "FotMob": "Mid January 2027",
             "FPL": "Expected back 1 Feb"
           },
-          "injury": null,
+          "injury": "Thigh problems",
           "firstSeen": null
         },
         {
@@ -1727,13 +1798,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/benjamin-sesko/profil/spieler/627442"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-02",
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Shin injury",
           "firstSeen": null
         },
         {
@@ -1757,13 +1833,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/manuel-ugarte/profil/spieler/476701"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-04-03",
             "FotMob": "Early April 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Cruciate ligament tear",
           "firstSeen": null
         }
       ]
@@ -1774,7 +1855,7 @@
       "leagueLabel": "spain/laliga",
       "home": {
         "name": "Real Sociedad",
-        "pos": 7,
+        "pos": 8,
         "played": 16,
         "w": 7,
         "d": 1,
@@ -1784,7 +1865,7 @@
         "pts": 22,
         "venue": {
           "kind": "home",
-          "pos": 10,
+          "pos": 11,
           "played": 8,
           "w": 4,
           "d": 1,
@@ -1795,7 +1876,7 @@
         },
         "season": {
           "all": {
-            "pos": 7,
+            "pos": 8,
             "played": 16,
             "w": 7,
             "d": 1,
@@ -1805,7 +1886,7 @@
             "pts": 22
           },
           "home": {
-            "pos": 10,
+            "pos": 11,
             "played": 8,
             "w": 4,
             "d": 1,
@@ -2087,7 +2168,7 @@
       },
       "away": {
         "name": "Getafe",
-        "pos": 17,
+        "pos": 18,
         "played": 15,
         "w": 3,
         "d": 4,
@@ -2108,7 +2189,7 @@
         },
         "season": {
           "all": {
-            "pos": 17,
+            "pos": 18,
             "played": 15,
             "w": 3,
             "d": 4,
@@ -2118,7 +2199,7 @@
             "pts": 13
           },
           "home": {
-            "pos": 12,
+            "pos": 13,
             "played": 8,
             "w": 3,
             "d": 3,
@@ -2655,7 +2736,7 @@
             "pts": 19
           },
           "home": {
-            "pos": 3,
+            "pos": 4,
             "played": 8,
             "w": 4,
             "d": 3,
@@ -2937,7 +3018,7 @@
             "pts": 5
           },
           "away": {
-            "pos": 17,
+            "pos": 18,
             "played": 7,
             "w": 1,
             "d": 0,
@@ -3793,7 +3874,7 @@
             "pts": 33
           },
           "home": {
-            "pos": 4,
+            "pos": 5,
             "played": 7,
             "w": 6,
             "d": 0,
@@ -6422,7 +6503,7 @@
         },
         {
           "name": "Aston Villa",
-          "pos": 11,
+          "pos": 12,
           "expected": 0,
           "surprises": 4,
           "drawsWeaker": 5,
@@ -6444,7 +6525,7 @@
         },
         {
           "name": "Aston Villa",
-          "pos": 11,
+          "pos": 12,
           "expected": 0,
           "surprises": 4,
           "drawsWeaker": 5,
@@ -6480,7 +6561,7 @@
       "predictable": [
         {
           "name": "Getafe",
-          "pos": 17,
+          "pos": 18,
           "expected": 7,
           "surprises": 1,
           "drawsWeaker": 0,
@@ -6510,7 +6591,7 @@
         },
         {
           "name": "Real Sociedad",
-          "pos": 7,
+          "pos": 8,
           "expected": 5,
           "surprises": 5,
           "drawsWeaker": 0,
@@ -6522,7 +6603,7 @@
       "volatile": [
         {
           "name": "Real Sociedad",
-          "pos": 7,
+          "pos": 8,
           "expected": 5,
           "surprises": 5,
           "drawsWeaker": 0,
@@ -6552,7 +6633,7 @@
         },
         {
           "name": "Getafe",
-          "pos": 17,
+          "pos": 18,
           "expected": 7,
           "surprises": 1,
           "drawsWeaker": 0,
