@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-14-futisvakio-5",
-  "fetchedAt": "2026-12-13T02:56:57.932Z",
+  "fetchedAt": "2026-12-13T19:00:18.016Z",
   "updated": {
     "tables": "2026-12-13T02:56:57.932Z",
-    "absences": "2026-12-13T02:56:57.932Z"
+    "absences": "2026-12-13T19:00:18.016Z"
   },
   "sources": [
     {
@@ -64,6 +64,7 @@
   ],
   "notes": [
     "denmark/betano-pokalen: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+    "denmark/betano-pokalen: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-13 02:56 UTC)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "denmark/betano-pokalen: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -76,7 +77,8 @@
   ],
   "notesBy": {
     "tables": [
-      "denmark/betano-pokalen: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)"
+      "denmark/betano-pokalen: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+      "denmark/betano-pokalen: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-13 02:56 UTC)"
     ],
     "absences": [
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -97,7 +99,7 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Hull",
-        "pos": 10,
+        "pos": 11,
         "played": 14,
         "w": 5,
         "d": 6,
@@ -118,7 +120,7 @@
         },
         "season": {
           "all": {
-            "pos": 10,
+            "pos": 11,
             "played": 14,
             "w": 5,
             "d": 6,
@@ -138,7 +140,7 @@
             "pts": 11
           },
           "away": {
-            "pos": 7,
+            "pos": 8,
             "played": 7,
             "w": 3,
             "d": 1,
@@ -394,7 +396,7 @@
       },
       "away": {
         "name": "Tottenham",
-        "pos": 11,
+        "pos": 12,
         "played": 14,
         "w": 5,
         "d": 5,
@@ -415,7 +417,7 @@
         },
         "season": {
           "all": {
-            "pos": 11,
+            "pos": 12,
             "played": 14,
             "w": 5,
             "d": 5,
@@ -1137,7 +1139,7 @@
             "gf": 0,
             "ga": 3,
             "res": "H",
-            "oppPos": 18,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 20,
             "ownPos": 13,
@@ -1173,7 +1175,7 @@
             "gf": 2,
             "ga": 1,
             "res": "V",
-            "oppPos": 15,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 20,
             "ownPos": 12,
@@ -1221,7 +1223,7 @@
             "gf": 0,
             "ga": 3,
             "res": "H",
-            "oppPos": 18,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 20,
             "ownPos": 13,
@@ -1288,7 +1290,7 @@
             "oppPos": 20,
             "oppVenue": "V",
             "oppVenuePos": 18,
-            "ownPos": 11,
+            "ownPos": 12,
             "oppVenueGf": 2,
             "oppVenueGa": 5,
             "cls": "expected_win",
@@ -1316,7 +1318,7 @@
         "drawsWeaker": 1,
         "drawsStronger": 3,
         "predictability": 3,
-        "volatility": 2,
+        "volatility": 1.5,
         "seasonChar": {
           "rated": 10,
           "expected": 5,
@@ -1521,7 +1523,7 @@
             "oppPos": 20,
             "oppVenue": "V",
             "oppVenuePos": 19,
-            "ownPos": 17,
+            "ownPos": 18,
             "oppVenueGf": 3,
             "oppVenueGa": 8,
             "cls": "expected_win",
@@ -1537,7 +1539,7 @@
             "oppPos": 3,
             "oppVenue": "K",
             "oppVenuePos": 4,
-            "ownPos": 17,
+            "ownPos": 18,
             "oppVenueGf": 8,
             "oppVenueGa": 3,
             "cls": "expected_loss",
@@ -1566,7 +1568,7 @@
             "gf": 1,
             "ga": 2,
             "res": "H",
-            "oppPos": 18,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "ownPos": 19,
@@ -1694,7 +1696,7 @@
             "gf": 4,
             "ga": 0,
             "res": "V",
-            "oppPos": 17,
+            "oppPos": 18,
             "oppVenue": "V",
             "oppVenuePos": 15,
             "ownPos": 8,
@@ -1742,7 +1744,7 @@
             "gf": 2,
             "ga": 2,
             "res": "T",
-            "oppPos": 15,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 19,
             "ownPos": 7,
@@ -1926,7 +1928,7 @@
             "oppPos": 5,
             "oppVenue": "V",
             "oppVenuePos": 4,
-            "ownPos": 14,
+            "ownPos": 15,
             "oppVenueGf": 13,
             "oppVenueGa": 9,
             "cls": "upset_win",
@@ -1939,7 +1941,7 @@
             "gf": 3,
             "ga": 0,
             "res": "V",
-            "oppPos": 15,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 13,
             "ownPos": 18,
@@ -1958,7 +1960,7 @@
             "oppPos": 7,
             "oppVenue": "V",
             "oppVenuePos": 3,
-            "ownPos": 15,
+            "ownPos": 16,
             "oppVenueGf": 4,
             "oppVenueGa": 1,
             "cls": "upset_win",
@@ -1994,7 +1996,7 @@
             "oppPos": 5,
             "oppVenue": "V",
             "oppVenuePos": 4,
-            "ownPos": 14,
+            "ownPos": 15,
             "oppVenueGf": 13,
             "oppVenueGa": 9,
             "cls": "upset_win",
@@ -2010,7 +2012,7 @@
             "oppPos": 3,
             "oppVenue": "K",
             "oppVenuePos": 3,
-            "ownPos": 14,
+            "ownPos": 15,
             "oppVenueGf": 17,
             "oppVenueGa": 5,
             "cls": "expected_loss",
@@ -2023,7 +2025,7 @@
             "gf": 3,
             "ga": 0,
             "res": "V",
-            "oppPos": 15,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 13,
             "ownPos": 18,
@@ -2058,7 +2060,7 @@
             "oppPos": 11,
             "oppVenue": "K",
             "oppVenuePos": 18,
-            "ownPos": 16,
+            "ownPos": 17,
             "oppVenueGf": 4,
             "oppVenueGa": 7,
             "cls": "expected_loss",
@@ -2106,7 +2108,7 @@
             "oppPos": 7,
             "oppVenue": "V",
             "oppVenuePos": 3,
-            "ownPos": 15,
+            "ownPos": 16,
             "oppVenueGf": 4,
             "oppVenueGa": 1,
             "cls": "upset_win",
@@ -2122,7 +2124,7 @@
             "oppPos": 3,
             "oppVenue": "K",
             "oppVenuePos": 9,
-            "ownPos": 15,
+            "ownPos": 16,
             "oppVenueGf": 3,
             "oppVenueGa": 2,
             "cls": "expected_loss",
@@ -2528,7 +2530,7 @@
             "pts": 13
           },
           "home": {
-            "pos": 14,
+            "pos": 15,
             "played": 8,
             "w": 2,
             "d": 3,
@@ -3473,7 +3475,7 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 2,
+            "oppPos": 3,
             "oppVenue": "V",
             "oppVenuePos": 1,
             "ownPos": 7,
@@ -3786,7 +3788,7 @@
             "gf": 0,
             "ga": 3,
             "res": "H",
-            "oppPos": 3,
+            "oppPos": 2,
             "oppVenue": "K",
             "oppVenuePos": 3,
             "ownPos": 4,
@@ -3805,7 +3807,7 @@
             "oppPos": 12,
             "oppVenue": "V",
             "oppVenuePos": 13,
-            "ownPos": 3,
+            "ownPos": 4,
             "oppVenueGf": 1,
             "oppVenueGa": 3,
             "cls": "draw_weaker",
@@ -3892,7 +3894,7 @@
             "pts": 15
           },
           "away": {
-            "pos": 2,
+            "pos": 3,
             "played": 8,
             "w": 5,
             "d": 2,
@@ -5624,7 +5626,7 @@
       "predictable": [
         {
           "name": "Tottenham",
-          "pos": 11,
+          "pos": 12,
           "expected": 3,
           "surprises": 4,
           "drawsWeaker": 1,
@@ -5634,7 +5636,7 @@
         },
         {
           "name": "Hull",
-          "pos": 10,
+          "pos": 11,
           "expected": 2,
           "surprises": 4,
           "drawsWeaker": 2,
@@ -5646,7 +5648,7 @@
       "volatile": [
         {
           "name": "Hull",
-          "pos": 10,
+          "pos": 11,
           "expected": 2,
           "surprises": 4,
           "drawsWeaker": 2,
@@ -5656,7 +5658,7 @@
         },
         {
           "name": "Tottenham",
-          "pos": 11,
+          "pos": 12,
           "expected": 3,
           "surprises": 4,
           "drawsWeaker": 1,
@@ -5697,7 +5699,7 @@
           "surprises": 1,
           "drawsWeaker": 1,
           "predictability": 3,
-          "volatility": 2,
+          "volatility": 1.5,
           "games": 10
         },
         {
@@ -5749,7 +5751,7 @@
           "surprises": 1,
           "drawsWeaker": 1,
           "predictability": 3,
-          "volatility": 2,
+          "volatility": 1.5,
           "games": 10
         }
       ]
