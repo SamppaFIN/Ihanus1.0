@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-19-lauantaivakio-1",
-  "fetchedAt": "2026-12-16T02:14:02.477Z",
+  "fetchedAt": "2026-12-16T15:19:41.599Z",
   "updated": {
-    "tables": "2026-12-16T02:14:02.477Z",
-    "absences": "2026-12-16T02:14:02.477Z"
+    "tables": "2026-12-16T15:19:41.599Z",
+    "absences": "2026-12-16T15:19:41.599Z"
   },
   "sources": [
     {
@@ -658,7 +658,7 @@
           "kind": "doubtful",
           "reason": "Knee injury - 50% chance of playing",
           "since": "2026-12-10",
-          "returns": "Doubtful",
+          "returns": "A few days",
           "chance": 50,
           "importance": 9,
           "key": [
@@ -676,7 +676,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "A few days"
           },
           "injury": null,
           "firstSeen": null
@@ -732,7 +732,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful",
+            "FotMob": "A few days",
             "FPL": "Unknown return date"
           },
           "injury": "Heel injury",
@@ -766,30 +766,6 @@
             "FPL": "Unknown return date"
           },
           "injury": null,
-          "firstSeen": null
-        },
-        {
-          "player": "Endo",
-          "full": "Endo Wataru",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "injury",
-          "reason": "Muscular injury - Expected back 30 Jan",
-          "since": "2026-12-15",
-          "returns": "Expected back 30 Jan",
-          "chance": 0,
-          "importance": 1,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {
-            "FPL": "Expected back 30 Jan"
-          },
           "firstSeen": null
         },
         {
@@ -889,6 +865,36 @@
             "FPL": "Unknown return date"
           },
           "injury": "Knee surgery",
+          "firstSeen": null
+        },
+        {
+          "player": "Wataru Endo",
+          "full": "Endo Wataru",
+          "position": "oikea puolustaja",
+          "pos": "OP",
+          "kind": "injury",
+          "reason": "Muscular injury - Expected back 30 Jan",
+          "since": "2026-12-15",
+          "returns": "Expected back 30 Jan",
+          "chance": 0,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
+            }
+          ],
+          "ret": {
+            "FotMob": "Early January 2027",
+            "FPL": "Expected back 30 Jan"
+          },
+          "injury": null,
           "firstSeen": null
         }
       ],
@@ -1875,13 +1881,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/hidemasa-morita/profil/spieler/524315"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-09",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Calf problems",
           "firstSeen": null
         },
         {
@@ -2553,6 +2564,32 @@
       },
       "homeAbsences": [
         {
+          "player": "Alex Scott",
+          "full": "Alex Scott",
+          "position": "puolustava keskikenttä",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
+          "returns": "Doubtful",
+          "chance": null,
+          "importance": 5,
+          "key": [
+            "joukkueen parhaita arvosanalla"
+          ],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "firstSeen": "2026-12-16T15:19:41.599Z"
+        },
+        {
           "player": "J.Araujo",
           "full": "Julián Araujo Zúñiga",
           "position": "oikea puolustaja",
@@ -2576,7 +2613,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful",
+            "FotMob": "A few days",
             "FPL": "Unknown return date"
           },
           "injury": null,
