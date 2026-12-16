@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-19-lauantaivakio-1",
-  "fetchedAt": "2026-12-16T15:19:41.599Z",
+  "fetchedAt": "2026-12-16T22:53:12.235Z",
   "updated": {
     "tables": "2026-12-16T15:19:41.599Z",
-    "absences": "2026-12-16T15:19:41.599Z"
+    "absences": "2026-12-16T22:53:12.235Z"
   },
   "sources": [
     {
@@ -673,35 +673,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/virgil-van-dijk/profil/spieler/139208"
             }
           ],
           "ret": {
             "FotMob": "A few days"
           },
-          "injury": null,
-          "firstSeen": null
-        },
-        {
-          "player": "Cody Gakpo",
-          "full": "Cody Gakpo",
-          "position": "vasen laitahyökkääjä",
-          "pos": "VH",
-          "kind": "injury",
-          "reason": "Muscle injury",
-          "since": null,
-          "returns": null,
-          "chance": null,
-          "importance": 5,
-          "key": [],
-          "source": "Transfermarkt",
-          "sources": [
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/cody-gakpo/profil/spieler/434675"
-            }
-          ],
-          "injury": "Muscle injury",
-          "ret": {},
+          "injury": "Inflammation in the knee",
           "firstSeen": null
         },
         {
@@ -831,7 +812,7 @@
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-31",
+            "Transfermarkt": "2027-02-28",
             "FotMob": "Mid February 2027",
             "FPL": "Unknown return date"
           },
