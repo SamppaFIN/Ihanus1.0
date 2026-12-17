@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-18-futisvakio-10",
-  "fetchedAt": "2026-12-17T10:55:33.063Z",
+  "fetchedAt": "2026-12-17T17:12:48.726Z",
   "updated": {
-    "tables": "2026-12-16T22:45:54.892Z",
-    "absences": "2026-12-17T10:55:33.063Z"
+    "tables": "2026-12-17T17:12:48.726Z",
+    "absences": "2026-12-17T17:12:48.726Z"
   },
   "sources": [
     {
@@ -22,8 +22,18 @@
       "part": "tables"
     },
     {
+      "label": "BetExplorer — League One (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/england/league-one/results/",
+      "part": "tables"
+    },
+    {
       "label": "BetExplorer — netherlands/eerste-divisie (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/netherlands/eerste-divisie/results/",
+      "part": "tables"
+    },
+    {
+      "label": "BetExplorer — england/national-league (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/england/national-league/results/",
       "part": "tables"
     },
     {
@@ -48,10 +58,6 @@
     }
   ],
   "notes": [
-    "League One: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/league-one/standings/?table=table&table_sub=home&ts=fBE45JPc&dcheck=0&as-ajax=1&l=en)",
-    "League One: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-16 22:45 UTC)",
-    "england/national-league: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/national-league/standings/?table=table&table_sub=overall&ts=hUIdt7w8&dcheck=0&as-ajax=1&l=en)",
-    "england/national-league: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-16 22:45 UTC)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "netherlands/eredivisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "netherlands/eerste-divisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -59,12 +65,7 @@
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [
-      "League One: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/league-one/standings/?table=table&table_sub=home&ts=fBE45JPc&dcheck=0&as-ajax=1&l=en)",
-      "League One: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-16 22:45 UTC)",
-      "england/national-league: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/national-league/standings/?table=table&table_sub=overall&ts=hUIdt7w8&dcheck=0&as-ajax=1&l=en)",
-      "england/national-league: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-16 22:45 UTC)"
-    ],
+    "tables": [],
     "absences": [
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "netherlands/eredivisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
