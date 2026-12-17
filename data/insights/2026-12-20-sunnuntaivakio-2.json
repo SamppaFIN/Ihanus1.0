@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-20-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-17T17:14:24.062Z",
+  "fetchedAt": "2026-12-17T21:31:51.995Z",
   "updated": {
-    "tables": "2026-12-16T22:49:00.097Z",
-    "absences": "2026-12-17T17:14:24.062Z"
+    "tables": "2026-12-17T21:31:51.995Z",
+    "absences": "2026-12-17T21:31:51.995Z"
   },
   "sources": [
     {
@@ -27,6 +27,11 @@
       "part": "tables"
     },
     {
+      "label": "BetExplorer — portugal/liga-portugal (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/portugal/liga-portugal/results/",
+      "part": "tables"
+    },
+    {
       "label": "Fantasy Premier League (poissaolot, pelatut minuutit)",
       "url": "https://fantasy.premierleague.com/statistics",
       "part": "absences"
@@ -43,8 +48,6 @@
     }
   ],
   "notes": [
-    "portugal/liga-portugal: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/portugal/liga-portugal/standings/?table=table&table_sub=overall&ts=hhJ7LFzn&dcheck=0&as-ajax=1&l=en)",
-    "portugal/liga-portugal: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-16 22:49 UTC)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "netherlands/eredivisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -52,10 +55,7 @@
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [
-      "portugal/liga-portugal: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/portugal/liga-portugal/standings/?table=table&table_sub=overall&ts=hhJ7LFzn&dcheck=0&as-ajax=1&l=en)",
-      "portugal/liga-portugal: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-16 22:49 UTC)"
-    ],
+    "tables": [],
     "absences": [
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",

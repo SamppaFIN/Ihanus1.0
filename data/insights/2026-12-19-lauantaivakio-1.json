@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-19-lauantaivakio-1",
-  "fetchedAt": "2026-12-17T10:59:33.745Z",
+  "fetchedAt": "2026-12-17T21:29:18.005Z",
   "updated": {
-    "tables": "2026-12-17T10:59:33.745Z",
-    "absences": "2026-12-17T10:59:33.745Z"
+    "tables": "2026-12-17T21:29:18.005Z",
+    "absences": "2026-12-17T21:29:18.005Z"
   },
   "sources": [
     {
@@ -740,13 +740,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/conor-bradley/profil/spieler/624258"
             }
           ],
           "ret": {
             "FotMob": "Back in training",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Knee surgery",
           "firstSeen": null
         },
         {
@@ -1707,11 +1711,11 @@
           "full": "Oli McBurnie",
           "position": "hyökkääjä",
           "pos": "H",
-          "kind": "doubtful",
-          "reason": "Thigh injury - 75% chance of playing",
+          "kind": "injury",
+          "reason": "Thigh injury - Unknown return date",
           "since": "2026-12-14",
-          "returns": null,
-          "chance": 75,
+          "returns": "Unknown return date",
+          "chance": 0,
           "importance": 9,
           "key": [],
           "source": "FPL",
@@ -1721,7 +1725,9 @@
               "url": "https://fantasy.premierleague.com/statistics"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FPL": "Unknown return date"
+          },
           "firstSeen": null
         },
         {
@@ -3331,6 +3337,72 @@
       },
       "homeAbsences": [
         {
+          "player": "Calvert-Lewin",
+          "full": "Dominic Calvert-Lewin",
+          "position": "hyökkääjä",
+          "pos": "H",
+          "kind": "doubtful",
+          "reason": "Knock - 75% chance of playing",
+          "since": "2026-12-17",
+          "returns": null,
+          "chance": 75,
+          "importance": 10,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-17T21:29:18.005Z"
+        },
+        {
+          "player": "Justin",
+          "full": "James Justin",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "doubtful",
+          "reason": "Knock - 75% chance of playing",
+          "since": "2026-12-17",
+          "returns": null,
+          "chance": 75,
+          "importance": 9,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-17T21:29:18.005Z"
+        },
+        {
+          "player": "Gudmundsson",
+          "full": "Gabriel Gudmundsson",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "doubtful",
+          "reason": "Knock - 75% chance of playing",
+          "since": "2026-12-17",
+          "returns": null,
+          "chance": 75,
+          "importance": 7,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-17T21:29:18.005Z"
+        },
+        {
           "player": "Noah Okafor",
           "full": "Noah Okafor",
           "position": "keskikenttäpelaaja",
@@ -3545,11 +3617,11 @@
           "full": "Hugo Larsson",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "injury",
-          "reason": "Muscular injury - Expected back 26 Dec",
+          "kind": "doubtful",
+          "reason": "Muscular injury - 75% chance of playing",
           "since": "2026-12-06",
-          "returns": "Expected back 26 Dec",
-          "chance": 0,
+          "returns": "Late December 2026",
+          "chance": 75,
           "importance": 2,
           "key": [],
           "source": "FPL",
@@ -3568,9 +3640,8 @@
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-25",
-            "FotMob": "Late December 2026",
-            "FPL": "Expected back 26 Dec"
+            "Transfermarkt": "2026-12-18",
+            "FotMob": "Late December 2026"
           },
           "injury": "Knock",
           "firstSeen": null
@@ -3615,11 +3686,11 @@
           "full": "Emile Smith Rowe",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "injury",
-          "reason": "Hip injury - Expected back 26 Dec",
+          "kind": "doubtful",
+          "reason": "Hip injury - 75% chance of playing",
           "since": "2026-11-20",
-          "returns": "Expected back 26 Dec",
-          "chance": 0,
+          "returns": "Mid December 2026",
+          "chance": 75,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -3639,8 +3710,7 @@
           ],
           "ret": {
             "Transfermarkt": "2026-12-18",
-            "FotMob": "Mid December 2026",
-            "FPL": "Expected back 26 Dec"
+            "FotMob": "Mid December 2026"
           },
           "injury": "Hip problems",
           "firstSeen": null
@@ -8342,11 +8412,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10172/overview/queens-park-rangers"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/jimmy-dunne/profil/spieler/396174"
             }
           ],
           "ret": {
             "FotMob": "About 1-2 weeks"
           },
+          "injury": "Injury to the ankle",
           "firstSeen": null
         },
         {
