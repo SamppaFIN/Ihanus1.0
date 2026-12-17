@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-19-lauantaivakio-1",
-  "fetchedAt": "2026-12-16T22:53:12.235Z",
+  "fetchedAt": "2026-12-17T10:59:33.745Z",
   "updated": {
-    "tables": "2026-12-16T15:19:41.599Z",
-    "absences": "2026-12-16T22:53:12.235Z"
+    "tables": "2026-12-17T10:59:33.745Z",
+    "absences": "2026-12-17T10:59:33.745Z"
   },
   "sources": [
     {
@@ -2545,32 +2545,6 @@
       },
       "homeAbsences": [
         {
-          "player": "Alex Scott",
-          "full": "Alex Scott",
-          "position": "puolustava keskikenttä",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": 5,
-          "key": [
-            "joukkueen parhaita arvosanalla"
-          ],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "firstSeen": "2026-12-16T15:19:41.599Z"
-        },
-        {
           "player": "J.Araujo",
           "full": "Julián Araujo Zúñiga",
           "position": "oikea puolustaja",
@@ -2709,31 +2683,6 @@
           "firstSeen": null
         },
         {
-          "player": "Aurèle Amenda",
-          "full": "Aurèle Amenda",
-          "position": "keskipuolustaja",
-          "pos": "KP",
-          "kind": "injury",
-          "reason": "Calf injury",
-          "since": null,
-          "returns": "2026-12-18",
-          "chance": null,
-          "importance": 3,
-          "key": [],
-          "source": "Transfermarkt",
-          "sources": [
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/aurele-amenda/profil/spieler/635645"
-            }
-          ],
-          "injury": "Calf injury",
-          "ret": {
-            "Transfermarkt": "2026-12-18"
-          },
-          "firstSeen": null
-        },
-        {
           "player": "Haji Wright",
           "full": "Haji Wright",
           "position": "hyökkääjä",
@@ -2754,18 +2703,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/haji-wright/profil/spieler/315291"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-17",
             "FotMob": "Mid December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Hamstring injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -3672,9 +3616,9 @@
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Hip injury - Unknown return date",
+          "reason": "Hip injury - Expected back 26 Dec",
           "since": "2026-11-20",
-          "returns": "Unknown return date",
+          "returns": "Expected back 26 Dec",
           "chance": 0,
           "importance": 1,
           "key": [],
@@ -3696,7 +3640,7 @@
           "ret": {
             "Transfermarkt": "2026-12-18",
             "FotMob": "Mid December 2026",
-            "FPL": "Unknown return date"
+            "FPL": "Expected back 26 Dec"
           },
           "injury": "Hip problems",
           "firstSeen": null
