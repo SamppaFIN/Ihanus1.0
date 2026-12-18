@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-19-lauantaivakio-1",
-  "fetchedAt": "2026-12-17T21:29:18.005Z",
+  "fetchedAt": "2026-12-18T10:32:01.616Z",
   "updated": {
-    "tables": "2026-12-17T21:29:18.005Z",
-    "absences": "2026-12-17T21:29:18.005Z"
+    "tables": "2026-12-18T10:32:01.616Z",
+    "absences": "2026-12-18T10:32:01.616Z"
   },
   "sources": [
     {
@@ -658,7 +658,7 @@
           "kind": "doubtful",
           "reason": "Knee injury - 50% chance of playing",
           "since": "2026-12-10",
-          "returns": "A few days",
+          "returns": "Doubtful",
           "chance": 50,
           "importance": 9,
           "key": [
@@ -680,7 +680,7 @@
             }
           ],
           "ret": {
-            "FotMob": "A few days"
+            "FotMob": "Doubtful"
           },
           "injury": "Inflammation in the knee",
           "firstSeen": null
@@ -713,7 +713,7 @@
             }
           ],
           "ret": {
-            "FotMob": "A few days",
+            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
           "injury": "Heel injury",
@@ -907,25 +907,35 @@
           "firstSeen": null
         },
         {
-          "player": "Tonali",
+          "player": "Sandro Tonali",
           "full": "Sandro Tonali",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "doubtful",
           "reason": "Unspecified injury - 75% chance of playing",
           "since": "2026-12-14",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 8,
-          "key": [],
+          "key": [
+            "joukkueen syöttökuninkaita",
+            "joukkueen parhaita arvosanalla"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -992,7 +1002,7 @@
           ],
           "ret": {
             "Transfermarkt": "2026-12-26",
-            "FotMob": "Mid December 2026",
+            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
           "injury": "Ankle injury",
@@ -1729,6 +1739,30 @@
             "FPL": "Unknown return date"
           },
           "firstSeen": null
+        },
+        {
+          "player": "Giles",
+          "full": "Ryan Giles",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "injury",
+          "reason": "Calf injury - Expected back 26 Dec",
+          "since": "2026-12-17",
+          "returns": "Expected back 26 Dec",
+          "chance": 0,
+          "importance": 7,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {
+            "FPL": "Expected back 26 Dec"
+          },
+          "firstSeen": "2026-12-18T10:32:01.616Z"
         },
         {
           "player": "Elliot Stroud",
@@ -2754,10 +2788,10 @@
           "firstSeen": null
         },
         {
-          "player": "Luke Woolfenden",
+          "player": "Woolfenden",
           "full": "Luke Woolfenden",
-          "position": "keskipuolustaja",
-          "pos": "KP",
+          "position": "puolustaja",
+          "pos": "P",
           "kind": "injury",
           "reason": "Knee injury - Unknown return date",
           "since": "2026-08-27",
@@ -2770,17 +2804,11 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/luke-woolfenden/profil/spieler/527425"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-18",
             "FPL": "Unknown return date"
           },
-          "injury": "Knee injury",
           "firstSeen": null
         }
       ]
@@ -3633,17 +3661,12 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/hugo-larsson/profil/spieler/931838"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-18",
             "FotMob": "Late December 2026"
           },
-          "injury": "Knock",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -3702,17 +3725,12 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/emile-smith-rowe/profil/spieler/392765"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-18",
             "FotMob": "Mid December 2026"
           },
-          "injury": "Hip problems",
+          "injury": null,
           "firstSeen": null
         }
       ]
@@ -4446,9 +4464,9 @@
           "position": "puolustava keskikenttä",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Unavailable – expected return: About 1-2 weeks",
+          "reason": "Unavailable – expected return: Early January 2027",
           "since": null,
-          "returns": "About 1-2 weeks",
+          "returns": "Early January 2027",
           "chance": null,
           "importance": null,
           "key": [],
@@ -4464,7 +4482,7 @@
             }
           ],
           "ret": {
-            "FotMob": "About 1-2 weeks"
+            "FotMob": "Early January 2027"
           },
           "injury": "Thigh problems",
           "firstSeen": null
@@ -7294,30 +7312,24 @@
         {
           "player": "Dastan Satpaev",
           "full": "Dastan Satpaev",
-          "position": "vasen laitahyökkääjä",
-          "pos": "VH",
+          "position": "keskushyökkääjä",
+          "pos": "KH",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Late December 2026",
+          "reason": "Hamstring injury",
           "since": null,
-          "returns": "Late December 2026",
+          "returns": null,
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "FotMob",
+          "source": "Transfermarkt",
           "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8191/overview/burnley"
-            },
             {
               "name": "Transfermarkt",
               "url": "https://www.transfermarkt.com/dastan-satpaev/profil/spieler/1179146"
             }
           ],
-          "ret": {
-            "FotMob": "Late December 2026"
-          },
           "injury": "Hamstring injury",
+          "ret": {},
           "firstSeen": null
         },
         {
@@ -8220,10 +8232,10 @@
           "full": "Josh Windass",
           "position": "hyökkäävä keskikenttä",
           "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Early January 2027",
           "since": null,
-          "returns": "Doubtful",
+          "returns": "Early January 2027",
           "chance": null,
           "importance": null,
           "key": [],
@@ -8235,7 +8247,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "Early January 2027"
           },
           "firstSeen": null
         },
