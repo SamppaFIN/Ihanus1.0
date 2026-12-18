@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-20-sunnuntaivakio-3",
-  "fetchedAt": "2026-12-18T10:36:16.264Z",
+  "fetchedAt": "2026-12-18T20:52:09.201Z",
   "updated": {
     "tables": "2026-12-18T10:36:16.264Z",
-    "absences": "2026-12-18T10:36:16.264Z"
+    "absences": "2026-12-18T20:52:09.201Z"
   },
   "sources": [
     {
@@ -664,37 +664,15 @@
       ],
       "awayAbsences": [
         {
-          "player": "Cunha",
-          "full": "Matheus Santos Carneiro da Cunha",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
-          "since": "2026-12-13",
-          "returns": null,
-          "chance": 75,
-          "importance": 6,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {},
-          "firstSeen": null
-        },
-        {
           "player": "Lisandro Martínez",
           "full": "Lisandro Martínez",
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "doubtful",
-          "reason": "Unspecified injury - 25% chance of playing",
+          "reason": "Unspecified injury - 50% chance of playing",
           "since": "2026-12-07",
-          "returns": "Late December 2026",
-          "chance": 25,
+          "returns": "Doubtful",
+          "chance": 50,
           "importance": 6,
           "key": [],
           "source": "FPL",
@@ -714,9 +692,41 @@
           ],
           "ret": {
             "Transfermarkt": "2026-12-28",
-            "FotMob": "Late December 2026"
+            "FotMob": "Doubtful"
           },
           "injury": "Knock",
+          "firstSeen": null
+        },
+        {
+          "player": "Matheus Cunha",
+          "full": "Matheus Santos Carneiro da Cunha",
+          "position": "vasen laitahyökkääjä",
+          "pos": "VH",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 75% chance of playing",
+          "since": "2026-12-13",
+          "returns": "Doubtful",
+          "chance": 75,
+          "importance": 6,
+          "key": [
+            "joukkueen maalikuninkaita",
+            "joukkueen syöttökuninkaita"
+          ],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -790,14 +800,14 @@
           "firstSeen": null
         },
         {
-          "player": "De Ligt",
+          "player": "Matthijs de Ligt",
           "full": "Matthijs de Ligt",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "keskipuolustaja",
+          "pos": "KP",
           "kind": "doubtful",
           "reason": "Unspecified injury - 75% chance of playing",
           "since": "2026-12-13",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 2,
           "key": [],
@@ -806,9 +816,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": null
         },
         {

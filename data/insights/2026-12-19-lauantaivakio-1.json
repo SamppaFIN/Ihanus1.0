@@ -1,14 +1,19 @@
 {
   "couponId": "2026-12-19-lauantaivakio-1",
-  "fetchedAt": "2026-12-18T16:32:21.786Z",
+  "fetchedAt": "2026-12-18T20:47:08.844Z",
   "updated": {
-    "tables": "2026-12-18T10:32:01.616Z",
-    "absences": "2026-12-18T16:32:21.786Z"
+    "tables": "2026-12-18T20:47:08.844Z",
+    "absences": "2026-12-18T20:47:08.844Z"
   },
   "sources": [
     {
       "label": "BetExplorer — Valioliiga (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/england/premier-league/results/",
+      "part": "tables"
+    },
+    {
+      "label": "BetExplorer — Championship (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/england/championship/results/",
       "part": "tables"
     },
     {
@@ -53,15 +58,10 @@
     }
   ],
   "notes": [
-    "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/standings/?table=table&table_sub=home&ts=40zsPsC5&dcheck=0&as-ajax=1&l=en)",
-    "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-18 10:32 UTC)",
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [
-      "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/standings/?table=table&table_sub=home&ts=40zsPsC5&dcheck=0&as-ajax=1&l=en)",
-      "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-18 10:32 UTC)"
-    ],
+    "tables": [],
     "absences": [
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
     ]
@@ -713,7 +713,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": "Heel injury",
@@ -1006,10 +1006,10 @@
           "firstSeen": null
         },
         {
-          "player": "Tosin",
+          "player": "Tosin Adarabioyo",
           "full": "Tosin Adarabioyo",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "keskipuolustaja",
+          "pos": "KP",
           "kind": "injury",
           "reason": "Calf injury - Unknown return date",
           "since": "2026-12-14",
@@ -1022,11 +1022,17 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
             }
           ],
           "ret": {
+            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -8220,11 +8226,16 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9841/overview/wrexham"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/callum-ohare/profil/spieler/371262"
             }
           ],
           "ret": {
             "FotMob": "Mid February 2027"
           },
+          "injury": "Ankle surgery",
           "firstSeen": null
         },
         {

@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-20-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-18T10:34:13.210Z",
+  "fetchedAt": "2026-12-18T20:49:50.500Z",
   "updated": {
-    "tables": "2026-12-18T10:34:13.210Z",
-    "absences": "2026-12-18T10:34:13.210Z"
+    "tables": "2026-12-18T20:49:50.500Z",
+    "absences": "2026-12-18T20:49:50.500Z"
   },
   "sources": [
     {
@@ -665,6 +665,28 @@
           },
           "injury": "Hip injury",
           "firstSeen": null
+        },
+        {
+          "player": "Struijk",
+          "full": "Pascal Struijk",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 75% chance of playing",
+          "since": "2026-12-18",
+          "returns": null,
+          "chance": 75,
+          "importance": 3,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-18T20:49:50.500Z"
         },
         {
           "player": "Malick Junior Yalcouyé",
@@ -1554,26 +1576,34 @@
           "firstSeen": null
         },
         {
-          "player": "Igor Jesus",
-          "full": "Igor Jesus Maciel da Cruz",
+          "player": "Chris Wood",
+          "full": "Chris Wood",
           "position": "hyökkääjä",
-          "pos": "H",
-          "kind": "doubtful",
-          "reason": "Illness - 75% chance of playing",
-          "since": "2026-12-11",
-          "returns": null,
-          "chance": 75,
-          "importance": 4,
+          "pos": "K",
+          "kind": "injury",
+          "reason": "Hamstring injury - Expected back 5 Jan",
+          "since": "2026-12-18",
+          "returns": "Expected back 5 Jan",
+          "chance": 0,
+          "importance": 2,
           "key": [],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
             }
           ],
-          "ret": {},
-          "firstSeen": null
+          "ret": {
+            "FotMob": "Early January 2027",
+            "FPL": "Expected back 5 Jan"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-18T20:49:50.500Z"
         },
         {
           "player": "Nicolás Domínguez",
@@ -1647,6 +1677,35 @@
         }
       ],
       "awayAbsences": [
+        {
+          "player": "Hayden Hackney",
+          "full": "Hayden Hackney",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Knock - 75% chance of playing",
+          "since": "2026-12-18",
+          "returns": "Doubtful",
+          "chance": 75,
+          "importance": 4,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8668/overview/everton"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-18T20:49:50.500Z"
+        },
         {
           "player": "Christian Nørgaard",
           "full": "Christian Nørgaard",
@@ -2238,7 +2297,7 @@
           "kind": "doubtful",
           "reason": "Calf injury - 75% chance of playing",
           "since": "2026-12-10",
-          "returns": "A few days",
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 9,
           "key": [],
@@ -2254,7 +2313,7 @@
             }
           ],
           "ret": {
-            "FotMob": "A few days"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
@@ -2264,11 +2323,11 @@
           "full": "Enzo Le Fée",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "injury",
-          "reason": "Knee injury - Unknown return date",
+          "kind": "doubtful",
+          "reason": "Knee injury - 50% chance of playing",
           "since": "2026-11-29",
-          "returns": "Unknown return date",
-          "chance": 0,
+          "returns": "Mid December 2026",
+          "chance": 50,
           "importance": 8,
           "key": [
             "joukkueen maalikuninkaita",
@@ -2287,8 +2346,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
-            "FPL": "Unknown return date"
+            "FotMob": "Mid December 2026"
           },
           "injury": null,
           "firstSeen": null
@@ -2361,7 +2419,7 @@
           "kind": "doubtful",
           "reason": "Hamstring injury - 75% chance of playing",
           "since": "2026-12-13",
-          "returns": "About a week",
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 5,
           "key": [
@@ -2379,7 +2437,7 @@
             }
           ],
           "ret": {
-            "FotMob": "About a week"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
@@ -2593,10 +2651,10 @@
           "position": "vasen laitapuolustaja",
           "pos": "VP",
           "kind": "doubtful",
-          "reason": "Knee injury - 75% chance of playing",
+          "reason": "Knee injury - 25% chance of playing",
           "since": "2026-12-03",
           "returns": "Doubtful",
-          "chance": 75,
+          "chance": 25,
           "importance": 8,
           "key": [],
           "source": "FPL",
@@ -2615,6 +2673,36 @@
           },
           "injury": null,
           "firstSeen": null
+        },
+        {
+          "player": "Quinten Timber",
+          "full": "Quinten Timber",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Ankle injury - Expected back 2 Jan",
+          "since": "2026-12-18",
+          "returns": "Expected back 2 Jan",
+          "chance": 0,
+          "importance": 4,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
+            }
+          ],
+          "ret": {
+            "FotMob": "Early January 2027",
+            "FPL": "Expected back 2 Jan"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-18T20:49:50.500Z"
         },
         {
           "player": "Chadi Riad",
@@ -2652,14 +2740,73 @@
           "firstSeen": null
         },
         {
+          "player": "Cheick Oumar Doucouré",
+          "full": "Cheick Doucouré",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 75% chance of playing",
+          "since": "2026-12-18",
+          "returns": "Early January 2027",
+          "chance": 75,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
+            }
+          ],
+          "ret": {
+            "FotMob": "Early January 2027"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-18T20:49:50.500Z"
+        },
+        {
+          "player": "Honest Ahanor",
+          "full": "Honest Ahanor",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Hamstring injury - Expected back 6 Jan",
+          "since": "2026-12-18",
+          "returns": "Expected back 6 Jan",
+          "chance": 0,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
+            }
+          ],
+          "ret": {
+            "FotMob": "Early January 2027",
+            "FPL": "Expected back 6 Jan"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-18T20:49:50.500Z"
+        },
+        {
           "player": "Ismaïla Sarr",
           "full": "Ismaïla Sarr",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Groin injury - Expected back 13 Dec",
+          "reason": "Groin injury - Unknown return date",
           "since": "2026-10-27",
-          "returns": "Expected back 13 Dec",
+          "returns": "Unknown return date",
           "chance": 0,
           "importance": 1,
           "key": [],
@@ -2676,7 +2823,7 @@
           ],
           "ret": {
             "FotMob": "Late December 2026",
-            "FPL": "Expected back 13 Dec"
+            "FPL": "Unknown return date"
           },
           "injury": null,
           "firstSeen": null
@@ -4503,7 +4650,7 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 15,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 11,
             "ownPos": 2,
@@ -4603,7 +4750,7 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 15,
+            "oppPos": 16,
             "oppVenue": "V",
             "oppVenuePos": 11,
             "ownPos": 2,
@@ -4667,7 +4814,7 @@
             "gf": 4,
             "ga": 3,
             "res": "V",
-            "oppPos": 15,
+            "oppPos": 12,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "ownPos": 1,
@@ -4816,7 +4963,7 @@
             "gf": 1,
             "ga": 2,
             "res": "H",
-            "oppPos": 14,
+            "oppPos": 15,
             "oppVenue": "V",
             "oppVenuePos": 15,
             "ownPos": 4,
@@ -4948,7 +5095,7 @@
             "gf": 1,
             "ga": 2,
             "res": "H",
-            "oppPos": 14,
+            "oppPos": 15,
             "oppVenue": "V",
             "oppVenuePos": 15,
             "ownPos": 4,
@@ -5039,7 +5186,7 @@
         "pts": 19,
         "venue": {
           "kind": "home",
-          "pos": 10,
+          "pos": 11,
           "played": 8,
           "w": 2,
           "d": 2,
@@ -5060,7 +5207,7 @@
             "pts": 19
           },
           "home": {
-            "pos": 10,
+            "pos": 11,
             "played": 8,
             "w": 2,
             "d": 2,
@@ -5156,7 +5303,7 @@
             "gf": 2,
             "ga": 2,
             "res": "T",
-            "oppPos": 14,
+            "oppPos": 15,
             "oppVenue": "V",
             "oppVenuePos": 13,
             "ownPos": 8,
@@ -5172,7 +5319,7 @@
             "gf": 3,
             "ga": 2,
             "res": "V",
-            "oppPos": 14,
+            "oppPos": 15,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "ownPos": 10,
@@ -5239,7 +5386,7 @@
             "oppPos": 3,
             "oppVenue": "V",
             "oppVenuePos": 5,
-            "ownPos": 13,
+            "ownPos": 14,
             "oppVenueGf": 9,
             "oppVenueGa": 5,
             "cls": "draw_stronger",
@@ -5421,7 +5568,7 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 16,
+            "oppPos": 15,
             "oppVenue": "K",
             "oppVenuePos": 14,
             "ownPos": 11,
