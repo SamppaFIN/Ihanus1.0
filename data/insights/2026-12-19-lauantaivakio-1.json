@@ -1,19 +1,14 @@
 {
   "couponId": "2026-12-19-lauantaivakio-1",
-  "fetchedAt": "2026-12-18T10:32:01.616Z",
+  "fetchedAt": "2026-12-18T16:32:21.786Z",
   "updated": {
     "tables": "2026-12-18T10:32:01.616Z",
-    "absences": "2026-12-18T10:32:01.616Z"
+    "absences": "2026-12-18T16:32:21.786Z"
   },
   "sources": [
     {
       "label": "BetExplorer — Valioliiga (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/england/premier-league/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — Championship (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/championship/results/",
       "part": "tables"
     },
     {
@@ -58,10 +53,15 @@
     }
   ],
   "notes": [
+    "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/standings/?table=table&table_sub=home&ts=40zsPsC5&dcheck=0&as-ajax=1&l=en)",
+    "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-18 10:32 UTC)",
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [],
+    "tables": [
+      "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/standings/?table=table&table_sub=home&ts=40zsPsC5&dcheck=0&as-ajax=1&l=en)",
+      "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-18 10:32 UTC)"
+    ],
     "absences": [
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
     ]
@@ -656,10 +656,10 @@
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "doubtful",
-          "reason": "Knee injury - 50% chance of playing",
+          "reason": "Knee injury - 25% chance of playing",
           "since": "2026-12-10",
           "returns": "Doubtful",
-          "chance": 50,
+          "chance": 25,
           "importance": 9,
           "key": [
             "joukkueen parhaita arvosanalla"
@@ -885,48 +885,22 @@
       ],
       "awayAbsences": [
         {
-          "player": "Van Hecke",
-          "full": "Jan Paul van Hecke",
-          "position": "puolustaja",
-          "pos": "P",
-          "kind": "doubtful",
-          "reason": "Illness - 75% chance of playing",
-          "since": "2026-12-14",
-          "returns": null,
-          "chance": 75,
-          "importance": 9,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {},
-          "firstSeen": null
-        },
-        {
           "player": "Sandro Tonali",
           "full": "Sandro Tonali",
-          "position": "keskikenttäpelaaja",
+          "position": "puolustava keskikenttä",
           "pos": "KK",
           "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
-          "since": "2026-12-14",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
           "returns": "Doubtful",
-          "chance": 75,
+          "chance": null,
           "importance": 8,
           "key": [
             "joukkueen syöttökuninkaita",
             "joukkueen parhaita arvosanalla"
           ],
-          "source": "FPL",
+          "source": "FotMob",
           "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
@@ -935,7 +909,6 @@
           "ret": {
             "FotMob": "Doubtful"
           },
-          "injury": null,
           "firstSeen": null
         },
         {
@@ -972,6 +945,30 @@
           },
           "injury": "Calf injury",
           "firstSeen": null
+        },
+        {
+          "player": "Williams-Barnett",
+          "full": "Luca Williams-Barnett",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Fatigue - Expected back 26 Dec",
+          "since": "2026-12-18",
+          "returns": "Expected back 26 Dec",
+          "chance": 0,
+          "importance": 3,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {
+            "FPL": "Expected back 26 Dec"
+          },
+          "firstSeen": "2026-12-18T16:32:21.786Z"
         },
         {
           "player": "Mykhaylo Mudryk",
@@ -1013,11 +1010,11 @@
           "full": "Tosin Adarabioyo",
           "position": "puolustaja",
           "pos": "P",
-          "kind": "doubtful",
-          "reason": "Calf injury - 75% chance of playing",
+          "kind": "injury",
+          "reason": "Calf injury - Unknown return date",
           "since": "2026-12-14",
-          "returns": null,
-          "chance": 75,
+          "returns": "Unknown return date",
+          "chance": 0,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -1027,7 +1024,9 @@
               "url": "https://fantasy.premierleague.com/statistics"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FPL": "Unknown return date"
+          },
           "firstSeen": null
         },
         {
@@ -1690,11 +1689,11 @@
           "full": "Mateo Kovačić",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
+          "kind": "injury",
+          "reason": "Unspecified injury - Unknown return date",
           "since": "2026-12-05",
-          "returns": "About a week",
-          "chance": 75,
+          "returns": "Unknown return date",
+          "chance": 0,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -1709,7 +1708,8 @@
             }
           ],
           "ret": {
-            "FotMob": "About a week"
+            "FotMob": "Late December 2026",
+            "FPL": "Unknown return date"
           },
           "injury": null,
           "firstSeen": null
