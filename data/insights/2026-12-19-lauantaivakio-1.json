@@ -1,21 +1,11 @@
 {
   "couponId": "2026-12-19-lauantaivakio-1",
-  "fetchedAt": "2026-12-19T00:25:59.123Z",
+  "fetchedAt": "2026-12-19T09:59:04.464Z",
   "updated": {
     "tables": "2026-12-18T20:47:08.844Z",
-    "absences": "2026-12-19T00:25:59.123Z"
+    "absences": "2026-12-19T09:59:04.464Z"
   },
   "sources": [
-    {
-      "label": "BetExplorer — Valioliiga (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/premier-league/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — Championship (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/championship/results/",
-      "part": "tables"
-    },
     {
       "label": "BetExplorer — League One (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/england/league-one/results/",
@@ -58,10 +48,19 @@
     }
   ],
   "notes": [
+    "Valioliiga: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/premier-league/)",
+    "Valioliiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-18 20:47 UTC)",
+    "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/)",
+    "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-18 20:47 UTC)",
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [],
+    "tables": [
+      "Valioliiga: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/premier-league/)",
+      "Valioliiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-18 20:47 UTC)",
+      "Championship: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/championship/)",
+      "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-18 20:47 UTC)"
+    ],
     "absences": [
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
     ]
@@ -912,6 +911,36 @@
           "firstSeen": null
         },
         {
+          "player": "Lucá Williams-Barnett",
+          "full": "Luca Williams-Barnett",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Fatigue - Expected back 26 Dec",
+          "since": "2026-12-18",
+          "returns": "Expected back 26 Dec",
+          "chance": 0,
+          "importance": 3,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
+            }
+          ],
+          "ret": {
+            "FotMob": "Late December 2026",
+            "FPL": "Expected back 26 Dec"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-18T16:32:21.786Z"
+        },
+        {
           "player": "Sávio",
           "full": "Sávio Moreira de Oliveira",
           "position": "oikea laitahyökkääjä",
@@ -947,30 +976,6 @@
           "firstSeen": null
         },
         {
-          "player": "Williams-Barnett",
-          "full": "Luca Williams-Barnett",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "injury",
-          "reason": "Fatigue - Expected back 26 Dec",
-          "since": "2026-12-18",
-          "returns": "Expected back 26 Dec",
-          "chance": 0,
-          "importance": 3,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {
-            "FPL": "Expected back 26 Dec"
-          },
-          "firstSeen": "2026-12-18T16:32:21.786Z"
-        },
-        {
           "player": "Mykhaylo Mudryk",
           "full": "Mykhailo Mudryk",
           "position": "vasen laitahyökkääjä",
@@ -999,7 +1004,7 @@
           ],
           "ret": {
             "Transfermarkt": "2026-12-26",
-            "FotMob": "Doubtful",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": "Ankle injury",
@@ -1029,7 +1034,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -1723,34 +1728,44 @@
       ],
       "awayAbsences": [
         {
-          "player": "McBurnie",
+          "player": "Oli McBurnie",
           "full": "Oli McBurnie",
           "position": "hyökkääjä",
-          "pos": "H",
+          "pos": "K",
           "kind": "injury",
           "reason": "Thigh injury - Unknown return date",
           "since": "2026-12-14",
           "returns": "Unknown return date",
           "chance": 0,
           "importance": 9,
-          "key": [],
+          "key": [
+            "joukkueen maalikuninkaita",
+            "joukkueen syöttökuninkaita",
+            "joukkueen parhaita arvosanalla"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
             }
           ],
           "ret": {
+            "FotMob": "Mid January 2027",
             "FPL": "Unknown return date"
           },
+          "injury": null,
           "firstSeen": null
         },
         {
-          "player": "Giles",
+          "player": "Ryan Giles",
           "full": "Ryan Giles",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "vasen laitapuolustaja",
+          "pos": "VP",
           "kind": "injury",
           "reason": "Calf injury - Expected back 26 Dec",
           "since": "2026-12-17",
@@ -1763,11 +1778,17 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
             }
           ],
           "ret": {
+            "FotMob": "Late December 2026",
             "FPL": "Expected back 26 Dec"
           },
+          "injury": null,
           "firstSeen": "2026-12-18T10:32:01.616Z"
         },
         {
@@ -3649,7 +3670,7 @@
           "kind": "doubtful",
           "reason": "Muscular injury - 75% chance of playing",
           "since": "2026-12-06",
-          "returns": "Late December 2026",
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 2,
           "key": [],
@@ -3665,7 +3686,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
@@ -3713,7 +3734,7 @@
           "kind": "doubtful",
           "reason": "Hip injury - 75% chance of playing",
           "since": "2026-11-20",
-          "returns": "Mid December 2026",
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 1,
           "key": [],
@@ -3729,7 +3750,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
@@ -5263,10 +5284,10 @@
           "full": "Alfie Jones",
           "position": "keskipuolustaja",
           "pos": "KP",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Early January 2027",
           "since": null,
-          "returns": "Doubtful",
+          "returns": "Early January 2027",
           "chance": null,
           "importance": null,
           "key": [],
@@ -5282,10 +5303,34 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "Early January 2027"
           },
           "injury": "Calf injury",
           "firstSeen": null
+        },
+        {
+          "player": "Connor Barron",
+          "full": "Connor Barron",
+          "position": "puolustava keskikenttä",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: About 1-2 weeks",
+          "since": null,
+          "returns": "About 1-2 weeks",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8549/overview/middlesbrough"
+            }
+          ],
+          "ret": {
+            "FotMob": "About 1-2 weeks"
+          },
+          "firstSeen": "2026-12-19T09:59:04.464Z"
         },
         {
           "player": "Myles Peart-Harris",
@@ -5469,10 +5514,10 @@
           "full": "Daniel Bielica",
           "position": "maalivahti",
           "pos": "MV",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: About 1-2 weeks",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
           "since": null,
-          "returns": "About 1-2 weeks",
+          "returns": "Doubtful",
           "chance": null,
           "importance": null,
           "key": [],
@@ -5484,7 +5529,7 @@
             }
           ],
           "ret": {
-            "FotMob": "About 1-2 weeks"
+            "FotMob": "Doubtful"
           },
           "firstSeen": null
         },
@@ -8221,17 +8266,35 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9841/overview/wrexham"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/callum-ohare/profil/spieler/371262"
             }
           ],
           "ret": {
             "FotMob": "Mid February 2027"
           },
-          "injury": "Ankle surgery",
           "firstSeen": null
+        },
+        {
+          "player": "Callum O&#039;Hare",
+          "full": "Callum O&#039;Hare",
+          "position": "hyökkäävä keskikenttä",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Ankle surgery",
+          "since": null,
+          "returns": null,
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "Transfermarkt",
+          "sources": [
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/callum-ohare/profil/spieler/371262"
+            }
+          ],
+          "injury": "Ankle surgery",
+          "ret": {},
+          "firstSeen": "2026-12-19T09:59:04.464Z"
         },
         {
           "player": "Josh Windass",
@@ -9658,7 +9721,7 @@
       },
       "away": {
         "name": "MK Dons",
-        "pos": 8,
+        "pos": 9,
         "played": 19,
         "w": 6,
         "d": 10,
@@ -9679,7 +9742,7 @@
         },
         "season": {
           "all": {
-            "pos": 8,
+            "pos": 9,
             "played": 19,
             "w": 6,
             "d": 10,
@@ -10020,7 +10083,7 @@
         "pts": 20,
         "venue": {
           "kind": "home",
-          "pos": 10,
+          "pos": 11,
           "played": 8,
           "w": 4,
           "d": 3,
@@ -10041,7 +10104,7 @@
             "pts": 20
           },
           "home": {
-            "pos": 10,
+            "pos": 11,
             "played": 8,
             "w": 4,
             "d": 3,
@@ -10556,7 +10619,7 @@
       "leagueLabel": "League One",
       "home": {
         "name": "Reading",
-        "pos": 7,
+        "pos": 8,
         "played": 19,
         "w": 8,
         "d": 4,
@@ -10566,7 +10629,7 @@
         "pts": 28,
         "venue": {
           "kind": "home",
-          "pos": 6,
+          "pos": 7,
           "played": 9,
           "w": 5,
           "d": 1,
@@ -10577,7 +10640,7 @@
         },
         "season": {
           "all": {
-            "pos": 7,
+            "pos": 8,
             "played": 19,
             "w": 8,
             "d": 4,
@@ -10587,7 +10650,7 @@
             "pts": 28
           },
           "home": {
-            "pos": 6,
+            "pos": 7,
             "played": 9,
             "w": 5,
             "d": 1,
@@ -10853,7 +10916,7 @@
       },
       "away": {
         "name": "Leicester",
-        "pos": 6,
+        "pos": 7,
         "played": 18,
         "w": 8,
         "d": 5,
@@ -10874,7 +10937,7 @@
         },
         "season": {
           "all": {
-            "pos": 6,
+            "pos": 7,
             "played": 18,
             "w": 8,
             "d": 5,
@@ -10884,7 +10947,7 @@
             "pts": 29
           },
           "home": {
-            "pos": 7,
+            "pos": 8,
             "played": 9,
             "w": 5,
             "d": 1,
@@ -11692,7 +11755,7 @@
         },
         {
           "name": "Reading",
-          "pos": 7,
+          "pos": 8,
           "expected": 5,
           "surprises": 4,
           "drawsWeaker": 0,
@@ -11712,7 +11775,7 @@
         },
         {
           "name": "MK Dons",
-          "pos": 8,
+          "pos": 9,
           "expected": 3,
           "surprises": 3,
           "drawsWeaker": 3,
@@ -11722,7 +11785,7 @@
         },
         {
           "name": "Leicester",
-          "pos": 6,
+          "pos": 7,
           "expected": 3,
           "surprises": 5,
           "drawsWeaker": 2,
@@ -11734,7 +11797,7 @@
       "volatile": [
         {
           "name": "Leicester",
-          "pos": 6,
+          "pos": 7,
           "expected": 3,
           "surprises": 5,
           "drawsWeaker": 2,
@@ -11744,7 +11807,7 @@
         },
         {
           "name": "Reading",
-          "pos": 7,
+          "pos": 8,
           "expected": 5,
           "surprises": 4,
           "drawsWeaker": 0,
@@ -11754,7 +11817,7 @@
         },
         {
           "name": "MK Dons",
-          "pos": 8,
+          "pos": 9,
           "expected": 3,
           "surprises": 3,
           "drawsWeaker": 3,

@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-20-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-18T20:49:50.500Z",
+  "fetchedAt": "2026-12-19T10:03:06.174Z",
   "updated": {
-    "tables": "2026-12-18T20:49:50.500Z",
-    "absences": "2026-12-18T20:49:50.500Z"
+    "tables": "2026-12-19T10:03:06.174Z",
+    "absences": "2026-12-19T10:03:06.174Z"
   },
   "sources": [
     {
@@ -660,21 +660,21 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": "Hip injury",
           "firstSeen": null
         },
         {
-          "player": "Struijk",
+          "player": "Pascal Struijk",
           "full": "Pascal Struijk",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "keskipuolustaja",
+          "pos": "KP",
           "kind": "doubtful",
           "reason": "Unspecified injury - 75% chance of playing",
           "since": "2026-12-18",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 3,
           "key": [],
@@ -683,9 +683,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10204/overview/brighton-hove-albion"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": "2026-12-18T20:49:50.500Z"
         },
         {
@@ -2550,14 +2557,14 @@
           "firstSeen": null
         },
         {
-          "player": "Omar Alderete",
+          "player": "Alderete",
           "full": "Omar Alderete",
-          "position": "keskipuolustaja",
-          "pos": "KP",
+          "position": "puolustaja",
+          "pos": "P",
           "kind": "doubtful",
           "reason": "Illness - 75% chance of playing",
           "since": "2026-11-30",
-          "returns": "A few days",
+          "returns": null,
           "chance": 75,
           "importance": 2,
           "key": [],
@@ -2566,16 +2573,9 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
             }
           ],
-          "ret": {
-            "FotMob": "A few days"
-          },
-          "injury": null,
+          "ret": {},
           "firstSeen": null
         },
         {
@@ -4650,7 +4650,7 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 16,
+            "oppPos": 15,
             "oppVenue": "V",
             "oppVenuePos": 11,
             "ownPos": 2,
@@ -4750,7 +4750,7 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 16,
+            "oppPos": 15,
             "oppVenue": "V",
             "oppVenuePos": 11,
             "ownPos": 2,
@@ -4814,7 +4814,7 @@
             "gf": 4,
             "ga": 3,
             "res": "V",
-            "oppPos": 12,
+            "oppPos": 15,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "ownPos": 1,
@@ -4963,7 +4963,7 @@
             "gf": 1,
             "ga": 2,
             "res": "H",
-            "oppPos": 15,
+            "oppPos": 14,
             "oppVenue": "V",
             "oppVenuePos": 15,
             "ownPos": 4,
@@ -5095,7 +5095,7 @@
             "gf": 1,
             "ga": 2,
             "res": "H",
-            "oppPos": 15,
+            "oppPos": 14,
             "oppVenue": "V",
             "oppVenuePos": 15,
             "ownPos": 4,
@@ -5303,7 +5303,7 @@
             "gf": 2,
             "ga": 2,
             "res": "T",
-            "oppPos": 15,
+            "oppPos": 14,
             "oppVenue": "V",
             "oppVenuePos": 13,
             "ownPos": 8,
@@ -5319,7 +5319,7 @@
             "gf": 3,
             "ga": 2,
             "res": "V",
-            "oppPos": 15,
+            "oppPos": 14,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "ownPos": 10,
@@ -5386,7 +5386,7 @@
             "oppPos": 3,
             "oppVenue": "V",
             "oppVenuePos": 5,
-            "ownPos": 14,
+            "ownPos": 13,
             "oppVenueGf": 9,
             "oppVenueGa": 5,
             "cls": "draw_stronger",
@@ -5568,7 +5568,7 @@
             "gf": 1,
             "ga": 1,
             "res": "T",
-            "oppPos": 15,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 14,
             "ownPos": 11,
