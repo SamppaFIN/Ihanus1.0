@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-20-sunnuntaivakio-3",
-  "fetchedAt": "2026-12-19T15:28:37.106Z",
+  "fetchedAt": "2026-12-19T19:17:10.600Z",
   "updated": {
     "tables": "2026-12-19T15:28:37.106Z",
-    "absences": "2026-12-19T15:28:37.106Z"
+    "absences": "2026-12-19T19:17:10.600Z"
   },
   "sources": [
     {
@@ -638,14 +638,14 @@
           "firstSeen": null
         },
         {
-          "player": "Zubimendi",
+          "player": "Martín Zubimendi",
           "full": "Martín Zubimendi Ibáñez",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "doubtful",
           "reason": "Hamstring injury - 75% chance of playing",
           "since": "2026-11-16",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 1,
           "key": [],
@@ -654,9 +654,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9825/overview/arsenal"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": null
         }
       ],
