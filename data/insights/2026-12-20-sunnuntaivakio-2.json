@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-20-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-19T19:16:56.436Z",
+  "fetchedAt": "2026-12-19T22:30:44.018Z",
   "updated": {
     "tables": "2026-12-19T15:27:13.410Z",
-    "absences": "2026-12-19T19:16:56.436Z"
+    "absences": "2026-12-19T22:30:44.018Z"
   },
   "sources": [
     {
@@ -14,11 +14,6 @@
     {
       "label": "BetExplorer — italy/serie-a (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/italy/serie-a/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — spain/laliga (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/spain/laliga/results/",
       "part": "tables"
     },
     {
@@ -48,6 +43,8 @@
     }
   ],
   "notes": [
+    "spain/laliga: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/spain/laliga/)",
+    "spain/laliga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-19 15:27 UTC)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "netherlands/eredivisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -55,7 +52,10 @@
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [],
+    "tables": [
+      "spain/laliga: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/spain/laliga/)",
+      "spain/laliga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-19 15:27 UTC)"
+    ],
     "absences": [
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -71,7 +71,7 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Brighton",
-        "pos": 3,
+        "pos": 4,
         "played": 15,
         "w": 8,
         "d": 3,
@@ -81,7 +81,7 @@
         "pts": 27,
         "venue": {
           "kind": "home",
-          "pos": 3,
+          "pos": 4,
           "played": 7,
           "w": 5,
           "d": 1,
@@ -92,7 +92,7 @@
         },
         "season": {
           "all": {
-            "pos": 3,
+            "pos": 4,
             "played": 15,
             "w": 8,
             "d": 3,
@@ -102,7 +102,7 @@
             "pts": 27
           },
           "home": {
-            "pos": 3,
+            "pos": 4,
             "played": 7,
             "w": 5,
             "d": 1,
@@ -928,7 +928,7 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Nottingham",
-        "pos": 14,
+        "pos": 15,
         "played": 15,
         "w": 3,
         "d": 6,
@@ -949,7 +949,7 @@
         },
         "season": {
           "all": {
-            "pos": 14,
+            "pos": 15,
             "played": 15,
             "w": 3,
             "d": 6,
@@ -1256,7 +1256,7 @@
             "pts": 18
           },
           "home": {
-            "pos": 8,
+            "pos": 10,
             "played": 7,
             "w": 3,
             "d": 3,
@@ -2836,7 +2836,7 @@
       "leagueLabel": "italy/serie-a",
       "home": {
         "name": "Venezia",
-        "pos": 19,
+        "pos": 18,
         "played": 15,
         "w": 3,
         "d": 2,
@@ -2846,7 +2846,7 @@
         "pts": 11,
         "venue": {
           "kind": "home",
-          "pos": 12,
+          "pos": 13,
           "played": 8,
           "w": 3,
           "d": 1,
@@ -2857,7 +2857,7 @@
         },
         "season": {
           "all": {
-            "pos": 19,
+            "pos": 18,
             "played": 15,
             "w": 3,
             "d": 2,
@@ -2867,7 +2867,7 @@
             "pts": 11
           },
           "home": {
-            "pos": 12,
+            "pos": 13,
             "played": 8,
             "w": 3,
             "d": 1,
@@ -3478,7 +3478,7 @@
             "pts": 7
           },
           "away": {
-            "pos": 8,
+            "pos": 9,
             "played": 8,
             "w": 2,
             "d": 3,
@@ -3696,7 +3696,7 @@
         "pts": 17,
         "venue": {
           "kind": "away",
-          "pos": 9,
+          "pos": 10,
           "played": 8,
           "w": 3,
           "d": 0,
@@ -3717,7 +3717,7 @@
             "pts": 17
           },
           "home": {
-            "pos": 14,
+            "pos": 15,
             "played": 7,
             "w": 2,
             "d": 2,
@@ -3727,7 +3727,7 @@
             "pts": 8
           },
           "away": {
-            "pos": 9,
+            "pos": 10,
             "played": 8,
             "w": 3,
             "d": 0,
@@ -4600,7 +4600,7 @@
             "pts": 10
           },
           "away": {
-            "pos": 4,
+            "pos": 5,
             "played": 9,
             "w": 5,
             "d": 1,
@@ -4882,7 +4882,7 @@
         "pts": 30,
         "venue": {
           "kind": "away",
-          "pos": 7,
+          "pos": 8,
           "played": 8,
           "w": 4,
           "d": 2,
@@ -4913,7 +4913,7 @@
             "pts": 16
           },
           "away": {
-            "pos": 7,
+            "pos": 8,
             "played": 8,
             "w": 4,
             "d": 2,
@@ -5186,7 +5186,7 @@
         "pts": 19,
         "venue": {
           "kind": "home",
-          "pos": 11,
+          "pos": 12,
           "played": 8,
           "w": 2,
           "d": 2,
@@ -5207,7 +5207,7 @@
             "pts": 19
           },
           "home": {
-            "pos": 11,
+            "pos": 12,
             "played": 8,
             "w": 2,
             "d": 2,
@@ -5441,7 +5441,7 @@
       },
       "away": {
         "name": "Groningen",
-        "pos": 9,
+        "pos": 8,
         "played": 16,
         "w": 5,
         "d": 5,
@@ -5451,7 +5451,7 @@
         "pts": 20,
         "venue": {
           "kind": "away",
-          "pos": 13,
+          "pos": 14,
           "played": 7,
           "w": 2,
           "d": 3,
@@ -5462,7 +5462,7 @@
         },
         "season": {
           "all": {
-            "pos": 9,
+            "pos": 8,
             "played": 16,
             "w": 5,
             "d": 5,
@@ -5482,7 +5482,7 @@
             "pts": 11
           },
           "away": {
-            "pos": 13,
+            "pos": 14,
             "played": 7,
             "w": 2,
             "d": 3,
@@ -5820,10 +5820,10 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "K",
             "oppVenuePos": 17,
-            "ownPos": 15,
+            "ownPos": 16,
             "oppVenueGf": 3,
             "oppVenueGa": 9,
             "cls": "upset_loss",
@@ -5888,7 +5888,7 @@
             "gf": 2,
             "ga": 1,
             "res": "V",
-            "oppPos": 15,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "ownPos": 13,
@@ -5923,7 +5923,7 @@
             "oppPos": 5,
             "oppVenue": "K",
             "oppVenuePos": 4,
-            "ownPos": 15,
+            "ownPos": 16,
             "oppVenueGf": 8,
             "oppVenueGa": 3,
             "cls": "expected_loss",
@@ -5952,10 +5952,10 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "K",
             "oppVenuePos": 17,
-            "ownPos": 15,
+            "ownPos": 16,
             "oppVenueGf": 3,
             "oppVenueGa": 9,
             "cls": "upset_loss",
@@ -6249,7 +6249,7 @@
             "gf": 0,
             "ga": 4,
             "res": "H",
-            "oppPos": 4,
+            "oppPos": 5,
             "oppVenue": "V",
             "oppVenuePos": 1,
             "ownPos": 13,
@@ -6314,7 +6314,7 @@
         },
         {
           "name": "Nottingham",
-          "pos": 14,
+          "pos": 15,
           "expected": 3,
           "surprises": 3,
           "drawsWeaker": 1,
@@ -6324,7 +6324,7 @@
         },
         {
           "name": "Brighton",
-          "pos": 3,
+          "pos": 4,
           "expected": 4,
           "surprises": 4,
           "drawsWeaker": 2,
@@ -6346,7 +6346,7 @@
       "volatile": [
         {
           "name": "Brighton",
-          "pos": 3,
+          "pos": 4,
           "expected": 4,
           "surprises": 4,
           "drawsWeaker": 2,
@@ -6356,7 +6356,7 @@
         },
         {
           "name": "Nottingham",
-          "pos": 14,
+          "pos": 15,
           "expected": 3,
           "surprises": 3,
           "drawsWeaker": 1,
@@ -6422,7 +6422,7 @@
         },
         {
           "name": "Venezia",
-          "pos": 19,
+          "pos": 18,
           "expected": 5,
           "surprises": 3,
           "drawsWeaker": 0,
@@ -6474,7 +6474,7 @@
         },
         {
           "name": "Venezia",
-          "pos": 19,
+          "pos": 18,
           "expected": 5,
           "surprises": 3,
           "drawsWeaker": 0,
@@ -6568,7 +6568,7 @@
         },
         {
           "name": "Groningen",
-          "pos": 9,
+          "pos": 8,
           "expected": 4,
           "surprises": 3,
           "drawsWeaker": 3,
@@ -6610,7 +6610,7 @@
         },
         {
           "name": "Groningen",
-          "pos": 9,
+          "pos": 8,
           "expected": 4,
           "surprises": 3,
           "drawsWeaker": 3,
