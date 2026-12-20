@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-20-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-19T22:30:44.018Z",
+  "fetchedAt": "2026-12-20T10:03:22.192Z",
   "updated": {
-    "tables": "2026-12-19T15:27:13.410Z",
-    "absences": "2026-12-19T22:30:44.018Z"
+    "tables": "2026-12-20T10:03:22.192Z",
+    "absences": "2026-12-20T10:03:22.192Z"
   },
   "sources": [
     {
@@ -14,6 +14,11 @@
     {
       "label": "BetExplorer — italy/serie-a (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/italy/serie-a/results/",
+      "part": "tables"
+    },
+    {
+      "label": "BetExplorer — spain/laliga (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/spain/laliga/results/",
       "part": "tables"
     },
     {
@@ -43,8 +48,6 @@
     }
   ],
   "notes": [
-    "spain/laliga: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/spain/laliga/)",
-    "spain/laliga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-19 15:27 UTC)",
     "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "netherlands/eredivisie: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -52,10 +55,7 @@
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [
-      "spain/laliga: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/spain/laliga/)",
-      "spain/laliga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-19 15:27 UTC)"
-    ],
+    "tables": [],
     "absences": [
       "italy/serie-a: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -1603,13 +1603,18 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/chris-wood/profil/spieler/108725"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-16",
             "FotMob": "Early January 2027",
             "FPL": "Expected back 5 Jan"
           },
-          "injury": null,
+          "injury": "Thigh problems",
           "firstSeen": "2026-12-18T20:49:50.500Z"
         },
         {
@@ -1640,7 +1645,7 @@
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-01-02",
+            "Transfermarkt": "2026-12-27",
             "FotMob": "Early January 2027",
             "FPL": "Expected back 30 Dec"
           },
@@ -4334,7 +4339,7 @@
             "pts": 5
           },
           "home": {
-            "pos": 19,
+            "pos": 18,
             "played": 8,
             "w": 0,
             "d": 3,
@@ -5820,10 +5825,10 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 17,
-            "ownPos": 16,
+            "ownPos": 15,
             "oppVenueGf": 3,
             "oppVenueGa": 9,
             "cls": "upset_loss",
@@ -5888,7 +5893,7 @@
             "gf": 2,
             "ga": 1,
             "res": "V",
-            "oppPos": 16,
+            "oppPos": 15,
             "oppVenue": "K",
             "oppVenuePos": 15,
             "ownPos": 13,
@@ -5923,7 +5928,7 @@
             "oppPos": 5,
             "oppVenue": "K",
             "oppVenuePos": 4,
-            "ownPos": 16,
+            "ownPos": 15,
             "oppVenueGf": 8,
             "oppVenueGa": 3,
             "cls": "expected_loss",
@@ -5952,10 +5957,10 @@
             "gf": 2,
             "ga": 3,
             "res": "H",
-            "oppPos": 17,
+            "oppPos": 16,
             "oppVenue": "K",
             "oppVenuePos": 17,
-            "ownPos": 16,
+            "ownPos": 15,
             "oppVenueGf": 3,
             "oppVenueGa": 9,
             "cls": "upset_loss",
@@ -6249,7 +6254,7 @@
             "gf": 0,
             "ga": 4,
             "res": "H",
-            "oppPos": 5,
+            "oppPos": 4,
             "oppVenue": "V",
             "oppVenuePos": 1,
             "ownPos": 13,

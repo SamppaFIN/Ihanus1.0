@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-21-futisvakio-5",
-  "fetchedAt": "2026-12-19T22:36:33.815Z",
+  "fetchedAt": "2026-12-20T10:07:13.038Z",
   "updated": {
     "tables": "2026-12-19T15:31:08.995Z",
-    "absences": "2026-12-19T22:36:33.815Z"
+    "absences": "2026-12-20T10:07:13.038Z"
   },
   "sources": [
     {
@@ -44,7 +44,9 @@
   ],
   "notes": [
     "italy/super-cup: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+    "italy/super-cup: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-19 15:31 UTC)",
     "england/efl-trophy: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+    "england/efl-trophy: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-19 15:31 UTC)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "portugal/liga-portugal: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "spain/laliga2: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -55,7 +57,9 @@
   "notesBy": {
     "tables": [
       "italy/super-cup: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
-      "england/efl-trophy: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)"
+      "italy/super-cup: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-19 15:31 UTC)",
+      "england/efl-trophy: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+      "england/efl-trophy: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-19 15:31 UTC)"
     ],
     "absences": [
       "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
@@ -83,7 +87,7 @@
         "pts": 23,
         "venue": {
           "kind": "home",
-          "pos": 4,
+          "pos": 5,
           "played": 8,
           "w": 5,
           "d": 1,
@@ -104,7 +108,7 @@
             "pts": 23
           },
           "home": {
-            "pos": 4,
+            "pos": 5,
             "played": 8,
             "w": 5,
             "d": 1,
@@ -418,7 +422,7 @@
       },
       "away": {
         "name": "Aston Villa",
-        "pos": 10,
+        "pos": 11,
         "played": 15,
         "w": 5,
         "d": 7,
@@ -439,7 +443,7 @@
         },
         "season": {
           "all": {
-            "pos": 10,
+            "pos": 11,
             "played": 15,
             "w": 5,
             "d": 7,
@@ -1003,7 +1007,7 @@
       "leagueLabel": "spain/laliga",
       "home": {
         "name": "Ath Bilbao",
-        "pos": 7,
+        "pos": 8,
         "played": 16,
         "w": 6,
         "d": 6,
@@ -1024,7 +1028,7 @@
         },
         "season": {
           "all": {
-            "pos": 7,
+            "pos": 8,
             "played": 16,
             "w": 6,
             "d": 6,
@@ -1044,7 +1048,7 @@
             "pts": 12
           },
           "away": {
-            "pos": 6,
+            "pos": 8,
             "played": 8,
             "w": 3,
             "d": 3,
@@ -2044,7 +2048,7 @@
       "leagueLabel": "portugal/liga-portugal",
       "home": {
         "name": "Braga",
-        "pos": 6,
+        "pos": 7,
         "played": 14,
         "w": 6,
         "d": 3,
@@ -2065,7 +2069,7 @@
         },
         "season": {
           "all": {
-            "pos": 6,
+            "pos": 7,
             "played": 14,
             "w": 6,
             "d": 3,
@@ -2319,7 +2323,7 @@
         "pts": 21,
         "venue": {
           "kind": "away",
-          "pos": 5,
+          "pos": 6,
           "played": 7,
           "w": 3,
           "d": 2,
@@ -2350,7 +2354,7 @@
             "pts": 10
           },
           "away": {
-            "pos": 5,
+            "pos": 6,
             "played": 7,
             "w": 3,
             "d": 2,
@@ -3133,7 +3137,7 @@
       "leagueLabel": "spain/laliga2",
       "home": {
         "name": "Celta Vigo B",
-        "pos": 19,
+        "pos": 20,
         "played": 18,
         "w": 3,
         "d": 7,
@@ -3154,7 +3158,7 @@
         },
         "season": {
           "all": {
-            "pos": 19,
+            "pos": 20,
             "played": 18,
             "w": 3,
             "d": 7,
@@ -3823,7 +3827,7 @@
         },
         {
           "name": "Aston Villa",
-          "pos": 10,
+          "pos": 11,
           "expected": 1,
           "surprises": 3,
           "drawsWeaker": 5,
@@ -3845,7 +3849,7 @@
         },
         {
           "name": "Aston Villa",
-          "pos": 10,
+          "pos": 11,
           "expected": 1,
           "surprises": 3,
           "drawsWeaker": 5,
@@ -3871,7 +3875,7 @@
         },
         {
           "name": "Ath Bilbao",
-          "pos": 7,
+          "pos": 8,
           "expected": 3,
           "surprises": 3,
           "drawsWeaker": 3,
@@ -3883,7 +3887,7 @@
       "volatile": [
         {
           "name": "Ath Bilbao",
-          "pos": 7,
+          "pos": 8,
           "expected": 3,
           "surprises": 3,
           "drawsWeaker": 3,
@@ -3939,7 +3943,7 @@
         },
         {
           "name": "Braga",
-          "pos": 6,
+          "pos": 7,
           "expected": 6,
           "surprises": 2,
           "drawsWeaker": 1,
@@ -3981,7 +3985,7 @@
         },
         {
           "name": "Braga",
-          "pos": 6,
+          "pos": 7,
           "expected": 6,
           "surprises": 2,
           "drawsWeaker": 1,
@@ -4037,7 +4041,7 @@
       "predictable": [
         {
           "name": "Celta Vigo B",
-          "pos": 19,
+          "pos": 20,
           "expected": 3,
           "surprises": 2,
           "drawsWeaker": 0,
@@ -4069,7 +4073,7 @@
         },
         {
           "name": "Celta Vigo B",
-          "pos": 19,
+          "pos": 20,
           "expected": 3,
           "surprises": 2,
           "drawsWeaker": 0,
