@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-21-futisvakio-5",
-  "fetchedAt": "2026-12-20T19:58:21.052Z",
+  "fetchedAt": "2026-12-20T23:26:51.136Z",
   "updated": {
     "tables": "2026-12-19T15:31:08.995Z",
-    "absences": "2026-12-20T19:58:21.052Z"
+    "absences": "2026-12-20T23:26:51.136Z"
   },
   "sources": [
     {
@@ -888,31 +888,6 @@
           },
           "injury": "unknown injury",
           "firstSeen": null
-        },
-        {
-          "player": "Jamie Gittens",
-          "full": "Jamie Gittens",
-          "position": "vasen laitahyökkääjä",
-          "pos": "VH",
-          "kind": "injury",
-          "reason": "Ankle injury",
-          "since": null,
-          "returns": "2026-12-21",
-          "chance": null,
-          "importance": 1,
-          "key": [],
-          "source": "Transfermarkt",
-          "sources": [
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/jamie-gittens/profil/spieler/670882"
-            }
-          ],
-          "injury": "Ankle injury",
-          "ret": {
-            "Transfermarkt": "2026-12-21"
-          },
-          "firstSeen": null
         }
       ],
       "awayAbsences": [
@@ -1625,22 +1600,6 @@
         },
         "upsets": [
           {
-            "date": "2026-12-12",
-            "venue": "V",
-            "opp": "Maritimo",
-            "gf": 2,
-            "ga": 1,
-            "res": "V",
-            "oppPos": 16,
-            "oppVenue": "K",
-            "oppVenuePos": 16,
-            "ownPos": 17,
-            "oppVenueGf": 5,
-            "oppVenueGa": 11,
-            "cls": "upset_win",
-            "url": "https://www.betexplorer.com/football/portugal/liga-portugal/maritimo-rio-ave/6LMCECfE/"
-          },
-          {
             "date": "2026-10-11",
             "venue": "K",
             "opp": "Nacional",
@@ -1667,13 +1626,13 @@
             "gf": 2,
             "ga": 1,
             "res": "V",
-            "oppPos": 16,
+            "oppPos": 17,
             "oppVenue": "K",
             "oppVenuePos": 16,
-            "ownPos": 17,
+            "ownPos": 16,
             "oppVenueGf": 5,
             "oppVenueGa": 11,
-            "cls": "upset_win",
+            "cls": "expected_win",
             "url": "https://www.betexplorer.com/football/portugal/liga-portugal/maritimo-rio-ave/6LMCECfE/"
           },
           {
@@ -1683,7 +1642,7 @@
             "gf": 2,
             "ga": 2,
             "res": "T",
-            "oppPos": 16,
+            "oppPos": 15,
             "oppVenue": "V",
             "oppVenuePos": 10,
             "ownPos": 17,
@@ -1821,16 +1780,16 @@
             "url": "https://www.betexplorer.com/football/portugal/liga-portugal/santa-clara-rio-ave/2eMMELLO/"
           }
         ],
-        "expected": 5,
-        "surprises": 2,
+        "expected": 6,
+        "surprises": 1,
         "drawsWeaker": 0,
         "drawsStronger": 3,
-        "predictability": 3,
-        "volatility": 2,
+        "predictability": 5,
+        "volatility": 1,
         "seasonChar": {
           "rated": 10,
-          "expected": 5,
-          "surprises": 2,
+          "expected": 6,
+          "surprises": 1,
           "drawsWeaker": 0,
           "drawsStronger": 3
         }
@@ -2027,7 +1986,7 @@
             "gf": 3,
             "ga": 1,
             "res": "V",
-            "oppPos": 9,
+            "oppPos": 8,
             "oppVenue": "V",
             "oppVenuePos": 14,
             "ownPos": 2,
@@ -2235,7 +2194,7 @@
             "gf": 3,
             "ga": 0,
             "res": "V",
-            "oppPos": 12,
+            "oppPos": 11,
             "oppVenue": "V",
             "oppVenuePos": 6,
             "ownPos": 10,
@@ -2318,7 +2277,7 @@
             "oppPos": 17,
             "oppVenue": "V",
             "oppVenuePos": 18,
-            "ownPos": 9,
+            "ownPos": 8,
             "oppVenueGf": 1,
             "oppVenueGa": 4,
             "cls": "expected_win",
@@ -2372,7 +2331,7 @@
             "pts": 21
           },
           "home": {
-            "pos": 8,
+            "pos": 9,
             "played": 7,
             "w": 3,
             "d": 1,
@@ -2467,7 +2426,7 @@
             "oppPos": 6,
             "oppVenue": "K",
             "oppVenuePos": 8,
-            "ownPos": 11,
+            "ownPos": 10,
             "oppVenueGf": 6,
             "oppVenueGa": 5,
             "cls": "upset_win",
@@ -2583,7 +2542,7 @@
             "oppPos": 18,
             "oppVenue": "V",
             "oppVenuePos": 18,
-            "ownPos": 8,
+            "ownPos": 7,
             "oppVenueGf": 1,
             "oppVenueGa": 5,
             "cls": "expected_win",
@@ -2599,7 +2558,7 @@
             "oppPos": 6,
             "oppVenue": "K",
             "oppVenuePos": 8,
-            "ownPos": 11,
+            "ownPos": 10,
             "oppVenueGf": 6,
             "oppVenueGa": 5,
             "cls": "upset_win",
@@ -2628,7 +2587,7 @@
             "gf": 1,
             "ga": 0,
             "res": "V",
-            "oppPos": 7,
+            "oppPos": 6,
             "oppVenue": "K",
             "oppVenuePos": 4,
             "ownPos": 15,
@@ -2643,7 +2602,7 @@
         "drawsWeaker": 0,
         "drawsStronger": 1,
         "predictability": -2.2,
-        "volatility": 8.2,
+        "volatility": 7.7,
         "seasonChar": {
           "rated": 9,
           "expected": 3,
@@ -2739,7 +2698,7 @@
             "oppPos": 5,
             "oppVenue": "V",
             "oppVenuePos": 7,
-            "ownPos": 12,
+            "ownPos": 11,
             "oppVenueGf": 4,
             "oppVenueGa": 4,
             "cls": "upset_win",
@@ -2807,7 +2766,7 @@
             "oppPos": 5,
             "oppVenue": "V",
             "oppVenuePos": 7,
-            "ownPos": 12,
+            "ownPos": 11,
             "oppVenueGf": 4,
             "oppVenueGa": 4,
             "cls": "upset_win",
@@ -2823,7 +2782,7 @@
             "oppPos": 10,
             "oppVenue": "K",
             "oppVenuePos": 9,
-            "ownPos": 12,
+            "ownPos": 11,
             "oppVenueGf": 4,
             "oppVenueGa": 5,
             "cls": "expected_loss",
@@ -2852,7 +2811,7 @@
             "gf": 1,
             "ga": 4,
             "res": "H",
-            "oppPos": 11,
+            "oppPos": 10,
             "oppVenue": "V",
             "oppVenuePos": 14,
             "ownPos": 13,
@@ -3084,7 +3043,7 @@
             "gf": 2,
             "ga": 1,
             "res": "V",
-            "oppPos": 10,
+            "oppPos": 11,
             "oppVenue": "K",
             "oppVenuePos": 11,
             "ownPos": 1,
@@ -3960,6 +3919,16 @@
           "games": 10
         },
         {
+          "name": "Rio Ave",
+          "pos": 15,
+          "expected": 6,
+          "surprises": 1,
+          "drawsWeaker": 0,
+          "predictability": 5,
+          "volatility": 1,
+          "games": 10
+        },
+        {
           "name": "Braga",
           "pos": 7,
           "expected": 6,
@@ -3967,16 +3936,6 @@
           "drawsWeaker": 1,
           "predictability": 3,
           "volatility": 4,
-          "games": 10
-        },
-        {
-          "name": "Rio Ave",
-          "pos": 15,
-          "expected": 5,
-          "surprises": 2,
-          "drawsWeaker": 0,
-          "predictability": 3,
-          "volatility": 2,
           "games": 10
         },
         {
@@ -3996,7 +3955,7 @@
           "surprises": 5,
           "drawsWeaker": 0,
           "predictability": -2.2,
-          "volatility": 8.2,
+          "volatility": 7.7,
           "games": 10
         }
       ],
@@ -4008,7 +3967,7 @@
           "surprises": 5,
           "drawsWeaker": 0,
           "predictability": -2.2,
-          "volatility": 8.2,
+          "volatility": 7.7,
           "games": 10
         },
         {
@@ -4034,11 +3993,11 @@
         {
           "name": "Rio Ave",
           "pos": 15,
-          "expected": 5,
-          "surprises": 2,
+          "expected": 6,
+          "surprises": 1,
           "drawsWeaker": 0,
-          "predictability": 3,
-          "volatility": 2,
+          "predictability": 5,
+          "volatility": 1,
           "games": 10
         },
         {
