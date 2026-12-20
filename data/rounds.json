@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T10:08:45.759Z",
+ "generatedAt": "2026-12-20T15:46:05.722Z",
  "today": "2026-12-20",
  "budgetEur": 40,
  "assumptions": {
@@ -128,7 +128,7 @@
    "date": "2026-12-22",
    "closesAt": "2026-12-22T18:43:00.000Z",
    "status": "open",
-   "turnoverEur": 158,
+   "turnoverEur": 289,
    "turnoverEstimated": false,
    "guaranteeEur": null,
    "bonusPoolEur": null,
@@ -147,39 +147,38 @@
      "home": "Inter",
      "away": "Lazio",
      "crowd": [
-      0.42,
-      0.3,
-      0.28
+      0.4747,
+      0.2929,
+      0.2323
      ],
      "crowdEstimated": false,
      "market": [
-      0.5373839202597461,
-      0.24237676815839068,
-      0.2202393115818632
+      0.5329949238578681,
+      0.24365482233502533,
+      0.22335025380710657
      ],
      "model": null,
      "p": [
-      0.5197243539630995,
-      0.2511477185543052,
-      0.2291279274825954
+      0.5243591837434787,
+      0.2507367817345931,
+      0.22490403452192814
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.2374389380073798,
-      0.837159061847684,
-      0.8183140267235549
+      1.1046117205466162,
+      0.8560491011764871,
+      0.9681620082734745
      ],
      "result": null,
      "explain": {
-      "headline": "Pelaajat aliarvostavat tässä: kotivoitto",
-      "tone": "good",
+      "headline": "Pelaajat ja meidän arvio ovat samaa mieltä",
+      "tone": "neutral",
       "lines": [
-       "Meidän arvio: kotivoitto 52 %, tasapeli 25 %, vierasvoitto 23 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 52 %, tasapeli 25 %, vierasvoitto 22 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Inter - Lazio). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 42 %, tasapeli 30 %, vierasvoitto 28 %.",
-       "Kotivoitto: vain 42 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 52 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Tasapeli: 30 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 25 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 47 %, tasapeli 29 %, vierasvoitto 23 %.",
+       "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -197,7 +196,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (52 %). Pelaajat aliarvostavat: kotivoitto (arvio 52 %, pelaajat 42 %).",
+       "summary": "Todennäköisin: kotivoitto (52 %).",
        "signs": [
         {
          "sign": "1",
@@ -206,32 +205,21 @@
           {
            "text": "todennäköisin",
            "tone": "neutral"
-          },
-          {
-           "text": "pelaajat aliarvostavat",
-           "tone": "good"
           }
          ],
          "pros": [
           "Oma arvio: 52 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 54 %",
-          "Vain 42 % pelaajista veikkaa tätä (oma arvio 52 %), joten voitto jaetaan harvempien kesken"
+          "Kertoimet antavat 53 %"
          ],
          "cons": []
         },
         {
          "sign": "X",
          "label": "Tasapeli",
-         "tags": [
-          {
-           "text": "ylipelattu",
-           "tone": "warn"
-          }
-         ],
+         "tags": [],
          "pros": [],
-         "cons": [
-          "30 % pelaajista veikkaa tätä (oma arvio 25 %), joten voitto jaetaan monen kanssa"
-         ]
+         "cons": [],
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 25 %, pelaajista 29 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -239,7 +227,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 23 %, pelaajista 28 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 22 %, pelaajista 23 % veikkaa tätä"
         }
        ]
       }
@@ -250,38 +238,38 @@
      "home": "SC Braga",
      "away": "Acade.Viseu",
      "crowd": [
-      0.65,
-      0.27,
-      0.08
+      0.72,
+      0.22,
+      0.06
      ],
      "crowdEstimated": false,
      "market": [
-      0.6560280218382482,
-      0.20693501359998434,
-      0.1370369645617674
+      0.661673816621828,
+      0.2050461717443467,
+      0.13328001163382536
      ],
      "model": null,
      "p": [
-      0.6571655175801225,
-      0.21603154893822613,
-      0.1268029334816513
+      0.6730889772813293,
+      0.20814336179790444,
+      0.11876766092076622
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.0110238732001884,
-      0.800116847919356,
-      1.5850366685206414
+      0.9348458017796241,
+      0.9461061899904747,
+      1.9794610153461039
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 66 %, tasapeli 22 %, vierasvoitto 13 %. Todennäköisin tulos on kotivoitto, noin 7 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 67 %, tasapeli 21 %, vierasvoitto 12 %. Todennäköisin tulos on kotivoitto, noin 7 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Braga - Academico Viseu). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 65 %, tasapeli 27 %, vierasvoitto 8 %.",
-       "Vierasvoitto: vain 8 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 13 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 72 %, tasapeli 22 %, vierasvoitto 6 %.",
+       "Vierasvoitto: vain 6 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 12 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -299,7 +287,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (66 %). Pelaajat aliarvostavat: vierasvoitto (arvio 13 %, pelaajat 8 %).",
+       "summary": "Todennäköisin: kotivoitto (67 %). Pelaajat aliarvostavat: vierasvoitto (arvio 12 %, pelaajat 6 %).",
        "signs": [
         {
          "sign": "1",
@@ -311,7 +299,7 @@
           }
          ],
          "pros": [
-          "Oma arvio: 66 % — ottelun todennäköisin lopputulos",
+          "Oma arvio: 67 % — ottelun todennäköisin lopputulos",
           "Kertoimet antavat 66 %"
          ],
          "cons": []
@@ -335,11 +323,11 @@
           }
          ],
          "pros": [
-          "Vain 8 % pelaajista veikkaa tätä (oma arvio 13 %), joten voitto jaetaan harvempien kesken"
+          "Vain 6 % pelaajista veikkaa tätä (oma arvio 12 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
-          "Oma arvio vain 13 %",
-          "Kertoimet antavat vain 14 %"
+          "Oma arvio vain 12 %",
+          "Kertoimet antavat vain 13 %"
          ]
         }
        ]
@@ -351,9 +339,9 @@
      "home": "Sporting CP",
      "away": "Estoril",
      "crowd": [
-      0.87,
-      0.08,
-      0.05
+      0.82,
+      0.09,
+      0.09
      ],
      "crowdEstimated": false,
      "market": [
@@ -363,26 +351,26 @@
      ],
      "model": null,
      "p": [
-      0.8007276327095395,
-      0.1204891769609369,
-      0.07878319032952358
+      0.7918038306839327,
+      0.12235155932943942,
+      0.08584460998662796
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.9203765893213098,
-      1.5061147120117113,
-      1.5756638065904716
+      0.9656144276633326,
+      1.3594617703271048,
+      0.9538289998514219
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: tasapeli",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 80 %, tasapeli 12 %, vierasvoitto 8 %. Todennäköisin tulos on kotivoitto, noin 8 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 79 %, tasapeli 12 %, vierasvoitto 9 %. Todennäköisin tulos on kotivoitto, noin 8 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Sporting CP - Estoril). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 87 %, tasapeli 8 %, vierasvoitto 5 %.",
-       "Tasapeli: vain 8 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 12 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 82 %, tasapeli 9 %, vierasvoitto 9 %.",
+       "Tasapeli: vain 9 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 12 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -400,7 +388,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (80 %). Pelaajat aliarvostavat: tasapeli (arvio 12 %, pelaajat 8 %).",
+       "summary": "Todennäköisin: kotivoitto (79 %). Pelaajat aliarvostavat: tasapeli (arvio 12 %, pelaajat 9 %).",
        "signs": [
         {
          "sign": "1",
@@ -412,7 +400,7 @@
           }
          ],
          "pros": [
-          "Oma arvio: 80 % — ottelun todennäköisin lopputulos",
+          "Oma arvio: 79 % — ottelun todennäköisin lopputulos",
           "Kertoimet antavat 79 %"
          ],
          "cons": []
@@ -427,7 +415,7 @@
           }
          ],
          "pros": [
-          "Vain 8 % pelaajista veikkaa tätä (oma arvio 12 %), joten voitto jaetaan harvempien kesken"
+          "Vain 9 % pelaajista veikkaa tätä (oma arvio 12 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
           "Oma arvio vain 12 %",
@@ -445,7 +433,7 @@
          ],
          "pros": [],
          "cons": [
-          "Oma arvio vain 8 %",
+          "Oma arvio vain 9 %",
           "Kertoimet antavat vain 9 %"
          ]
         }
@@ -458,39 +446,39 @@
      "home": "Notts Count",
      "away": "Blackpoo.FC",
      "crowd": [
-      0.61,
+      0.62,
       0.21,
-      0.18
+      0.17
      ],
      "crowdEstimated": false,
      "market": [
-      0.5025347145690985,
-      0.24201013885827638,
-      0.2554551465726251
+      0.4945831370701836,
+      0.2439943476212906,
+      0.2614225153085256
      ],
      "model": null,
      "p": [
-      0.5190920691135048,
-      0.23770875734734223,
-      0.2431991735391529
+      0.514062471675807,
+      0.23969525254838123,
+      0.2462422757758118
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.8509706051041063,
-      1.1319464635587726,
-      1.3511065196619607
+      0.8291330188319468,
+      1.1414059645161012,
+      1.448483975151834
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 52 %, tasapeli 24 %, vierasvoitto 24 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 51 %, tasapeli 24 %, vierasvoitto 25 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Notts County - Blackpool). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 61 %, tasapeli 21 %, vierasvoitto 18 %.",
-       "Vierasvoitto: vain 18 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 24 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 61 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 52 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 62 %, tasapeli 21 %, vierasvoitto 17 %.",
+       "Vierasvoitto: vain 17 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 25 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 62 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 51 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -508,7 +496,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (52 %). Pelaajat aliarvostavat: vierasvoitto (arvio 24 %, pelaajat 18 %). Ylipelattu: kotivoitto (61 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (51 %). Pelaajat aliarvostavat: vierasvoitto (arvio 25 %, pelaajat 17 %). Ylipelattu: kotivoitto (62 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -524,11 +512,11 @@
           }
          ],
          "pros": [
-          "Oma arvio: 52 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 50 %"
+          "Oma arvio: 51 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 49 %"
          ],
          "cons": [
-          "61 % pelaajista veikkaa tätä (oma arvio 52 %), joten voitto jaetaan monen kanssa"
+          "62 % pelaajista veikkaa tätä (oma arvio 51 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -549,7 +537,7 @@
           }
          ],
          "pros": [
-          "Vain 18 % pelaajista veikkaa tätä (oma arvio 24 %), joten voitto jaetaan harvempien kesken"
+          "Vain 17 % pelaajista veikkaa tätä (oma arvio 25 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -562,39 +550,38 @@
      "home": "Barnet",
      "away": "Leicester",
      "crowd": [
-      0.0891,
-      0.2673,
-      0.6436
+      0.13,
+      0.27,
+      0.6
      ],
      "crowdEstimated": false,
      "market": [
-      0.2534246575342466,
-      0.2534246575342466,
-      0.49315068493150677
+      0.23350162279120087,
+      0.24612333213126572,
+      0.5203750450775333
      ],
      "model": null,
      "p": [
-      0.21986792596817173,
-      0.25925674726621467,
-      0.5208753267656137
+      0.21493065328449423,
+      0.2508100131947532,
+      0.5342593335207526
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      2.4676534901029377,
-      0.9699092677374287,
-      0.8093152995115191
+      1.6533127175730324,
+      0.9289259747953822,
+      0.8904322225345878
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: kotivoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 22 %, tasapeli 26 %, vierasvoitto 52 %. Todennäköisin tulos on vierasvoitto, noin 5 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 21 %, tasapeli 25 %, vierasvoitto 53 %. Todennäköisin tulos on vierasvoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Barnet - Leicester). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 9 %, tasapeli 27 %, vierasvoitto 64 %.",
-       "Kotivoitto: vain 9 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 22 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Vierasvoitto: 64 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 52 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 13 %, tasapeli 27 %, vierasvoitto 60 %.",
+       "Kotivoitto: vain 13 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 21 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -612,7 +599,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (52 %). Pelaajat aliarvostavat: kotivoitto (arvio 22 %, pelaajat 9 %). Ylipelattu: vierasvoitto (64 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: vierasvoitto (53 %). Pelaajat aliarvostavat: kotivoitto (arvio 21 %, pelaajat 13 %).",
        "signs": [
         {
          "sign": "1",
@@ -624,7 +611,7 @@
           }
          ],
          "pros": [
-          "Vain 9 % pelaajista veikkaa tätä (oma arvio 22 %), joten voitto jaetaan harvempien kesken"
+          "Vain 13 % pelaajista veikkaa tätä (oma arvio 21 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         },
@@ -634,7 +621,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 26 %, pelaajista 27 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 25 %, pelaajista 27 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -643,19 +630,13 @@
           {
            "text": "todennäköisin",
            "tone": "neutral"
-          },
-          {
-           "text": "ylipelattu",
-           "tone": "warn"
           }
          ],
          "pros": [
-          "Oma arvio: 52 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 49 %"
+          "Oma arvio: 53 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 52 %"
          ],
-         "cons": [
-          "64 % pelaajista veikkaa tätä (oma arvio 52 %), joten voitto jaetaan monen kanssa"
-         ]
+         "cons": []
         }
        ]
       }
@@ -666,39 +647,38 @@
      "home": "Wycombe",
      "away": "Arsenal U21",
      "crowd": [
-      0.5,
+      0.46,
       0.38,
-      0.12
+      0.16
      ],
      "crowdEstimated": false,
      "market": [
-      0.6317126205512437,
-      0.2100845666498362,
-      0.15820281279892015
+      0.6301011046857403,
+      0.2110038341326382,
+      0.15889506118162147
      ],
      "model": null,
      "p": [
-      0.615271718540935,
-      0.23162338172882044,
-      0.15310489973024446
+      0.6067665395405121,
+      0.23266099341890628,
+      0.1605724670405817
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.23054343708187,
-      0.6095352150758433,
-      1.275874164418704
+      1.319057694653287,
+      0.6122657721550165,
+      1.0035779190036356
      ],
      "result": null,
      "explain": {
-      "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
+      "headline": "Pelaajat aliarvostavat tässä: kotivoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 62 %, tasapeli 23 %, vierasvoitto 15 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 61 %, tasapeli 23 %, vierasvoitto 16 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Wycombe - Arsenal U21). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 50 %, tasapeli 38 %, vierasvoitto 12 %.",
-       "Vierasvoitto: vain 12 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 15 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: vain 50 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 62 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 46 %, tasapeli 38 %, vierasvoitto 16 %.",
+       "Kotivoitto: vain 46 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 61 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tasapeli: 38 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 23 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -717,7 +697,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (62 %). Pelaajat aliarvostavat: kotivoitto (arvio 62 %, pelaajat 50 %) ja vierasvoitto (arvio 15 %, pelaajat 12 %).",
+       "summary": "Todennäköisin: kotivoitto (61 %). Pelaajat aliarvostavat: kotivoitto (arvio 61 %, pelaajat 46 %).",
        "signs": [
         {
          "sign": "1",
@@ -733,9 +713,9 @@
           }
          ],
          "pros": [
-          "Oma arvio: 62 % — ottelun todennäköisin lopputulos",
+          "Oma arvio: 61 % — ottelun todennäköisin lopputulos",
           "Kertoimet antavat 63 %",
-          "Vain 50 % pelaajista veikkaa tätä (oma arvio 62 %), joten voitto jaetaan harvempien kesken"
+          "Vain 46 % pelaajista veikkaa tätä (oma arvio 61 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         },
@@ -757,17 +737,10 @@
         {
          "sign": "2",
          "label": "Vierasvoitto",
-         "tags": [
-          {
-           "text": "pelaajat aliarvostavat",
-           "tone": "good"
-          }
-         ],
-         "pros": [
-          "Vain 12 % pelaajista veikkaa tätä (oma arvio 15 %), joten voitto jaetaan harvempien kesken"
-         ],
+         "tags": [],
+         "pros": [],
          "cons": [
-          "Oma arvio vain 15 %"
+          "Oma arvio vain 16 %"
          ]
         }
        ]
@@ -779,9 +752,9 @@
      "home": "Luton",
      "away": "Cryst.P U21",
      "crowd": [
-      0.81,
+      0.77,
       0.12,
-      0.07
+      0.11
      ],
      "crowdEstimated": false,
      "market": [
@@ -791,25 +764,25 @@
      ],
      "model": null,
      "p": [
-      0.7982795872910019,
-      0.11442003937723699,
-      0.08730037333176116
+      0.792172776884805,
+      0.11441056401406574,
+      0.09341665910112931
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.9855303546802492,
-      0.9535003281436416,
-      1.2471481904537307
+      1.0287958141361104,
+      0.9534213667838812,
+      0.849242355464812
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat ja meidän arvio ovat samaa mieltä",
       "tone": "neutral",
       "lines": [
-       "Meidän arvio: kotivoitto 80 %, tasapeli 11 %, vierasvoitto 9 %. Todennäköisin tulos on kotivoitto, noin 8 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 79 %, tasapeli 11 %, vierasvoitto 9 %. Todennäköisin tulos on kotivoitto, noin 8 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Luton - Crystal Palace U21). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 81 %, tasapeli 12 %, vierasvoitto 7 %.",
+       "Pelaajat veikkaavat: kotivoitto 77 %, tasapeli 12 %, vierasvoitto 11 %.",
        "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -828,7 +801,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (80 %).",
+       "summary": "Todennäköisin: kotivoitto (79 %).",
        "signs": [
         {
          "sign": "1",
@@ -840,7 +813,7 @@
           }
          ],
          "pros": [
-          "Oma arvio: 80 % — ottelun todennäköisin lopputulos",
+          "Oma arvio: 79 % — ottelun todennäköisin lopputulos",
           "Kertoimet antavat 80 %"
          ],
          "cons": []
@@ -884,17 +857,17 @@
      "home": "Taunton T",
      "away": "Frome T",
      "crowd": [
-      0.4158,
-      0.3465,
-      0.2376
+      0.4,
+      0.39,
+      0.21
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.4158,
-      0.3465,
-      0.2376
+      0.4,
+      0.39,
+      0.21
      ],
      "basis": "crowd",
      "pLow": null,
@@ -908,7 +881,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 42 %, tasapeli 35 %, vierasvoitto 24 %.",
+       "Pelaajat veikkaavat: kotivoitto 40 %, tasapeli 39 %, vierasvoitto 21 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -929,15 +902,1290 @@
    "path": [],
    "prizes": null,
    "calibration": null,
-   "oddsFetchedAt": "2026-12-20T10:03:21.897Z",
+   "oddsFetchedAt": "2026-12-20T15:40:57.915Z",
    "freshness": {
-    "crowd": "2026-12-20T10:03:01.513Z",
-    "odds": "2026-12-20T10:03:21.897Z",
-    "tables": null,
+    "crowd": "2026-12-20T15:40:31.562Z",
+    "odds": "2026-12-20T15:40:57.915Z",
+    "tables": "2026-12-20T15:44:47.318Z",
     "absences": null,
     "sheet": null
    },
-   "insights": null
+   "insights": {
+    "couponId": "2026-12-22-futisvakio-6",
+    "fetchedAt": "2026-12-20T15:44:47.318Z",
+    "updated": {
+     "tables": "2026-12-20T15:44:47.318Z",
+     "absences": null
+    },
+    "sources": [
+     {
+      "label": "BetExplorer — portugal/liga-portugal (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/portugal/liga-portugal/results/",
+      "part": "tables"
+     }
+    ],
+    "notes": [
+     "italy/super-cup: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+     "england/efl-trophy: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+     "italy/super-cup: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
+     "portugal/liga-portugal: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
+     "england/efl-trophy: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)"
+    ],
+    "notesBy": {
+     "tables": [
+      "italy/super-cup: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)",
+      "england/efl-trophy: sarjataulukko/tulokset puuttuvat (ts-tunniste puuttuu)"
+     ],
+     "absences": [
+      "italy/super-cup: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
+      "portugal/liga-portugal: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
+      "england/efl-trophy: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)"
+     ]
+    },
+    "matches": [
+     {
+      "n": 1,
+      "league": "italy/super-cup",
+      "leagueLabel": "italy/super-cup",
+      "home": null,
+      "away": null,
+      "homeAbsences": null,
+      "awayAbsences": null
+     },
+     {
+      "n": 2,
+      "league": "portugal/liga-portugal",
+      "leagueLabel": "portugal/liga-portugal",
+      "home": {
+       "name": "Braga",
+       "pos": 7,
+       "played": 14,
+       "w": 6,
+       "d": 3,
+       "l": 5,
+       "gf": 19,
+       "ga": 17,
+       "pts": 21,
+       "venue": {
+        "kind": "home",
+        "pos": 6,
+        "played": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 10,
+        "ga": 7,
+        "pts": 12
+       },
+       "season": {
+        "all": {
+         "pos": 7,
+         "played": 14,
+         "w": 6,
+         "d": 3,
+         "l": 5,
+         "gf": 19,
+         "ga": 17,
+         "pts": 21
+        },
+        "home": {
+         "pos": 6,
+         "played": 6,
+         "w": 4,
+         "d": 0,
+         "l": 2,
+         "gf": 10,
+         "ga": 7,
+         "pts": 12
+        },
+        "away": {
+         "pos": 10,
+         "played": 8,
+         "w": 2,
+         "d": 3,
+         "l": 3,
+         "gf": 9,
+         "ga": 10,
+         "pts": 9
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-12-05",
+         "venue": "K",
+         "opp": "Arouca",
+         "gf": 3,
+         "ga": 2,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "V",
+         "oppVenuePos": 11,
+         "ownPos": 8,
+         "oppVenueGf": 4,
+         "oppVenueGa": 5,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/braga-arouca/2XV6fWoo/"
+        },
+        {
+         "date": "2026-10-25",
+         "venue": "V",
+         "opp": "Nacional",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 17,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 9,
+         "oppVenueGf": 5,
+         "oppVenueGa": 10,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/nacional-braga/vgZn8eFi/"
+        }
+       ],
+       "formPts": 10,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-14",
+         "venue": "V",
+         "opp": "Benfica",
+         "gf": 2,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 2,
+         "oppVenue": "K",
+         "oppVenuePos": 2,
+         "ownPos": 6,
+         "oppVenueGf": 14,
+         "oppVenueGa": 4,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/benfica-braga/GEEb58H0/"
+        },
+        {
+         "date": "2026-12-05",
+         "venue": "K",
+         "opp": "Arouca",
+         "gf": 3,
+         "ga": 2,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "V",
+         "oppVenuePos": 11,
+         "ownPos": 8,
+         "oppVenueGf": 4,
+         "oppVenueGa": 5,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/braga-arouca/2XV6fWoo/"
+        },
+        {
+         "date": "2026-11-30",
+         "venue": "V",
+         "opp": "Casa Pia",
+         "gf": 1,
+         "ga": 1,
+         "res": "T",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 18,
+         "ownPos": 8,
+         "oppVenueGf": 1,
+         "oppVenueGa": 15,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/casa-pia-braga/8WsYhJAt/"
+        },
+        {
+         "date": "2026-11-08",
+         "venue": "V",
+         "opp": "Rio Ave",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 17,
+         "oppVenue": "K",
+         "oppVenuePos": 16,
+         "ownPos": 8,
+         "oppVenueGf": 6,
+         "oppVenueGa": 15,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/rio-ave-braga/8fKrMxtJ/"
+        },
+        {
+         "date": "2026-11-01",
+         "venue": "K",
+         "opp": "Famalicao",
+         "gf": 3,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 11,
+         "oppVenue": "V",
+         "oppVenuePos": 6,
+         "ownPos": 10,
+         "oppVenueGf": 11,
+         "oppVenueGa": 4,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/braga-famalicao/UqJrHjbM/"
+        },
+        {
+         "date": "2026-10-25",
+         "venue": "V",
+         "opp": "Nacional",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 17,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 9,
+         "oppVenueGf": 5,
+         "oppVenueGa": 10,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/nacional-braga/vgZn8eFi/"
+        },
+        {
+         "date": "2026-10-19",
+         "venue": "K",
+         "opp": "Gil Vicente",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 8,
+         "oppVenue": "V",
+         "oppVenuePos": 11,
+         "ownPos": 9,
+         "oppVenueGf": 2,
+         "oppVenueGa": 3,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/braga-gil-vicente/rX6GkgVb/"
+        },
+        {
+         "date": "2026-10-09",
+         "venue": "K",
+         "opp": "Sporting CP",
+         "gf": 1,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 3,
+         "oppVenue": "V",
+         "oppVenuePos": 5,
+         "ownPos": 6,
+         "oppVenueGf": 7,
+         "oppVenueGa": 3,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/braga-sporting-cp/Iqp7aqHD/"
+        },
+        {
+         "date": "2026-09-20",
+         "venue": "V",
+         "opp": "Santa Clara",
+         "gf": 0,
+         "ga": 0,
+         "res": "T",
+         "oppPos": 4,
+         "oppVenue": "K",
+         "oppVenuePos": 3,
+         "ownPos": 7,
+         "oppVenueGf": 7,
+         "oppVenueGa": 2,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/santa-clara-braga/MLnSn6X7/"
+        },
+        {
+         "date": "2026-09-14",
+         "venue": "K",
+         "opp": "Estoril",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 17,
+         "oppVenue": "V",
+         "oppVenuePos": 18,
+         "ownPos": 8,
+         "oppVenueGf": 1,
+         "oppVenueGa": 4,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/braga-estoril/zorKqtLb/"
+        }
+       ],
+       "expected": 6,
+       "surprises": 2,
+       "drawsWeaker": 1,
+       "drawsStronger": 1,
+       "predictability": 3,
+       "volatility": 4,
+       "seasonChar": {
+        "rated": 10,
+        "expected": 6,
+        "surprises": 2,
+        "drawsWeaker": 1,
+        "drawsStronger": 1
+       }
+      },
+      "away": {
+       "name": "Academico Viseu",
+       "pos": 8,
+       "played": 14,
+       "w": 6,
+       "d": 3,
+       "l": 5,
+       "gf": 18,
+       "ga": 19,
+       "pts": 21,
+       "venue": {
+        "kind": "away",
+        "pos": 6,
+        "played": 7,
+        "w": 3,
+        "d": 2,
+        "l": 2,
+        "gf": 10,
+        "ga": 9,
+        "pts": 11
+       },
+       "season": {
+        "all": {
+         "pos": 8,
+         "played": 14,
+         "w": 6,
+         "d": 3,
+         "l": 5,
+         "gf": 18,
+         "ga": 19,
+         "pts": 21
+        },
+        "home": {
+         "pos": 8,
+         "played": 7,
+         "w": 3,
+         "d": 1,
+         "l": 3,
+         "gf": 8,
+         "ga": 10,
+         "pts": 10
+        },
+        "away": {
+         "pos": 6,
+         "played": 7,
+         "w": 3,
+         "d": 2,
+         "l": 2,
+         "gf": 10,
+         "ga": 9,
+         "pts": 11
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-12-06",
+         "venue": "V",
+         "opp": "Famalicao",
+         "gf": 1,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 11,
+         "oppVenue": "K",
+         "oppVenuePos": 13,
+         "ownPos": 8,
+         "oppVenueGf": 4,
+         "oppVenueGa": 7,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/famalicao-academico-viseu/GfM0GD84/"
+        },
+        {
+         "date": "2026-11-28",
+         "venue": "K",
+         "opp": "Alverca",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 6,
+         "oppVenueGf": 8,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/academico-viseu-alverca/pf4GzxeC/"
+        },
+        {
+         "date": "2026-11-08",
+         "venue": "V",
+         "opp": "Nacional",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 6,
+         "oppVenueGf": 6,
+         "oppVenueGa": 10,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/nacional-academico-viseu/zsMzObB6/"
+        },
+        {
+         "date": "2026-10-25",
+         "venue": "V",
+         "opp": "Sporting CP",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 3,
+         "oppVenue": "K",
+         "oppVenuePos": 2,
+         "ownPos": 6,
+         "oppVenueGf": 10,
+         "oppVenueGa": 5,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/sporting-cp-academico-viseu/QTwB2iqT/"
+        },
+        {
+         "date": "2026-09-20",
+         "venue": "V",
+         "opp": "Estrela",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "K",
+         "oppVenuePos": 8,
+         "ownPos": 10,
+         "oppVenueGf": 6,
+         "oppVenueGa": 5,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/estrela-da-amadora-academico-viseu/Wl9nzTm2/"
+        }
+       ],
+       "formPts": 4,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-11",
+         "venue": "K",
+         "opp": "Arouca",
+         "gf": 1,
+         "ga": 1,
+         "res": "T",
+         "oppPos": 5,
+         "oppVenue": "V",
+         "oppVenuePos": 11,
+         "ownPos": 8,
+         "oppVenueGf": 6,
+         "oppVenueGa": 8,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/academico-viseu-arouca/nZfsG4EL/"
+        },
+        {
+         "date": "2026-12-06",
+         "venue": "V",
+         "opp": "Famalicao",
+         "gf": 1,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 11,
+         "oppVenue": "K",
+         "oppVenuePos": 13,
+         "ownPos": 8,
+         "oppVenueGf": 4,
+         "oppVenueGa": 7,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/famalicao-academico-viseu/GfM0GD84/"
+        },
+        {
+         "date": "2026-11-28",
+         "venue": "K",
+         "opp": "Alverca",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 6,
+         "oppVenueGf": 8,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/academico-viseu-alverca/pf4GzxeC/"
+        },
+        {
+         "date": "2026-11-08",
+         "venue": "V",
+         "opp": "Nacional",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 6,
+         "oppVenueGf": 6,
+         "oppVenueGa": 10,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/nacional-academico-viseu/zsMzObB6/"
+        },
+        {
+         "date": "2026-11-01",
+         "venue": "K",
+         "opp": "Rio Ave",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 16,
+         "oppVenue": "V",
+         "oppVenuePos": 15,
+         "ownPos": 6,
+         "oppVenueGf": 2,
+         "oppVenueGa": 6,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/academico-viseu-rio-ave/l6HSKYbc/"
+        },
+        {
+         "date": "2026-10-25",
+         "venue": "V",
+         "opp": "Sporting CP",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 3,
+         "oppVenue": "K",
+         "oppVenuePos": 2,
+         "ownPos": 6,
+         "oppVenueGf": 10,
+         "oppVenueGa": 5,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/sporting-cp-academico-viseu/QTwB2iqT/"
+        },
+        {
+         "date": "2026-10-10",
+         "venue": "K",
+         "opp": "Estoril",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 18,
+         "oppVenue": "V",
+         "oppVenuePos": 18,
+         "ownPos": 7,
+         "oppVenueGf": 1,
+         "oppVenueGa": 5,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/academico-viseu-estoril/x6ri3RHl/"
+        },
+        {
+         "date": "2026-09-20",
+         "venue": "V",
+         "opp": "Estrela",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "K",
+         "oppVenuePos": 8,
+         "ownPos": 10,
+         "oppVenueGf": 6,
+         "oppVenueGa": 5,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/estrela-da-amadora-academico-viseu/Wl9nzTm2/"
+        },
+        {
+         "date": "2026-09-12",
+         "venue": "K",
+         "opp": "Vitoria Guimaraes",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 16,
+         "ownPos": 10,
+         "oppVenueGf": 2,
+         "oppVenueGa": 4,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/academico-viseu-vitoria-guimaraes/C842Rb5U/"
+        },
+        {
+         "date": "2026-09-06",
+         "venue": "V",
+         "opp": "Gil Vicente",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "K",
+         "oppVenuePos": 4,
+         "ownPos": 15,
+         "oppVenueGf": 3,
+         "oppVenueGa": 0,
+         "cls": "unrated",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/gil-vicente-academico-viseu/z1MbKPim/"
+        }
+       ],
+       "expected": 3,
+       "surprises": 5,
+       "drawsWeaker": 0,
+       "drawsStronger": 1,
+       "predictability": -2.2,
+       "volatility": 7.7,
+       "seasonChar": {
+        "rated": 9,
+        "expected": 3,
+        "surprises": 5,
+        "drawsWeaker": 0,
+        "drawsStronger": 1
+       }
+      },
+      "homeAbsences": null,
+      "awayAbsences": null
+     },
+     {
+      "n": 3,
+      "league": "portugal/liga-portugal",
+      "leagueLabel": "portugal/liga-portugal",
+      "home": {
+       "name": "Sporting CP",
+       "pos": 3,
+       "played": 14,
+       "w": 9,
+       "d": 3,
+       "l": 2,
+       "gf": 31,
+       "ga": 15,
+       "pts": 30,
+       "venue": {
+        "kind": "home",
+        "pos": 3,
+        "played": 7,
+        "w": 5,
+        "d": 1,
+        "l": 1,
+        "gf": 15,
+        "ga": 9,
+        "pts": 16
+       },
+       "season": {
+        "all": {
+         "pos": 3,
+         "played": 14,
+         "w": 9,
+         "d": 3,
+         "l": 2,
+         "gf": 31,
+         "ga": 15,
+         "pts": 30
+        },
+        "home": {
+         "pos": 3,
+         "played": 7,
+         "w": 5,
+         "d": 1,
+         "l": 1,
+         "gf": 15,
+         "ga": 9,
+         "pts": 16
+        },
+        "away": {
+         "pos": 4,
+         "played": 7,
+         "w": 4,
+         "d": 2,
+         "l": 1,
+         "gf": 16,
+         "ga": 6,
+         "pts": 14
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-10-25",
+         "venue": "K",
+         "opp": "Academico Viseu",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 6,
+         "oppVenue": "V",
+         "oppVenuePos": 5,
+         "ownPos": 3,
+         "oppVenueGf": 7,
+         "oppVenueGa": 4,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/sporting-cp-academico-viseu/QTwB2iqT/"
+        }
+       ],
+       "formPts": 12,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-12",
+         "venue": "V",
+         "opp": "Gil Vicente",
+         "gf": 4,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "K",
+         "oppVenuePos": 6,
+         "ownPos": 3,
+         "oppVenueGf": 8,
+         "oppVenueGa": 4,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/gil-vicente-sporting-cp/xnrT60y8/"
+        },
+        {
+         "date": "2026-12-04",
+         "venue": "K",
+         "opp": "Maritimo",
+         "gf": 3,
+         "ga": 2,
+         "res": "V",
+         "oppPos": 16,
+         "oppVenue": "V",
+         "oppVenuePos": 16,
+         "ownPos": 3,
+         "oppVenueGf": 5,
+         "oppVenueGa": 12,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/sporting-cp-maritimo/v9iZHQq9/"
+        },
+        {
+         "date": "2026-11-29",
+         "venue": "V",
+         "opp": "FC Porto",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 1,
+         "oppVenue": "K",
+         "oppVenuePos": 1,
+         "ownPos": 3,
+         "oppVenueGf": 13,
+         "oppVenueGa": 2,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/fc-porto-sporting-cp/U103og9U/"
+        },
+        {
+         "date": "2026-11-07",
+         "venue": "K",
+         "opp": "Moreirense",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 9,
+         "oppVenue": "V",
+         "oppVenuePos": 10,
+         "ownPos": 3,
+         "oppVenueGf": 6,
+         "oppVenueGa": 8,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/sporting-cp-moreirense/4G20vKem/"
+        },
+        {
+         "date": "2026-10-30",
+         "venue": "V",
+         "opp": "Casa Pia",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 18,
+         "ownPos": 3,
+         "oppVenueGf": 1,
+         "oppVenueGa": 13,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/casa-pia-sporting-cp/vJ4EBULq/"
+        },
+        {
+         "date": "2026-10-25",
+         "venue": "K",
+         "opp": "Academico Viseu",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 6,
+         "oppVenue": "V",
+         "oppVenuePos": 5,
+         "ownPos": 3,
+         "oppVenueGf": 7,
+         "oppVenueGa": 4,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/sporting-cp-academico-viseu/QTwB2iqT/"
+        },
+        {
+         "date": "2026-10-09",
+         "venue": "V",
+         "opp": "Braga",
+         "gf": 3,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "K",
+         "oppVenuePos": 7,
+         "ownPos": 3,
+         "oppVenueGf": 2,
+         "oppVenueGa": 0,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/braga-sporting-cp/Iqp7aqHD/"
+        },
+        {
+         "date": "2026-09-19",
+         "venue": "K",
+         "opp": "Arouca",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 5,
+         "oppVenue": "V",
+         "oppVenuePos": 8,
+         "ownPos": 3,
+         "oppVenueGf": 1,
+         "oppVenueGa": 2,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/sporting-cp-arouca/Y9gDA9PE/"
+        },
+        {
+         "date": "2026-09-13",
+         "venue": "V",
+         "opp": "Famalicao",
+         "gf": 1,
+         "ga": 1,
+         "res": "T",
+         "oppPos": 15,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 3,
+         "oppVenueGf": 1,
+         "oppVenueGa": 2,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/famalicao-sporting-cp/EBNbPBZq/"
+        },
+        {
+         "date": "2026-09-05",
+         "venue": "K",
+         "opp": "Nacional",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 10,
+         "oppVenue": "V",
+         "oppVenuePos": 13,
+         "ownPos": 2,
+         "oppVenueGf": 2,
+         "oppVenueGa": 3,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/sporting-cp-nacional/I7dWYO6t/"
+        }
+       ],
+       "expected": 7,
+       "surprises": 1,
+       "drawsWeaker": 2,
+       "drawsStronger": 0,
+       "predictability": 4,
+       "volatility": 2,
+       "seasonChar": {
+        "rated": 10,
+        "expected": 7,
+        "surprises": 1,
+        "drawsWeaker": 2,
+        "drawsStronger": 0
+       }
+      },
+      "away": {
+       "name": "Estoril",
+       "pos": 18,
+       "played": 13,
+       "w": 1,
+       "d": 3,
+       "l": 9,
+       "gf": 8,
+       "ga": 23,
+       "pts": 6,
+       "venue": {
+        "kind": "away",
+        "pos": 18,
+        "played": 6,
+        "w": 0,
+        "d": 0,
+        "l": 6,
+        "gf": 3,
+        "ga": 15,
+        "pts": 0
+       },
+       "season": {
+        "all": {
+         "pos": 18,
+         "played": 13,
+         "w": 1,
+         "d": 3,
+         "l": 9,
+         "gf": 8,
+         "ga": 23,
+         "pts": 6
+        },
+        "home": {
+         "pos": 15,
+         "played": 7,
+         "w": 1,
+         "d": 3,
+         "l": 3,
+         "gf": 5,
+         "ga": 8,
+         "pts": 6
+        },
+        "away": {
+         "pos": 18,
+         "played": 6,
+         "w": 0,
+         "d": 0,
+         "l": 6,
+         "gf": 3,
+         "ga": 15,
+         "pts": 0
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-12-12",
+         "venue": "K",
+         "opp": "Santa Clara",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 4,
+         "oppVenue": "V",
+         "oppVenuePos": 3,
+         "ownPos": 18,
+         "oppVenueGf": 9,
+         "oppVenueGa": 2,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/estoril-santa-clara/jVqL8M6e/"
+        },
+        {
+         "date": "2026-09-20",
+         "venue": "K",
+         "opp": "Casa Pia",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 18,
+         "oppVenue": "V",
+         "oppVenuePos": 16,
+         "ownPos": 17,
+         "oppVenueGf": 0,
+         "oppVenueGa": 3,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/estoril-casa-pia/OrdYcWu9/"
+        }
+       ],
+       "formPts": 4,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-12",
+         "venue": "K",
+         "opp": "Santa Clara",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 4,
+         "oppVenue": "V",
+         "oppVenuePos": 3,
+         "ownPos": 18,
+         "oppVenueGf": 9,
+         "oppVenueGa": 2,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/estoril-santa-clara/jVqL8M6e/"
+        },
+        {
+         "date": "2026-12-06",
+         "venue": "K",
+         "opp": "Vitoria Guimaraes",
+         "gf": 0,
+         "ga": 0,
+         "res": "T",
+         "oppPos": 14,
+         "oppVenue": "V",
+         "oppVenuePos": 17,
+         "ownPos": 18,
+         "oppVenueGf": 3,
+         "oppVenueGa": 8,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/estoril-vitoria-guimaraes/8UIhIZwh/"
+        },
+        {
+         "date": "2026-11-29",
+         "venue": "V",
+         "opp": "Gil Vicente",
+         "gf": 1,
+         "ga": 4,
+         "res": "H",
+         "oppPos": 7,
+         "oppVenue": "K",
+         "oppVenuePos": 10,
+         "ownPos": 18,
+         "oppVenueGf": 4,
+         "oppVenueGa": 3,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/gil-vicente-estoril/tbeuicug/"
+        },
+        {
+         "date": "2026-10-31",
+         "venue": "V",
+         "opp": "FC Porto",
+         "gf": 0,
+         "ga": 4,
+         "res": "H",
+         "oppPos": 1,
+         "oppVenue": "K",
+         "oppVenuePos": 1,
+         "ownPos": 18,
+         "oppVenueGf": 9,
+         "oppVenueGa": 2,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/fc-porto-estoril/vBGNTTsS/"
+        },
+        {
+         "date": "2026-10-25",
+         "venue": "K",
+         "opp": "Moreirense",
+         "gf": 1,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 13,
+         "ownPos": 18,
+         "oppVenueGf": 3,
+         "oppVenueGa": 7,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/estoril-moreirense/G2tWkEaN/"
+        },
+        {
+         "date": "2026-10-10",
+         "venue": "V",
+         "opp": "Academico Viseu",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 7,
+         "oppVenue": "K",
+         "oppVenuePos": 13,
+         "ownPos": 18,
+         "oppVenueGf": 2,
+         "oppVenueGa": 5,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/academico-viseu-estoril/x6ri3RHl/"
+        },
+        {
+         "date": "2026-09-20",
+         "venue": "K",
+         "opp": "Casa Pia",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 18,
+         "oppVenue": "V",
+         "oppVenuePos": 16,
+         "ownPos": 17,
+         "oppVenueGf": 0,
+         "oppVenueGa": 3,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/estoril-casa-pia/OrdYcWu9/"
+        },
+        {
+         "date": "2026-09-14",
+         "venue": "V",
+         "opp": "Braga",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 8,
+         "oppVenue": "K",
+         "oppVenuePos": 10,
+         "ownPos": 17,
+         "oppVenueGf": 1,
+         "oppVenueGa": 0,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/braga-estoril/zorKqtLb/"
+        },
+        {
+         "date": "2026-09-07",
+         "venue": "K",
+         "opp": "Arouca",
+         "gf": 0,
+         "ga": 0,
+         "res": "T",
+         "oppPos": 5,
+         "oppVenue": "V",
+         "oppVenuePos": 9,
+         "ownPos": 17,
+         "oppVenueGf": 1,
+         "oppVenueGa": 2,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/estoril-arouca/4IVSPoUP/"
+        },
+        {
+         "date": "2026-08-31",
+         "venue": "V",
+         "opp": "Benfica",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 8,
+         "oppVenue": "K",
+         "oppVenuePos": 10,
+         "ownPos": 17,
+         "oppVenueGf": 2,
+         "oppVenueGa": 2,
+         "cls": "unrated",
+         "url": "https://www.betexplorer.com/football/portugal/liga-portugal/benfica-estoril/xCws2rxJ/"
+        }
+       ],
+       "expected": 5,
+       "surprises": 2,
+       "drawsWeaker": 0,
+       "drawsStronger": 2,
+       "predictability": 3.3,
+       "volatility": 3.8,
+       "seasonChar": {
+        "rated": 9,
+        "expected": 5,
+        "surprises": 2,
+        "drawsWeaker": 0,
+        "drawsStronger": 2
+       }
+      },
+      "homeAbsences": null,
+      "awayAbsences": null
+     },
+     {
+      "n": 4,
+      "league": "england/efl-trophy",
+      "leagueLabel": "england/efl-trophy",
+      "home": null,
+      "away": null,
+      "homeAbsences": null,
+      "awayAbsences": null
+     },
+     {
+      "n": 5,
+      "league": "england/efl-trophy",
+      "leagueLabel": "england/efl-trophy",
+      "home": null,
+      "away": null,
+      "homeAbsences": null,
+      "awayAbsences": null
+     },
+     {
+      "n": 6,
+      "league": "england/efl-trophy",
+      "leagueLabel": "england/efl-trophy",
+      "home": null,
+      "away": null,
+      "homeAbsences": null,
+      "awayAbsences": null
+     },
+     {
+      "n": 7,
+      "league": "england/efl-trophy",
+      "leagueLabel": "england/efl-trophy",
+      "home": null,
+      "away": null,
+      "homeAbsences": null,
+      "awayAbsences": null
+     }
+    ],
+    "rankings": [
+     {
+      "league": "portugal/liga-portugal",
+      "label": "portugal/liga-portugal",
+      "predictable": [
+       {
+        "name": "Sporting CP",
+        "pos": 3,
+        "expected": 7,
+        "surprises": 1,
+        "drawsWeaker": 2,
+        "predictability": 4,
+        "volatility": 2,
+        "games": 10
+       },
+       {
+        "name": "Estoril",
+        "pos": 18,
+        "expected": 5,
+        "surprises": 2,
+        "drawsWeaker": 0,
+        "predictability": 3.3,
+        "volatility": 3.8,
+        "games": 10
+       },
+       {
+        "name": "Braga",
+        "pos": 7,
+        "expected": 6,
+        "surprises": 2,
+        "drawsWeaker": 1,
+        "predictability": 3,
+        "volatility": 4,
+        "games": 10
+       },
+       {
+        "name": "Academico Viseu",
+        "pos": 8,
+        "expected": 3,
+        "surprises": 5,
+        "drawsWeaker": 0,
+        "predictability": -2.2,
+        "volatility": 7.7,
+        "games": 10
+       }
+      ],
+      "volatile": [
+       {
+        "name": "Academico Viseu",
+        "pos": 8,
+        "expected": 3,
+        "surprises": 5,
+        "drawsWeaker": 0,
+        "predictability": -2.2,
+        "volatility": 7.7,
+        "games": 10
+       },
+       {
+        "name": "Braga",
+        "pos": 7,
+        "expected": 6,
+        "surprises": 2,
+        "drawsWeaker": 1,
+        "predictability": 3,
+        "volatility": 4,
+        "games": 10
+       },
+       {
+        "name": "Estoril",
+        "pos": 18,
+        "expected": 5,
+        "surprises": 2,
+        "drawsWeaker": 0,
+        "predictability": 3.3,
+        "volatility": 3.8,
+        "games": 10
+       },
+       {
+        "name": "Sporting CP",
+        "pos": 3,
+        "expected": 7,
+        "surprises": 1,
+        "drawsWeaker": 2,
+        "predictability": 4,
+        "volatility": 2,
+        "games": 10
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-21-futisvakio-5",
@@ -945,7 +2193,7 @@
    "date": "2026-12-21",
    "closesAt": "2026-12-21T18:43:00.000Z",
    "status": "open",
-   "turnoverEur": 943,
+   "turnoverEur": 1313,
    "turnoverEstimated": false,
    "guaranteeEur": null,
    "bonusPoolEur": null,
@@ -964,9 +2212,9 @@
      "home": "Chelsea",
      "away": "Aston Villa",
      "crowd": [
-      0.5758,
-      0.2424,
-      0.1818
+      0.56,
+      0.25,
+      0.19
      ],
      "crowdEstimated": false,
      "market": [
@@ -976,16 +2224,16 @@
      ],
      "model": null,
      "p": [
-      0.48426674333097075,
-      0.24961999120698922,
-      0.26611326546204
+      0.48181209034955746,
+      0.2505509571225139,
+      0.2676369525279285
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.841032899150696,
-      1.029785442273058,
-      1.4637693369749176
+      0.8603787327670668,
+      1.0022038284900556,
+      1.4086155396206763
      ],
      "result": null,
      "explain": {
@@ -994,9 +2242,9 @@
       "lines": [
        "Meidän arvio: kotivoitto 48 %, tasapeli 25 %, vierasvoitto 27 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Chelsea - Aston Villa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 58 %, tasapeli 24 %, vierasvoitto 18 %.",
-       "Vierasvoitto: vain 18 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 27 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 58 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 48 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 56 %, tasapeli 25 %, vierasvoitto 19 %.",
+       "Vierasvoitto: vain 19 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 27 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 56 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 48 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1014,7 +2262,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (48 %). Pelaajat aliarvostavat: vierasvoitto (arvio 27 %, pelaajat 18 %). Ylipelattu: kotivoitto (58 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (48 %). Pelaajat aliarvostavat: vierasvoitto (arvio 27 %, pelaajat 19 %). Ylipelattu: kotivoitto (56 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -1034,7 +2282,7 @@
           "Kertoimet antavat 47 %"
          ],
          "cons": [
-          "58 % pelaajista veikkaa tätä (oma arvio 48 %), joten voitto jaetaan monen kanssa"
+          "56 % pelaajista veikkaa tätä (oma arvio 48 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -1043,7 +2291,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 25 %, pelaajista 24 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 25 %, pelaajista 25 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -1055,7 +2303,7 @@
           }
          ],
          "pros": [
-          "Vain 18 % pelaajista veikkaa tätä (oma arvio 27 %), joten voitto jaetaan harvempien kesken"
+          "Vain 19 % pelaajista veikkaa tätä (oma arvio 27 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -1068,9 +2316,9 @@
      "home": "Athletic",
      "away": "Betis",
      "crowd": [
-      0.4444,
-      0.3333,
-      0.2222
+      0.44,
+      0.34,
+      0.22
      ],
      "crowdEstimated": false,
      "market": [
@@ -1080,16 +2328,16 @@
      ],
      "model": null,
      "p": [
-      0.4908714198929427,
-      0.26258949590115804,
-      0.2465390842058992
+      0.49029360993445253,
+      0.2634575096324454,
+      0.24624888043310206
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.1045711518743084,
-      0.7878472724307173,
-      1.1095368326098074
+      1.1143036589419375,
+      0.7748750283307217,
+      1.1193130928777366
      ],
      "result": null,
      "explain": {
@@ -1098,8 +2346,8 @@
       "lines": [
        "Meidän arvio: kotivoitto 49 %, tasapeli 26 %, vierasvoitto 25 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Ath Bilbao - Betis). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 44 %, tasapeli 33 %, vierasvoitto 22 %.",
-       "Tasapeli: 33 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 26 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 44 %, tasapeli 34 %, vierasvoitto 22 %.",
+       "Tasapeli: 34 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 26 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1145,7 +2393,7 @@
          ],
          "pros": [],
          "cons": [
-          "33 % pelaajista veikkaa tätä (oma arvio 26 %), joten voitto jaetaan monen kanssa"
+          "34 % pelaajista veikkaa tätä (oma arvio 26 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -1165,9 +2413,9 @@
      "home": "Rio Ave",
      "away": "Benfica",
      "crowd": [
-      0.0693,
-      0.0891,
-      0.8416
+      0.06,
+      0.08,
+      0.86
      ],
      "crowdEstimated": false,
      "market": [
@@ -1177,16 +2425,16 @@
      ],
      "model": null,
      "p": [
-      0.05646057322872227,
-      0.10439527507129231,
-      0.8391441516999854
+      0.05526178296260197,
+      0.10273764177641932,
+      0.8420005752609788
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.8147268864173488,
-      1.1716641422142797,
-      0.9970819293013133
+      0.9210297160433663,
+      1.2842205222052414,
+      0.9790704363499754
      ],
      "result": null,
      "explain": {
@@ -1195,8 +2443,8 @@
       "lines": [
        "Meidän arvio: kotivoitto 6 %, tasapeli 10 %, vierasvoitto 84 %. Todennäköisin tulos on vierasvoitto, noin 8 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Rio Ave - Benfica). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 7 %, tasapeli 9 %, vierasvoitto 84 %.",
-       "Tasapeli: vain 9 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 10 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 6 %, tasapeli 8 %, vierasvoitto 86 %.",
+       "Tasapeli: vain 8 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 10 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1214,7 +2462,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (84 %). Pelaajat aliarvostavat: tasapeli (arvio 10 %, pelaajat 9 %).",
+       "summary": "Todennäköisin: vierasvoitto (84 %). Pelaajat aliarvostavat: tasapeli (arvio 10 %, pelaajat 8 %).",
        "signs": [
         {
          "sign": "1",
@@ -1241,7 +2489,7 @@
           }
          ],
          "pros": [
-          "Vain 9 % pelaajista veikkaa tätä (oma arvio 10 %), joten voitto jaetaan harvempien kesken"
+          "Vain 8 % pelaajista veikkaa tätä (oma arvio 10 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
           "Oma arvio vain 10 %",
@@ -1272,28 +2520,28 @@
      "home": "SC Braga",
      "away": "Acade.Viseu",
      "crowd": [
-      0.84,
-      0.11,
-      0.05
+      0.8317,
+      0.1188,
+      0.0495
      ],
      "crowdEstimated": false,
      "market": [
-      0.6560280218382482,
-      0.20693501359998434,
-      0.1370369645617674
+      0.661673816621828,
+      0.2050461717443467,
+      0.13328001163382536
      ],
      "model": null,
      "p": [
-      0.6898929888401909,
-      0.1907320129810023,
-      0.11937499817880676
+      0.6926812627922737,
+      0.19111178087744035,
+      0.11620695633028594
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.8213011771907035,
-      1.7339273907363846,
-      2.387499963576135
+      0.8328499011569962,
+      1.6086850242208783,
+      2.3476152793997156
      ],
      "result": null,
      "explain": {
@@ -1302,10 +2550,10 @@
       "lines": [
        "Meidän arvio: kotivoitto 69 %, tasapeli 19 %, vierasvoitto 12 %. Todennäköisin tulos on kotivoitto, noin 7 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Braga - Academico Viseu). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 84 %, tasapeli 11 %, vierasvoitto 5 %.",
+       "Pelaajat veikkaavat: kotivoitto 83 %, tasapeli 12 %, vierasvoitto 5 %.",
        "Vierasvoitto: vain 5 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 12 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Tasapeli: vain 11 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 19 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 84 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 69 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Tasapeli: vain 12 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 19 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 83 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 69 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1323,7 +2571,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (69 %). Pelaajat aliarvostavat: tasapeli (arvio 19 %, pelaajat 11 %) ja vierasvoitto (arvio 12 %, pelaajat 5 %). Ylipelattu: kotivoitto (84 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (69 %). Pelaajat aliarvostavat: tasapeli (arvio 19 %, pelaajat 12 %) ja vierasvoitto (arvio 12 %, pelaajat 5 %). Ylipelattu: kotivoitto (83 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -1343,7 +2591,7 @@
           "Kertoimet antavat 66 %"
          ],
          "cons": [
-          "84 % pelaajista veikkaa tätä (oma arvio 69 %), joten voitto jaetaan monen kanssa"
+          "83 % pelaajista veikkaa tätä (oma arvio 69 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -1356,7 +2604,7 @@
           }
          ],
          "pros": [
-          "Vain 11 % pelaajista veikkaa tätä (oma arvio 19 %), joten voitto jaetaan harvempien kesken"
+          "Vain 12 % pelaajista veikkaa tätä (oma arvio 19 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
           "Oma arvio vain 19 %",
@@ -1377,7 +2625,7 @@
          ],
          "cons": [
           "Oma arvio vain 12 %",
-          "Kertoimet antavat vain 14 %"
+          "Kertoimet antavat vain 13 %"
          ]
         }
        ]
@@ -1390,8 +2638,8 @@
      "away": "FC Porto",
      "crowd": [
       0.07,
-      0.15,
-      0.78
+      0.13,
+      0.8
      ],
      "crowdEstimated": false,
      "market": [
@@ -1401,28 +2649,28 @@
      ],
      "model": null,
      "p": [
-      0.12178452721265733,
-      0.20378171360217984,
-      0.6744337591851628
+      0.12199942196329129,
+      0.19980607215779364,
+      0.678194505878915
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.7397789601808187,
-      1.3585447573478657,
-      0.8646586656220036
+      1.7428488851898754,
+      1.5369697858291818,
+      0.8477431323486437
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: kotivoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 12 %, tasapeli 20 %, vierasvoitto 67 %. Todennäköisin tulos on vierasvoitto, noin 7 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 12 %, tasapeli 20 %, vierasvoitto 68 %. Todennäköisin tulos on vierasvoitto, noin 7 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Famalicao - FC Porto). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 7 %, tasapeli 15 %, vierasvoitto 78 %.",
+       "Pelaajat veikkaavat: kotivoitto 7 %, tasapeli 13 %, vierasvoitto 80 %.",
        "Kotivoitto: vain 7 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 12 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Tasapeli: vain 15 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 20 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Vierasvoitto: 78 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 67 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Tasapeli: vain 13 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 20 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Vierasvoitto: 80 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 68 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1440,7 +2688,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (67 %). Pelaajat aliarvostavat: kotivoitto (arvio 12 %, pelaajat 7 %) ja tasapeli (arvio 20 %, pelaajat 15 %). Ylipelattu: vierasvoitto (78 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: vierasvoitto (68 %). Pelaajat aliarvostavat: kotivoitto (arvio 12 %, pelaajat 7 %) ja tasapeli (arvio 20 %, pelaajat 13 %). Ylipelattu: vierasvoitto (80 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -1469,9 +2717,10 @@
           }
          ],
          "pros": [
-          "Vain 15 % pelaajista veikkaa tätä (oma arvio 20 %), joten voitto jaetaan harvempien kesken"
+          "Vain 13 % pelaajista veikkaa tätä (oma arvio 20 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
+          "Oma arvio vain 20 %",
           "Toinen joukkue on selvä suosikki, tasapeli on epätodennäköisempi"
          ]
         },
@@ -1489,11 +2738,11 @@
           }
          ],
          "pros": [
-          "Oma arvio: 67 % — ottelun todennäköisin lopputulos",
+          "Oma arvio: 68 % — ottelun todennäköisin lopputulos",
           "Kertoimet antavat 65 %"
          ],
          "cons": [
-          "78 % pelaajista veikkaa tätä (oma arvio 67 %), joten voitto jaetaan monen kanssa"
+          "80 % pelaajista veikkaa tätä (oma arvio 68 %), joten voitto jaetaan monen kanssa"
          ]
         }
        ]
@@ -1505,9 +2754,9 @@
      "home": "Celta B",
      "away": "Eldense",
      "crowd": [
-      0.35,
-      0.39,
-      0.26
+      0.37,
+      0.38,
+      0.25
      ],
      "crowdEstimated": false,
      "market": [
@@ -1517,27 +2766,27 @@
      ],
      "model": null,
      "p": [
-      0.3547152056856093,
-      0.30380406746561583,
-      0.3414807268487749
+      0.35776134802065523,
+      0.30268785304441104,
+      0.33955079893493373
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.013472016244598,
-      0.7789847883733739,
-      1.3133874109568264
+      0.9669225622179871,
+      0.7965469816958185,
+      1.358203195739735
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 35 %, tasapeli 30 %, vierasvoitto 34 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 36 %, tasapeli 30 %, vierasvoitto 34 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Celta Vigo B - Eldense). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 35 %, tasapeli 39 %, vierasvoitto 26 %.",
-       "Vierasvoitto: vain 26 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 34 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Tasapeli: 39 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 30 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 37 %, tasapeli 38 %, vierasvoitto 25 %.",
+       "Vierasvoitto: vain 25 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 34 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Tasapeli: 38 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 30 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1555,7 +2804,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisimmät: kotivoitto ja vierasvoitto (noin 35 %). Pelaajat aliarvostavat: vierasvoitto (arvio 34 %, pelaajat 26 %).",
+       "summary": "Todennäköisimmät: kotivoitto ja vierasvoitto (noin 36 %). Pelaajat aliarvostavat: vierasvoitto (arvio 34 %, pelaajat 25 %).",
        "signs": [
         {
          "sign": "1",
@@ -1567,7 +2816,7 @@
           }
          ],
          "pros": [
-          "Oma arvio: 35 % — yksi ottelun todennäköisimmistä lopputuloksista"
+          "Oma arvio: 36 % — yksi ottelun todennäköisimmistä lopputuloksista"
          ],
          "cons": []
         },
@@ -1585,7 +2834,7 @@
           "Joukkueet ovat arviossamme lähes yhtä vahvat"
          ],
          "cons": [
-          "39 % pelaajista veikkaa tätä (oma arvio 30 %), joten voitto jaetaan monen kanssa"
+          "38 % pelaajista veikkaa tätä (oma arvio 30 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -1603,7 +2852,7 @@
          ],
          "pros": [
           "Oma arvio: 34 % — yksi ottelun todennäköisimmistä lopputuloksista",
-          "Vain 26 % pelaajista veikkaa tätä (oma arvio 34 %), joten voitto jaetaan harvempien kesken"
+          "Vain 25 % pelaajista veikkaa tätä (oma arvio 34 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -1616,17 +2865,17 @@
      "home": "Redditch U",
      "away": "Worcester C",
      "crowd": [
-      0.24,
+      0.25,
       0.34,
-      0.42
+      0.41
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.24,
+      0.25,
       0.34,
-      0.42
+      0.41
      ],
      "basis": "crowd",
      "pLow": null,
@@ -1640,7 +2889,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 24 %, tasapeli 34 %, vierasvoitto 42 %.",
+       "Pelaajat veikkaavat: kotivoitto 25 %, tasapeli 34 %, vierasvoitto 41 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -1662,38 +2911,37 @@
      "away": "Lazio",
      "crowd": [
       0.64,
-      0.2,
-      0.16
+      0.21,
+      0.15
      ],
      "crowdEstimated": false,
      "market": [
-      0.5373839202597461,
-      0.24237676815839068,
-      0.2202393115818632
+      0.5329949238578681,
+      0.24365482233502533,
+      0.22335025380710657
      ],
      "model": null,
      "p": [
-      0.5532732114296481,
-      0.23617967507502485,
-      0.2105471134953271
+      0.5497432773742081,
+      0.23911673547531576,
+      0.21113998715047605
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.8644893928588252,
-      1.180898375375124,
-      1.3159194593457944
+      0.8589738708972002,
+      1.1386511213110275,
+      1.407599914336507
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 55 %, tasapeli 24 %, vierasvoitto 21 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 55 %, tasapeli 24 %, vierasvoitto 21 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Inter - Lazio). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 64 %, tasapeli 20 %, vierasvoitto 16 %.",
-       "Vierasvoitto: vain 16 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 21 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Tasapeli: vain 20 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 24 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 64 %, tasapeli 21 %, vierasvoitto 15 %.",
+       "Vierasvoitto: vain 15 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 21 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Kotivoitto: 64 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 55 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -1712,7 +2960,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (55 %). Pelaajat aliarvostavat: tasapeli (arvio 24 %, pelaajat 20 %) ja vierasvoitto (arvio 21 %, pelaajat 16 %). Ylipelattu: kotivoitto (64 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (55 %). Pelaajat aliarvostavat: vierasvoitto (arvio 21 %, pelaajat 15 %). Ylipelattu: kotivoitto (64 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -1729,7 +2977,7 @@
          ],
          "pros": [
           "Oma arvio: 55 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 54 %"
+          "Kertoimet antavat 53 %"
          ],
          "cons": [
           "64 % pelaajista veikkaa tätä (oma arvio 55 %), joten voitto jaetaan monen kanssa"
@@ -1738,16 +2986,10 @@
         {
          "sign": "X",
          "label": "Tasapeli",
-         "tags": [
-          {
-           "text": "pelaajat aliarvostavat",
-           "tone": "good"
-          }
-         ],
-         "pros": [
-          "Vain 20 % pelaajista veikkaa tätä (oma arvio 24 %), joten voitto jaetaan harvempien kesken"
-         ],
-         "cons": []
+         "tags": [],
+         "pros": [],
+         "cons": [],
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 24 %, pelaajista 21 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -1759,7 +3001,7 @@
           }
          ],
          "pros": [
-          "Vain 16 % pelaajista veikkaa tätä (oma arvio 21 %), joten voitto jaetaan harvempien kesken"
+          "Vain 15 % pelaajista veikkaa tätä (oma arvio 21 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -1772,40 +3014,40 @@
      "home": "Notts Count",
      "away": "Blackpoo.FC",
      "crowd": [
-      0.78,
-      0.14,
+      0.8,
+      0.12,
       0.08
      ],
      "crowdEstimated": false,
      "market": [
-      0.5025347145690985,
-      0.24201013885827638,
-      0.2554551465726251
+      0.4945831370701836,
+      0.2439943476212906,
+      0.2614225153085256
      ],
      "model": null,
      "p": [
-      0.5509216285877081,
-      0.22880325932602308,
-      0.22027511208626882
+      0.5481237711569855,
+      0.2261839152745377,
+      0.22569231356847685
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.7063097802406514,
-      1.634308995185879,
-      2.75343890107836
+      0.6851547139462318,
+      1.8848659606211478,
+      2.8211539196059605
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 55 %, tasapeli 23 %, vierasvoitto 22 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 55 %, tasapeli 23 %, vierasvoitto 23 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Notts County - Blackpool). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 78 %, tasapeli 14 %, vierasvoitto 8 %.",
-       "Vierasvoitto: vain 8 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 22 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Tasapeli: vain 14 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 23 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 78 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 55 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 80 %, tasapeli 12 %, vierasvoitto 8 %.",
+       "Vierasvoitto: vain 8 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 23 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Tasapeli: vain 12 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 23 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 80 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 55 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1823,7 +3065,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (55 %). Pelaajat aliarvostavat: tasapeli (arvio 23 %, pelaajat 14 %) ja vierasvoitto (arvio 22 %, pelaajat 8 %). Ylipelattu: kotivoitto (78 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (55 %). Pelaajat aliarvostavat: tasapeli (arvio 23 %, pelaajat 12 %) ja vierasvoitto (arvio 23 %, pelaajat 8 %). Ylipelattu: kotivoitto (80 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -1840,10 +3082,10 @@
          ],
          "pros": [
           "Oma arvio: 55 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 50 %"
+          "Kertoimet antavat 49 %"
          ],
          "cons": [
-          "78 % pelaajista veikkaa tätä (oma arvio 55 %), joten voitto jaetaan monen kanssa"
+          "80 % pelaajista veikkaa tätä (oma arvio 55 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -1856,7 +3098,7 @@
           }
          ],
          "pros": [
-          "Vain 14 % pelaajista veikkaa tätä (oma arvio 23 %), joten voitto jaetaan harvempien kesken"
+          "Vain 12 % pelaajista veikkaa tätä (oma arvio 23 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         },
@@ -1870,7 +3112,7 @@
           }
          ],
          "pros": [
-          "Vain 8 % pelaajista veikkaa tätä (oma arvio 22 %), joten voitto jaetaan harvempien kesken"
+          "Vain 8 % pelaajista veikkaa tätä (oma arvio 23 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -1883,38 +3125,38 @@
      "home": "Barnet",
      "away": "Leicester",
      "crowd": [
-      0.16,
-      0.27,
-      0.57
+      0.1584,
+      0.2574,
+      0.5842
      ],
      "crowdEstimated": false,
      "market": [
-      0.2534246575342466,
-      0.2534246575342466,
-      0.49315068493150677
+      0.23350162279120087,
+      0.24612333213126572,
+      0.5203750450775333
      ],
      "model": null,
      "p": [
-      0.23739662810009673,
-      0.2567799519879898,
-      0.5058234199119134
+      0.2208353356975522,
+      0.24838766283265462,
+      0.5307770014697931
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.4837289256256045,
-      0.951036859214777,
-      0.887409508617392
+      1.394162472838082,
+      0.9649870350918982,
+      0.908553580057845
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: kotivoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 24 %, tasapeli 26 %, vierasvoitto 51 %. Todennäköisin tulos on vierasvoitto, noin 5 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 22 %, tasapeli 25 %, vierasvoitto 53 %. Todennäköisin tulos on vierasvoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Barnet - Leicester). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 16 %, tasapeli 27 %, vierasvoitto 57 %.",
-       "Kotivoitto: vain 16 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 24 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 16 %, tasapeli 26 %, vierasvoitto 58 %.",
+       "Kotivoitto: vain 16 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 22 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1932,7 +3174,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (51 %). Pelaajat aliarvostavat: kotivoitto (arvio 24 %, pelaajat 16 %).",
+       "summary": "Todennäköisin: vierasvoitto (53 %). Pelaajat aliarvostavat: kotivoitto (arvio 22 %, pelaajat 16 %).",
        "signs": [
         {
          "sign": "1",
@@ -1944,7 +3186,7 @@
           }
          ],
          "pros": [
-          "Vain 16 % pelaajista veikkaa tätä (oma arvio 24 %), joten voitto jaetaan harvempien kesken"
+          "Vain 16 % pelaajista veikkaa tätä (oma arvio 22 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         },
@@ -1954,7 +3196,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 26 %, pelaajista 27 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 25 %, pelaajista 26 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -1966,8 +3208,8 @@
           }
          ],
          "pros": [
-          "Oma arvio: 51 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 49 %"
+          "Oma arvio: 53 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 52 %"
          ],
          "cons": []
         }
@@ -1981,37 +3223,37 @@
      "away": "Arsenal U21",
      "crowd": [
       0.52,
-      0.26,
-      0.22
+      0.25,
+      0.23
      ],
      "crowdEstimated": false,
      "market": [
-      0.6317126205512437,
-      0.2100845666498362,
-      0.15820281279892015
+      0.6301011046857403,
+      0.2110038341326382,
+      0.15889506118162147
      ],
      "model": null,
      "p": [
-      0.6155861687144734,
-      0.2176345092020409,
-      0.16677932208348567
+      0.6142923863418475,
+      0.21717694635419799,
+      0.16853066730395455
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.183819555220141,
-      0.8370558046232341,
-      0.7580878276522076
+      1.1813315121958605,
+      0.8687077854167919,
+      0.7327420317563241
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: kotivoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 62 %, tasapeli 22 %, vierasvoitto 17 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 61 %, tasapeli 22 %, vierasvoitto 17 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Wycombe - Arsenal U21). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 52 %, tasapeli 26 %, vierasvoitto 22 %.",
-       "Kotivoitto: vain 52 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 62 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 52 %, tasapeli 25 %, vierasvoitto 23 %.",
+       "Kotivoitto: vain 52 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 61 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -2029,7 +3271,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (62 %). Pelaajat aliarvostavat: kotivoitto (arvio 62 %, pelaajat 52 %).",
+       "summary": "Todennäköisin: kotivoitto (61 %). Pelaajat aliarvostavat: kotivoitto (arvio 61 %, pelaajat 52 %).",
        "signs": [
         {
          "sign": "1",
@@ -2045,9 +3287,9 @@
           }
          ],
          "pros": [
-          "Oma arvio: 62 % — ottelun todennäköisin lopputulos",
+          "Oma arvio: 61 % — ottelun todennäköisin lopputulos",
           "Kertoimet antavat 63 %",
-          "Vain 52 % pelaajista veikkaa tätä (oma arvio 62 %), joten voitto jaetaan harvempien kesken"
+          "Vain 52 % pelaajista veikkaa tätä (oma arvio 61 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         },
@@ -2078,9 +3320,9 @@
      "home": "Luton",
      "away": "Cryst.P U21",
      "crowd": [
-      0.79,
-      0.11,
-      0.1
+      0.7921,
+      0.1188,
+      0.0891
      ],
      "crowdEstimated": false,
      "market": [
@@ -2090,16 +3332,16 @@
      ],
      "model": null,
      "p": [
-      0.7950322223333833,
-      0.1128995483536652,
-      0.09206822931295151
+      0.7953111760658007,
+      0.11420501736962299,
+      0.09048380656457626
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.006369901687827,
-      1.0263595304878654,
-      0.9206822931295151
+      1.004054003365485,
+      0.9613216950304966,
+      1.015530937874032
      ],
      "result": null,
      "explain": {
@@ -2108,7 +3350,7 @@
       "lines": [
        "Meidän arvio: kotivoitto 80 %, tasapeli 11 %, vierasvoitto 9 %. Todennäköisin tulos on kotivoitto, noin 8 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Luton - Crystal Palace U21). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 79 %, tasapeli 11 %, vierasvoitto 10 %.",
+       "Pelaajat veikkaavat: kotivoitto 79 %, tasapeli 12 %, vierasvoitto 9 %.",
        "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -2183,20 +3425,20 @@
    "path": [],
    "prizes": null,
    "calibration": null,
-   "oddsFetchedAt": "2026-12-20T10:03:21.894Z",
+   "oddsFetchedAt": "2026-12-20T15:40:57.909Z",
    "freshness": {
-    "crowd": "2026-12-20T10:03:01.512Z",
-    "odds": "2026-12-20T10:03:21.894Z",
+    "crowd": "2026-12-20T15:40:31.561Z",
+    "odds": "2026-12-20T15:40:57.909Z",
     "tables": "2026-12-19T15:31:08.995Z",
-    "absences": "2026-12-20T10:07:13.038Z",
+    "absences": "2026-12-20T15:42:03.326Z",
     "sheet": null
    },
    "insights": {
     "couponId": "2026-12-21-futisvakio-5",
-    "fetchedAt": "2026-12-20T10:07:13.038Z",
+    "fetchedAt": "2026-12-20T15:42:03.326Z",
     "updated": {
      "tables": "2026-12-19T15:31:08.995Z",
-     "absences": "2026-12-20T10:07:13.038Z"
+     "absences": "2026-12-20T15:42:03.326Z"
     },
     "sources": [
      {
@@ -6285,7 +7527,7 @@
    "date": "2026-12-20",
    "closesAt": "2026-12-20T16:28:00.000Z",
    "status": "open",
-   "turnoverEur": 26694,
+   "turnoverEur": 51648,
    "turnoverEstimated": false,
    "guaranteeEur": 50000,
    "bonusPoolEur": null,
@@ -6304,38 +7546,38 @@
      "home": "Arsenal",
      "away": "Mancheste.U",
      "crowd": [
-      0.6931,
-      0.1782,
-      0.1287
+      0.72,
+      0.17,
+      0.11
      ],
      "crowdEstimated": false,
      "market": [
-      0.684486112367683,
-      0.17557450465936847,
-      0.13993938297294847
+      0.6903776043814647,
+      0.16950131147000116,
+      0.1401210841485343
      ],
      "model": null,
      "p": [
-      0.6858192829722171,
-      0.17597815135135483,
-      0.13820256567642814
+      0.6951289257866571,
+      0.16967046009830694,
+      0.13520061411503592
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.9894954306336994,
-      0.9875317135317331,
-      1.0738350091408557
+      0.9654568413703571,
+      0.9980615299900407,
+      1.229096491954872
      ],
      "result": null,
      "explain": {
-      "headline": "Pelaajat ja meidän arvio ovat samaa mieltä",
-      "tone": "neutral",
+      "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
+      "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 69 %, tasapeli 18 %, vierasvoitto 14 %. Todennäköisin tulos on kotivoitto, noin 7 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 70 %, tasapeli 17 %, vierasvoitto 14 %. Todennäköisin tulos on kotivoitto, noin 7 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Arsenal - Manchester Utd). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 69 %, tasapeli 18 %, vierasvoitto 13 %.",
-       "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
+       "Pelaajat veikkaavat: kotivoitto 72 %, tasapeli 17 %, vierasvoitto 11 %.",
+       "Vierasvoitto: vain 11 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 14 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -6353,7 +7595,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (69 %).",
+       "summary": "Todennäköisin: kotivoitto (70 %). Pelaajat aliarvostavat: vierasvoitto (arvio 14 %, pelaajat 11 %).",
        "signs": [
         {
          "sign": "1",
@@ -6365,8 +7607,8 @@
           }
          ],
          "pros": [
-          "Oma arvio: 69 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 68 %"
+          "Oma arvio: 70 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 69 %"
          ],
          "cons": []
         },
@@ -6376,7 +7618,7 @@
          "tags": [],
          "pros": [],
          "cons": [
-          "Oma arvio vain 18 %",
+          "Oma arvio vain 17 %",
           "Toinen joukkue on selvä suosikki, tasapeli on epätodennäköisempi"
          ]
         },
@@ -6385,11 +7627,13 @@
          "label": "Vierasvoitto",
          "tags": [
           {
-           "text": "epätodennäköinen",
-           "tone": "neutral"
+           "text": "pelaajat aliarvostavat",
+           "tone": "good"
           }
          ],
-         "pros": [],
+         "pros": [
+          "Vain 11 % pelaajista veikkaa tätä (oma arvio 14 %), joten voitto jaetaan harvempien kesken"
+         ],
          "cons": [
           "Oma arvio vain 14 %",
           "Kertoimet antavat vain 14 %"
@@ -6405,38 +7649,38 @@
      "away": "Udinese",
      "crowd": [
       0.53,
-      0.27,
-      0.2
+      0.28,
+      0.19
      ],
      "crowdEstimated": false,
      "market": [
-      0.4147686683614624,
-      0.3107342828978613,
-      0.27449704874067626
+      0.4310302260783691,
+      0.31011415605638437,
+      0.25885561786524647
      ],
      "model": null,
      "p": [
-      0.43189295700670294,
-      0.30537610432956563,
-      0.26273093866373154
+      0.4458857092785711,
+      0.3062793120634079,
+      0.24783497865802107
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.8148923717107602,
-      1.1310226086280208,
-      1.3136546933186577
+      0.8412937910916435,
+      1.0938546859407425,
+      1.3043946245159004
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 43 %, tasapeli 31 %, vierasvoitto 26 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 45 %, tasapeli 31 %, vierasvoitto 25 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Genoa - Udinese). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 53 %, tasapeli 27 %, vierasvoitto 20 %.",
-       "Vierasvoitto: vain 20 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 26 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 53 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 43 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 53 %, tasapeli 28 %, vierasvoitto 19 %.",
+       "Vierasvoitto: vain 19 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 25 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 53 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 45 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -6454,7 +7698,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (43 %). Pelaajat aliarvostavat: vierasvoitto (arvio 26 %, pelaajat 20 %). Ylipelattu: kotivoitto (53 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (45 %). Pelaajat aliarvostavat: vierasvoitto (arvio 25 %, pelaajat 19 %). Ylipelattu: kotivoitto (53 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -6470,11 +7714,11 @@
           }
          ],
          "pros": [
-          "Oma arvio: 43 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 41 %"
+          "Oma arvio: 45 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 43 %"
          ],
          "cons": [
-          "53 % pelaajista veikkaa tätä (oma arvio 43 %), joten voitto jaetaan monen kanssa"
+          "53 % pelaajista veikkaa tätä (oma arvio 45 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -6496,7 +7740,7 @@
           }
          ],
          "pros": [
-          "Vain 20 % pelaajista veikkaa tätä (oma arvio 26 %), joten voitto jaetaan harvempien kesken"
+          "Vain 19 % pelaajista veikkaa tätä (oma arvio 25 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -6509,38 +7753,38 @@
      "home": "Atalanta",
      "away": "Napoli",
      "crowd": [
-      0.3939,
+      0.404,
       0.303,
-      0.303
+      0.2929
      ],
      "crowdEstimated": false,
      "market": [
-      0.3804257737573705,
-      0.24959151294134363,
-      0.36998271330128585
+      0.3890281357009214,
+      0.24877325519822077,
+      0.3621986091008579
      ],
      "model": null,
      "p": [
-      0.38301545734276854,
-      0.25735979213716953,
-      0.3596247505200618
+      0.3918954564484026,
+      0.25667211741791424,
+      0.3514324261336832
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.9723672438252566,
-      0.8493722512777873,
-      1.1868803647526793
+      0.97003825853565,
+      0.8471026977488919,
+      1.1998375764209055
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 38 %, tasapeli 26 %, vierasvoitto 36 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 39 %, tasapeli 26 %, vierasvoitto 35 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Atalanta - Napoli). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 39 %, tasapeli 30 %, vierasvoitto 30 %.",
-       "Vierasvoitto: vain 30 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 36 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 40 %, tasapeli 30 %, vierasvoitto 29 %.",
+       "Vierasvoitto: vain 29 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 35 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tasapeli: 30 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 26 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -6559,7 +7803,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (38 %). Pelaajat aliarvostavat: vierasvoitto (arvio 36 %, pelaajat 30 %).",
+       "summary": "Todennäköisin: kotivoitto (39 %). Pelaajat aliarvostavat: vierasvoitto (arvio 35 %, pelaajat 29 %).",
        "signs": [
         {
          "sign": "1",
@@ -6571,7 +7815,7 @@
           }
          ],
          "pros": [
-          "Oma arvio: 38 % — ottelun todennäköisin lopputulos"
+          "Oma arvio: 39 % — ottelun todennäköisin lopputulos"
          ],
          "cons": []
         },
@@ -6601,8 +7845,8 @@
           }
          ],
          "pros": [
-          "Oma arvio: 36 %",
-          "Vain 30 % pelaajista veikkaa tätä (oma arvio 36 %), joten voitto jaetaan harvempien kesken"
+          "Oma arvio: 35 %",
+          "Vain 29 % pelaajista veikkaa tätä (oma arvio 35 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -6615,40 +7859,40 @@
      "home": "Alaves",
      "away": "Elche",
      "crowd": [
-      0.65,
+      0.66,
       0.21,
-      0.14
+      0.13
      ],
      "crowdEstimated": false,
      "market": [
-      0.537647372361892,
-      0.2557457771234945,
-      0.20660685051461347
+      0.5244400509872271,
+      0.2636768034130225,
+      0.21188314559975022
      ],
      "model": null,
      "p": [
-      0.555193069822775,
-      0.2492035526349213,
-      0.19560337754230364
+      0.545799611002454,
+      0.2562147858051016,
+      0.19798560319244446
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.8541431843427308,
-      1.1866835839758159,
-      1.397166982445026
+      0.8269691075794757,
+      1.220070408595722,
+      1.522966178403419
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 56 %, tasapeli 25 %, vierasvoitto 20 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 55 %, tasapeli 26 %, vierasvoitto 20 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Alaves - Elche). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 65 %, tasapeli 21 %, vierasvoitto 14 %.",
-       "Vierasvoitto: vain 14 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 20 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Tasapeli: vain 21 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 25 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 65 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 56 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 66 %, tasapeli 21 %, vierasvoitto 13 %.",
+       "Vierasvoitto: vain 13 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 20 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Tasapeli: vain 21 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 26 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 66 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 55 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -6666,7 +7910,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (56 %). Pelaajat aliarvostavat: tasapeli (arvio 25 %, pelaajat 21 %) ja vierasvoitto (arvio 20 %, pelaajat 14 %). Ylipelattu: kotivoitto (65 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (55 %). Pelaajat aliarvostavat: tasapeli (arvio 26 %, pelaajat 21 %) ja vierasvoitto (arvio 20 %, pelaajat 13 %). Ylipelattu: kotivoitto (66 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -6682,11 +7926,11 @@
           }
          ],
          "pros": [
-          "Oma arvio: 56 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 54 %"
+          "Oma arvio: 55 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 52 %"
          ],
          "cons": [
-          "65 % pelaajista veikkaa tätä (oma arvio 56 %), joten voitto jaetaan monen kanssa"
+          "66 % pelaajista veikkaa tätä (oma arvio 55 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -6699,7 +7943,7 @@
           }
          ],
          "pros": [
-          "Vain 21 % pelaajista veikkaa tätä (oma arvio 25 %), joten voitto jaetaan harvempien kesken"
+          "Vain 21 % pelaajista veikkaa tätä (oma arvio 26 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         },
@@ -6713,7 +7957,7 @@
           }
          ],
          "pros": [
-          "Vain 14 % pelaajista veikkaa tätä (oma arvio 20 %), joten voitto jaetaan harvempien kesken"
+          "Vain 13 % pelaajista veikkaa tätä (oma arvio 20 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
           "Oma arvio vain 20 %"
@@ -6728,38 +7972,38 @@
      "home": "Getafe",
      "away": "Levante",
      "crowd": [
-      0.41,
-      0.34,
+      0.42,
+      0.33,
       0.25
      ],
      "crowdEstimated": false,
      "market": [
-      0.38938537297100123,
-      0.30038300200620094,
-      0.3102316250227978
+      0.41598590800004726,
+      0.299194911747668,
+      0.2848191802522846
      ],
      "model": null,
      "p": [
-      0.39289146863269986,
-      0.30639256288834454,
-      0.30071596847895554
+      0.41678832282760236,
+      0.30377322179642907,
+      0.2794384553759685
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.9582718747139022,
-      0.9011545967304251,
-      1.2028638739158222
+      0.9923531495895295,
+      0.9205249145346335,
+      1.117753821503874
      ],
      "result": null,
      "explain": {
-      "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
-      "tone": "good",
+      "headline": "Pelaajat ja meidän arvio ovat samaa mieltä",
+      "tone": "neutral",
       "lines": [
-       "Meidän arvio: kotivoitto 39 %, tasapeli 31 %, vierasvoitto 30 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 42 %, tasapeli 30 %, vierasvoitto 28 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Getafe - Levante). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 41 %, tasapeli 34 %, vierasvoitto 25 %.",
-       "Vierasvoitto: vain 25 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 30 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 42 %, tasapeli 33 %, vierasvoitto 25 %.",
+       "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -6777,7 +8021,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (39 %). Pelaajat aliarvostavat: vierasvoitto (arvio 30 %, pelaajat 25 %).",
+       "summary": "Todennäköisin: kotivoitto (42 %).",
        "signs": [
         {
          "sign": "1",
@@ -6789,7 +8033,8 @@
           }
          ],
          "pros": [
-          "Oma arvio: 39 % — ottelun todennäköisin lopputulos"
+          "Oma arvio: 42 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 42 %"
          ],
          "cons": []
         },
@@ -6798,24 +8043,17 @@
          "label": "Tasapeli",
          "tags": [],
          "pros": [
-          "Oma arvio: 31 %"
+          "Oma arvio: 30 %"
          ],
          "cons": []
         },
         {
          "sign": "2",
          "label": "Vierasvoitto",
-         "tags": [
-          {
-           "text": "pelaajat aliarvostavat",
-           "tone": "good"
-          }
-         ],
-         "pros": [
-          "Oma arvio: 30 %",
-          "Vain 25 % pelaajista veikkaa tätä (oma arvio 30 %), joten voitto jaetaan harvempien kesken"
-         ],
-         "cons": []
+         "tags": [],
+         "pros": [],
+         "cons": [],
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 28 %, pelaajista 25 % veikkaa tätä"
         }
        ]
       }
@@ -6826,37 +8064,37 @@
      "home": "Deportivo",
      "away": "Real Madrid",
      "crowd": [
-      0.08,
-      0.14,
-      0.78
+      0.07,
+      0.13,
+      0.8
      ],
      "crowdEstimated": false,
      "market": [
-      0.08600718808124472,
-      0.13851816528458155,
-      0.7754746466341738
+      0.07666669889421424,
+      0.128963219285902,
+      0.7943700818198837
      ],
      "model": null,
      "p": [
-      0.08508075645613185,
-      0.1387436878934554,
-      0.7761755556504129
+      0.07563081026230414,
+      0.12912364783870345,
+      0.7952455418989924
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.063509455701648,
-      0.9910263420961098,
-      0.9950968662184779
+      1.0804401466043447,
+      0.993258829528488,
+      0.9940569273737405
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat ja meidän arvio ovat samaa mieltä",
       "tone": "neutral",
       "lines": [
-       "Meidän arvio: kotivoitto 9 %, tasapeli 14 %, vierasvoitto 78 %. Todennäköisin tulos on vierasvoitto, noin 8 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 8 %, tasapeli 13 %, vierasvoitto 80 %. Todennäköisin tulos on vierasvoitto, noin 8 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Dep. A Coruna - Real Madrid). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 8 %, tasapeli 14 %, vierasvoitto 78 %.",
+       "Pelaajat veikkaavat: kotivoitto 7 %, tasapeli 13 %, vierasvoitto 80 %.",
        "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -6875,7 +8113,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (78 %).",
+       "summary": "Todennäköisin: vierasvoitto (80 %).",
        "signs": [
         {
          "sign": "1",
@@ -6888,8 +8126,8 @@
          ],
          "pros": [],
          "cons": [
-          "Oma arvio vain 9 %",
-          "Kertoimet antavat vain 9 %"
+          "Oma arvio vain 8 %",
+          "Kertoimet antavat vain 8 %"
          ]
         },
         {
@@ -6903,8 +8141,8 @@
          ],
          "pros": [],
          "cons": [
-          "Oma arvio vain 14 %",
-          "Kertoimet antavat vain 14 %"
+          "Oma arvio vain 13 %",
+          "Kertoimet antavat vain 13 %"
          ]
         },
         {
@@ -6917,8 +8155,8 @@
           }
          ],
          "pros": [
-          "Oma arvio: 78 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 78 %"
+          "Oma arvio: 80 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 79 %"
          ],
          "cons": []
         }
@@ -6931,37 +8169,37 @@
      "home": "Union Berli",
      "away": "Hoffenheim",
      "crowd": [
-      0.23,
+      0.22,
       0.24,
-      0.53
+      0.54
      ],
      "crowdEstimated": false,
      "market": [
-      0.24574376950874877,
-      0.2225055879949191,
-      0.5317506424963321
+      0.2264498048058672,
+      0.2180821445820938,
+      0.555468050612039
      ],
      "model": null,
      "p": [
-      0.24335198527654966,
-      0.22508007440473426,
-      0.5315679403187161
+      0.22550923791017238,
+      0.2212756148944798,
+      0.5532151471953478
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.058052109898042,
-      0.9378336433530595,
-      1.0029583779598417
+      1.0250419905007835,
+      0.9219817287269992,
+      1.0244724948061996
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat ja meidän arvio ovat samaa mieltä",
       "tone": "neutral",
       "lines": [
-       "Meidän arvio: kotivoitto 24 %, tasapeli 23 %, vierasvoitto 53 %. Todennäköisin tulos on vierasvoitto, noin 5 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 23 %, tasapeli 22 %, vierasvoitto 55 %. Todennäköisin tulos on vierasvoitto, noin 6 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Union Berlin - Hoffenheim). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 23 %, tasapeli 24 %, vierasvoitto 53 %.",
+       "Pelaajat veikkaavat: kotivoitto 22 %, tasapeli 24 %, vierasvoitto 54 %.",
        "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -6980,7 +8218,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (53 %).",
+       "summary": "Todennäköisin: vierasvoitto (55 %).",
        "signs": [
         {
          "sign": "1",
@@ -6988,7 +8226,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 24 %, pelaajista 23 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 23 %, pelaajista 22 % veikkaa tätä"
         },
         {
          "sign": "X",
@@ -6996,7 +8234,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 23 %, pelaajista 24 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 22 %, pelaajista 24 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -7008,8 +8246,8 @@
           }
          ],
          "pros": [
-          "Oma arvio: 53 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 53 %"
+          "Oma arvio: 55 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 56 %"
          ],
          "cons": []
         }
@@ -7067,16 +8305,16 @@
      "home": "PSV",
      "away": "PEC Zwolle",
      "crowd": [
-      0.88,
-      0.08,
+      0.89,
+      0.07,
       0.04
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.88,
-      0.08,
+      0.89,
+      0.07,
       0.04
      ],
      "basis": "crowd",
@@ -7091,7 +8329,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 88 %, tasapeli 8 %, vierasvoitto 4 %.",
+       "Pelaajat veikkaavat: kotivoitto 89 %, tasapeli 7 %, vierasvoitto 4 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -7112,39 +8350,38 @@
      "home": "Union SG",
      "away": "Club Brugge",
      "crowd": [
-      0.44,
-      0.3,
+      0.45,
+      0.29,
       0.26
      ],
      "crowdEstimated": false,
      "market": [
-      0.42670955178138176,
-      0.2514126548333546,
-      0.32187779338526373
+      0.43296890136612565,
+      0.24823550344991205,
+      0.3187955951839624
      ],
      "model": null,
      "p": [
-      0.42928871299849813,
-      0.2585331935400618,
-      0.31217809346144004
+      0.4360182013716482,
+      0.25440670610877897,
+      0.3095750925195727
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.9756561659056776,
-      0.8617773118002061,
-      1.2006849748516923
+      0.9689293363814404,
+      0.8772645038233758,
+      1.1906734327675874
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 43 %, tasapeli 26 %, vierasvoitto 31 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 44 %, tasapeli 25 %, vierasvoitto 31 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Royale Union SG - Club Brugge KV). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 44 %, tasapeli 30 %, vierasvoitto 26 %.",
+       "Pelaajat veikkaavat: kotivoitto 45 %, tasapeli 29 %, vierasvoitto 26 %.",
        "Vierasvoitto: vain 26 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 31 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Tasapeli: 30 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 26 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -7162,7 +8399,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (43 %). Pelaajat aliarvostavat: vierasvoitto (arvio 31 %, pelaajat 26 %).",
+       "summary": "Todennäköisin: kotivoitto (44 %). Pelaajat aliarvostavat: vierasvoitto (arvio 31 %, pelaajat 26 %).",
        "signs": [
         {
          "sign": "1",
@@ -7174,7 +8411,7 @@
           }
          ],
          "pros": [
-          "Oma arvio: 43 % — ottelun todennäköisin lopputulos",
+          "Oma arvio: 44 % — ottelun todennäköisin lopputulos",
           "Kertoimet antavat 43 %"
          ],
          "cons": []
@@ -7182,16 +8419,10 @@
         {
          "sign": "X",
          "label": "Tasapeli",
-         "tags": [
-          {
-           "text": "ylipelattu",
-           "tone": "warn"
-          }
-         ],
+         "tags": [],
          "pros": [],
-         "cons": [
-          "30 % pelaajista veikkaa tätä (oma arvio 26 %), joten voitto jaetaan monen kanssa"
-         ]
+         "cons": [],
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 25 %, pelaajista 29 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -7217,17 +8448,17 @@
      "home": "Westerlo",
      "away": "KAA Gent",
      "crowd": [
-      0.22,
-      0.27,
-      0.51
+      0.19,
+      0.26,
+      0.55
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.22,
-      0.27,
-      0.51
+      0.19,
+      0.26,
+      0.55
      ],
      "basis": "crowd",
      "pLow": null,
@@ -7241,7 +8472,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 22 %, tasapeli 27 %, vierasvoitto 51 %.",
+       "Pelaajat veikkaavat: kotivoitto 19 %, tasapeli 26 %, vierasvoitto 55 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -7262,39 +8493,39 @@
      "home": "Santa Clara",
      "away": "V. Guimarae",
      "crowd": [
-      0.54,
-      0.25,
+      0.53,
+      0.26,
       0.21
      ],
      "crowdEstimated": false,
      "market": [
-      0.38682634730538923,
-      0.2874251497005988,
-      0.3257485029940119
+      0.36101200129743755,
+      0.29516704508595526,
+      0.3438209536166072
      ],
      "model": null,
      "p": [
-      0.4094856943149419,
-      0.2834184266309303,
-      0.3070958790541279
+      0.38575925075360423,
+      0.2921361254950754,
+      0.3221046237513204
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.7583068413239664,
-      1.1336737065237212,
-      1.4623613288291804
+      0.7278476429313288,
+      1.1236004826733668,
+      1.5338315416729542
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 41 %, tasapeli 28 %, vierasvoitto 31 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 39 %, tasapeli 29 %, vierasvoitto 32 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Santa Clara - Vitoria Guimaraes). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 54 %, tasapeli 25 %, vierasvoitto 21 %.",
-       "Vierasvoitto: vain 21 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 31 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 54 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 41 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 53 %, tasapeli 26 %, vierasvoitto 21 %.",
+       "Vierasvoitto: vain 21 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 32 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 53 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 39 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -7312,7 +8543,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (41 %). Pelaajat aliarvostavat: vierasvoitto (arvio 31 %, pelaajat 21 %). Ylipelattu: kotivoitto (54 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (39 %). Pelaajat aliarvostavat: vierasvoitto (arvio 32 %, pelaajat 21 %). Ylipelattu: kotivoitto (53 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -7328,19 +8559,20 @@
           }
          ],
          "pros": [
-          "Oma arvio: 41 % — ottelun todennäköisin lopputulos"
+          "Oma arvio: 39 % — ottelun todennäköisin lopputulos"
          ],
          "cons": [
-          "54 % pelaajista veikkaa tätä (oma arvio 41 %), joten voitto jaetaan monen kanssa"
+          "53 % pelaajista veikkaa tätä (oma arvio 39 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
          "sign": "X",
          "label": "Tasapeli",
          "tags": [],
-         "pros": [],
-         "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 28 %, pelaajista 25 % veikkaa tätä"
+         "pros": [
+          "Joukkueet ovat arviossamme lähes yhtä vahvat"
+         ],
+         "cons": []
         },
         {
          "sign": "2",
@@ -7352,8 +8584,8 @@
           }
          ],
          "pros": [
-          "Oma arvio: 31 %",
-          "Vain 21 % pelaajista veikkaa tätä (oma arvio 31 %), joten voitto jaetaan harvempien kesken"
+          "Oma arvio: 32 %",
+          "Vain 21 % pelaajista veikkaa tätä (oma arvio 32 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -7366,20 +8598,20 @@
    "path": [],
    "prizes": null,
    "calibration": null,
-   "oddsFetchedAt": "2026-12-20T10:03:21.889Z",
+   "oddsFetchedAt": "2026-12-20T15:40:57.901Z",
    "freshness": {
-    "crowd": "2026-12-20T10:03:01.510Z",
-    "odds": "2026-12-20T10:03:21.889Z",
-    "tables": "2026-12-20T10:05:39.489Z",
-    "absences": "2026-12-20T10:05:39.489Z",
+    "crowd": "2026-12-20T15:40:31.559Z",
+    "odds": "2026-12-20T15:40:57.901Z",
+    "tables": "2026-12-20T15:40:58.179Z",
+    "absences": "2026-12-20T15:40:58.179Z",
     "sheet": null
    },
    "insights": {
     "couponId": "2026-12-20-sunnuntaivakio-3",
-    "fetchedAt": "2026-12-20T10:05:39.489Z",
+    "fetchedAt": "2026-12-20T15:40:58.179Z",
     "updated": {
-     "tables": "2026-12-20T10:05:39.489Z",
-     "absences": "2026-12-20T10:05:39.489Z"
+     "tables": "2026-12-20T15:40:58.179Z",
+     "absences": "2026-12-20T15:40:58.179Z"
     },
     "sources": [
      {
@@ -8015,22 +9247,18 @@
        },
        {
         "player": "Martín Zubimendi",
-        "full": "Martín Zubimendi Ibáñez",
+        "full": "Martín Zubimendi",
         "position": "keskikenttäpelaaja",
         "pos": "KK",
         "kind": "doubtful",
-        "reason": "Hamstring injury - 75% chance of playing",
-        "since": "2026-11-16",
+        "reason": "Unavailable – expected return: Doubtful",
+        "since": null,
         "returns": "Doubtful",
-        "chance": 75,
+        "chance": null,
         "importance": 1,
         "key": [],
-        "source": "FPL",
+        "source": "FotMob",
         "sources": [
-         {
-          "name": "FPL",
-          "url": "https://fantasy.premierleague.com/statistics"
-         },
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/9825/overview/arsenal"
@@ -8039,7 +9267,6 @@
         "ret": {
          "FotMob": "Doubtful"
         },
-        "injury": null,
         "firstSeen": null
        }
       ],
@@ -8080,25 +9307,21 @@
        },
        {
         "player": "Matheus Cunha",
-        "full": "Matheus Santos Carneiro da Cunha",
+        "full": "Matheus Cunha",
         "position": "vasen laitahyökkääjä",
         "pos": "VH",
         "kind": "doubtful",
-        "reason": "Unspecified injury - 75% chance of playing",
-        "since": "2026-12-13",
+        "reason": "Unavailable – expected return: Doubtful",
+        "since": null,
         "returns": "Doubtful",
-        "chance": 75,
+        "chance": null,
         "importance": 6,
         "key": [
          "joukkueen maalikuninkaita",
          "joukkueen syöttökuninkaita"
         ],
-        "source": "FPL",
+        "source": "FotMob",
         "sources": [
-         {
-          "name": "FPL",
-          "url": "https://fantasy.premierleague.com/statistics"
-         },
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
@@ -8107,7 +9330,6 @@
         "ret": {
          "FotMob": "Doubtful"
         },
-        "injury": null,
         "firstSeen": null
        },
        {
@@ -9398,7 +10620,7 @@
        "pts": 21,
        "venue": {
         "kind": "home",
-        "pos": 7,
+        "pos": 8,
         "played": 8,
         "w": 4,
         "d": 2,
@@ -9419,7 +10641,7 @@
          "pts": 21
         },
         "home": {
-         "pos": 7,
+         "pos": 8,
          "played": 8,
          "w": 4,
          "d": 2,
@@ -10494,7 +11716,7 @@
       "leagueLabel": "spain/laliga",
       "home": {
        "name": "Dep. A Coruna",
-       "pos": 12,
+       "pos": 13,
        "played": 16,
        "w": 4,
        "d": 7,
@@ -10515,7 +11737,7 @@
        },
        "season": {
         "all": {
-         "pos": 12,
+         "pos": 13,
          "played": 16,
          "w": 4,
          "d": 7,
@@ -12836,7 +14058,7 @@
        },
        {
         "name": "Dep. A Coruna",
-        "pos": 12,
+        "pos": 13,
         "expected": 3,
         "surprises": 3,
         "drawsWeaker": 2,
@@ -12868,7 +14090,7 @@
        },
        {
         "name": "Dep. A Coruna",
-        "pos": 12,
+        "pos": 13,
         "expected": 3,
         "surprises": 3,
         "drawsWeaker": 2,
@@ -13071,7 +14293,7 @@
    "date": "2026-12-20",
    "closesAt": "2026-12-20T12:58:00.000Z",
    "status": "open",
-   "turnoverEur": 42524,
+   "turnoverEur": 72898,
    "turnoverEstimated": false,
    "guaranteeEur": 50000,
    "bonusPoolEur": null,
@@ -13288,9 +14510,9 @@
      "home": "Sunderland",
      "away": "Crystal P",
      "crowd": [
-      0.39,
+      0.38,
       0.31,
-      0.3
+      0.31
      ],
      "crowdEstimated": false,
      "market": [
@@ -13300,16 +14522,16 @@
      ],
      "model": null,
      "p": [
-      0.404506189327387,
-      0.2945244883319948,
-      0.3009693223406181
+      0.40296905919673975,
+      0.29455072226964363,
+      0.3024802185336166
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.0371953572497103,
-      0.9500789946193381,
-      1.003231074468727
+      1.0604448926229992,
+      0.9501636202246568,
+      0.9757426404310213
      ],
      "result": null,
      "explain": {
@@ -13318,7 +14540,7 @@
       "lines": [
        "Meidän arvio: kotivoitto 40 %, tasapeli 29 %, vierasvoitto 30 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Sunderland - Crystal Palace). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 39 %, tasapeli 31 %, vierasvoitto 30 %.",
+       "Pelaajat veikkaavat: kotivoitto 38 %, tasapeli 31 %, vierasvoitto 31 %.",
        "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -13380,9 +14602,9 @@
      "home": "Venezia",
      "away": "Monza",
      "crowd": [
-      0.37,
-      0.3,
-      0.33
+      0.3737,
+      0.303,
+      0.3232
      ],
      "crowdEstimated": false,
      "market": [
@@ -13392,16 +14614,16 @@
      ],
      "model": null,
      "p": [
-      0.40778938829327216,
-      0.28348693859334545,
-      0.30872367311338234
+      0.4083699708528441,
+      0.28389054785130735,
+      0.3077394812958486
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.1021334818737085,
-      0.9449564619778182,
-      0.9355262821617646
+      1.0927748751748572,
+      0.9369325011594303,
+      0.9521642366826999
      ],
      "result": null,
      "explain": {
@@ -13410,7 +14632,7 @@
       "lines": [
        "Meidän arvio: kotivoitto 41 %, tasapeli 28 %, vierasvoitto 31 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Venezia - Monza). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 37 %, tasapeli 30 %, vierasvoitto 33 %.",
+       "Pelaajat veikkaavat: kotivoitto 37 %, tasapeli 30 %, vierasvoitto 32 %.",
        "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -13472,9 +14694,9 @@
      "home": "Torino",
      "away": "Cagliari",
      "crowd": [
-      0.55,
-      0.26,
-      0.19
+      0.5446,
+      0.2673,
+      0.1881
      ],
      "crowdEstimated": false,
      "market": [
@@ -13484,16 +14706,16 @@
      ],
      "model": null,
      "p": [
-      0.48808382213341545,
-      0.28775924107769923,
-      0.22415693678888526
+      0.487294651841705,
+      0.28891700949405,
+      0.22378833866424502
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.8874251311516643,
-      1.1067663118373048,
-      1.1797733515204487
+      0.8947753430806189,
+      1.0808717152789002,
+      1.189730668071478
      ],
      "result": null,
      "explain": {
@@ -13502,7 +14724,7 @@
       "lines": [
        "Meidän arvio: kotivoitto 49 %, tasapeli 29 %, vierasvoitto 22 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Torino - Cagliari). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 55 %, tasapeli 26 %, vierasvoitto 19 %.",
+       "Pelaajat veikkaavat: kotivoitto 54 %, tasapeli 27 %, vierasvoitto 19 %.",
        "Vierasvoitto: vain 19 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 22 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -13544,7 +14766,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 29 %, pelaajista 26 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 29 %, pelaajista 27 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -13569,9 +14791,9 @@
      "home": "Rayo Vallec",
      "away": "Malaga",
      "crowd": [
-      0.7129,
-      0.1683,
-      0.1188
+      0.72,
+      0.17,
+      0.11
      ],
      "crowdEstimated": false,
      "market": [
@@ -13581,16 +14803,16 @@
      ],
      "model": null,
      "p": [
-      0.6197546998619067,
-      0.2156630286423983,
-      0.16458227149569504
+      0.621075208752515,
+      0.21612708876765546,
+      0.16279770247982958
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.869343105431206,
-      1.2814202533713506,
-      1.3853726556876687
+      0.8626044566007153,
+      1.271335816280326,
+      1.4799791134529963
      ],
      "result": null,
      "explain": {
@@ -13599,10 +14821,10 @@
       "lines": [
        "Meidän arvio: kotivoitto 62 %, tasapeli 22 %, vierasvoitto 16 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Rayo Vallecano - Malaga). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 71 %, tasapeli 17 %, vierasvoitto 12 %.",
-       "Vierasvoitto: vain 12 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 16 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 72 %, tasapeli 17 %, vierasvoitto 11 %.",
+       "Vierasvoitto: vain 11 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 16 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tasapeli: vain 17 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 22 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 71 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 62 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Kotivoitto: 72 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 62 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -13620,7 +14842,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (62 %). Pelaajat aliarvostavat: tasapeli (arvio 22 %, pelaajat 17 %) ja vierasvoitto (arvio 16 %, pelaajat 12 %). Ylipelattu: kotivoitto (71 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (62 %). Pelaajat aliarvostavat: tasapeli (arvio 22 %, pelaajat 17 %) ja vierasvoitto (arvio 16 %, pelaajat 11 %). Ylipelattu: kotivoitto (72 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -13640,7 +14862,7 @@
           "Kertoimet antavat 60 %"
          ],
          "cons": [
-          "71 % pelaajista veikkaa tätä (oma arvio 62 %), joten voitto jaetaan monen kanssa"
+          "72 % pelaajista veikkaa tätä (oma arvio 62 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -13669,7 +14891,7 @@
           }
          ],
          "pros": [
-          "Vain 12 % pelaajista veikkaa tätä (oma arvio 16 %), joten voitto jaetaan harvempien kesken"
+          "Vain 11 % pelaajista veikkaa tätä (oma arvio 16 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
           "Oma arvio vain 16 %"
@@ -13684,17 +14906,17 @@
      "home": "Celta",
      "away": "At. Madrid",
      "crowd": [
-      0.17,
-      0.24,
-      0.59
+      0.1683,
+      0.2475,
+      0.5842
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.17,
-      0.24,
-      0.59
+      0.1683,
+      0.2475,
+      0.5842
      ],
      "basis": "crowd",
      "pLow": null,
@@ -13708,7 +14930,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 17 %, tasapeli 24 %, vierasvoitto 59 %.",
+       "Pelaajat veikkaavat: kotivoitto 17 %, tasapeli 25 %, vierasvoitto 58 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -13774,9 +14996,9 @@
      "home": "Feyenoord",
      "away": "FC Twente",
      "crowd": [
-      0.49,
-      0.27,
-      0.24
+      0.495,
+      0.2574,
+      0.2475
      ],
      "crowdEstimated": false,
      "market": [
@@ -13786,26 +15008,26 @@
      ],
      "model": null,
      "p": [
-      0.44802902139025014,
-      0.24697277084154487,
-      0.304998207768205
+      0.4485639178368698,
+      0.24512782558610938,
+      0.3063082565770208
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.9143449416127554,
-      0.9147139660797957,
-      1.2708258657008542
+      0.9061897330037774,
+      0.9523225547245896,
+      1.2376091174829125
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 45 %, tasapeli 25 %, vierasvoitto 30 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 45 %, tasapeli 25 %, vierasvoitto 31 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Feyenoord - Twente). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 49 %, tasapeli 27 %, vierasvoitto 24 %.",
-       "Vierasvoitto: vain 24 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 30 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 50 %, tasapeli 26 %, vierasvoitto 25 %.",
+       "Vierasvoitto: vain 25 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 31 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -13823,7 +15045,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (45 %). Pelaajat aliarvostavat: vierasvoitto (arvio 30 %, pelaajat 24 %).",
+       "summary": "Todennäköisin: kotivoitto (45 %). Pelaajat aliarvostavat: vierasvoitto (arvio 31 %, pelaajat 25 %).",
        "signs": [
         {
          "sign": "1",
@@ -13846,7 +15068,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 25 %, pelaajista 27 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 25 %, pelaajista 26 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -13858,8 +15080,8 @@
           }
          ],
          "pros": [
-          "Oma arvio: 30 %",
-          "Vain 24 % pelaajista veikkaa tätä (oma arvio 30 %), joten voitto jaetaan harvempien kesken"
+          "Oma arvio: 31 %",
+          "Vain 25 % pelaajista veikkaa tätä (oma arvio 31 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -13872,9 +15094,9 @@
      "home": "SC Cambuur",
      "away": "FC Groninge",
      "crowd": [
-      0.35,
-      0.28,
-      0.37
+      0.3535,
+      0.2727,
+      0.3737
      ],
      "crowdEstimated": false,
      "market": [
@@ -13884,16 +15106,16 @@
      ],
      "model": null,
      "p": [
-      0.36806621292147024,
-      0.2519008577024632,
-      0.38003292937606653
+      0.3685713085006498,
+      0.2508742446738907,
+      0.38055444682545947
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      1.0516177512042006,
-      0.8996459203659398,
-      1.0271160253407203
+      1.0426345360697307,
+      0.9199642268936219,
+      1.0183421108521795
      ],
      "result": null,
      "explain": {
@@ -13902,7 +15124,7 @@
       "lines": [
        "Meidän arvio: kotivoitto 37 %, tasapeli 25 %, vierasvoitto 38 %. Todennäköisin tulos on vierasvoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Cambuur - Groningen). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 35 %, tasapeli 28 %, vierasvoitto 37 %.",
+       "Pelaajat veikkaavat: kotivoitto 35 %, tasapeli 27 %, vierasvoitto 37 %.",
        "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -13969,17 +15191,17 @@
      "home": "GoAhe.Eagle",
      "away": "Ajax",
      "crowd": [
-      0.14,
+      0.13,
       0.19,
-      0.67
+      0.68
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.14,
+      0.13,
       0.19,
-      0.67
+      0.68
      ],
      "basis": "crowd",
      "pLow": null,
@@ -13993,7 +15215,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 14 %, tasapeli 19 %, vierasvoitto 67 %.",
+       "Pelaajat veikkaavat: kotivoitto 13 %, tasapeli 19 %, vierasvoitto 68 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -14014,9 +15236,9 @@
      "home": "CD Nacional",
      "away": "Moreirense",
      "crowd": [
-      0.46,
+      0.47,
       0.31,
-      0.23
+      0.22
      ],
      "crowdEstimated": false,
      "market": [
@@ -14026,16 +15248,16 @@
      ],
      "model": null,
      "p": [
-      0.3806667177099268,
-      0.3081341099451273,
-      0.3111991723449459
+      0.38221704610917845,
+      0.3083925777582865,
+      0.30939037613253506
      ],
      "basis": "market",
      "pLow": null,
      "ratio": [
-      0.827536342847667,
-      0.9939809998229913,
-      1.3530398797606342
+      0.8132277576791032,
+      0.9948147669622145,
+      1.406319891511523
      ],
      "result": null,
      "explain": {
@@ -14044,9 +15266,9 @@
       "lines": [
        "Meidän arvio: kotivoitto 38 %, tasapeli 31 %, vierasvoitto 31 %. Todennäköisin tulos on kotivoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Nacional - Moreirense). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 46 %, tasapeli 31 %, vierasvoitto 23 %.",
-       "Vierasvoitto: vain 23 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 31 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 46 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 38 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Pelaajat veikkaavat: kotivoitto 47 %, tasapeli 31 %, vierasvoitto 22 %.",
+       "Vierasvoitto: vain 22 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 31 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 47 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 38 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -14064,7 +15286,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (38 %). Pelaajat aliarvostavat: vierasvoitto (arvio 31 %, pelaajat 23 %). Ylipelattu: kotivoitto (46 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (38 %). Pelaajat aliarvostavat: vierasvoitto (arvio 31 %, pelaajat 22 %). Ylipelattu: kotivoitto (47 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -14083,7 +15305,7 @@
           "Oma arvio: 38 % — ottelun todennäköisin lopputulos"
          ],
          "cons": [
-          "46 % pelaajista veikkaa tätä (oma arvio 38 %), joten voitto jaetaan monen kanssa"
+          "47 % pelaajista veikkaa tätä (oma arvio 38 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -14107,7 +15329,7 @@
          ],
          "pros": [
           "Oma arvio: 31 %",
-          "Vain 23 % pelaajista veikkaa tätä (oma arvio 31 %), joten voitto jaetaan harvempien kesken"
+          "Vain 22 % pelaajista veikkaa tätä (oma arvio 31 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": []
         }
@@ -14122,7 +15344,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-20T10:03:21.884Z",
    "freshness": {
-    "crowd": "2026-12-20T10:03:01.507Z",
+    "crowd": "2026-12-20T15:40:31.557Z",
     "odds": "2026-12-20T10:03:21.884Z",
     "tables": "2026-12-20T10:03:22.192Z",
     "absences": "2026-12-20T10:03:22.192Z",
@@ -22664,7 +23886,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-19T09:59:04.168Z",
    "freshness": {
-    "crowd": "2026-12-20T10:03:01.505Z",
+    "crowd": "2026-12-20T15:40:31.555Z",
     "odds": "2026-12-19T09:59:04.168Z",
     "tables": "2026-12-18T20:47:08.844Z",
     "absences": "2026-12-19T09:59:04.464Z",
@@ -35491,7 +36713,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-18T16:29:36.760Z",
    "freshness": {
-    "crowd": "2026-12-20T10:03:01.515Z",
+    "crowd": "2026-12-20T15:40:31.563Z",
     "odds": "2026-12-18T16:29:36.760Z",
     "tables": "2026-12-18T16:29:37.077Z",
     "absences": "2026-12-18T16:29:37.077Z",
