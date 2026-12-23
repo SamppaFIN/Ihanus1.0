@@ -116,6 +116,18 @@ describe('nimien täsmäytys', () => {
     expect(bestMatch('Mancheste.C', ['Manchester City', 'Manchester United', 'Leeds'])?.candidate).toBe('Manchester City');
   });
 
+  it.each([
+    ['KRC Genk', 'Genk'],
+    ['KAA Gent', 'Gent'],
+    ['Royal Antwe', 'Antwerp'],
+    ['Zulte Wareg', 'Waregem'],
+    ['KV Mechelen', 'KV Mechelen'],
+    ['Hella.Veron', 'Verona'],
+  ])('Belgia/Italia: %s → %s (BetExplorerin nimet)', (yle, expected) => {
+    const names = ['Anderlecht', 'St. Truiden', 'Genk', 'Lommel SK', 'Gent', 'Antwerp', 'KV Mechelen', 'Waregem', 'Sampdoria', 'Verona', 'L.R. Vicenza'];
+    expect(bestMatch(yle, names)?.candidate).toBe(expected);
+  });
+
   it('epäselvä nimi → null (ei arvata)', () => {
     expect(bestMatch('Manchester', epl)).toBeNull();
   });

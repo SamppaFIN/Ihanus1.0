@@ -28,6 +28,12 @@ const ALIASES: Record<string, string> = {
   'burto albio': 'burton',
   'newport co': 'newport',
   'oldham ath': 'oldham',
+  // Belgia ja Italia: Ylen (katkaistu) virallinen nimi → BetExplorerin lyhyt nimi
+  'krc genk': 'genk',
+  'kaa gent': 'gent',
+  'royal antwe': 'antwerp',
+  'zulte wareg': 'waregem',
+  'hella veron': 'verona',
 };
 
 // Ylen Teksti-TV käyttää suomenkielisiä maanimiä (maaottelut): kerroinlähteessä ne ovat englanniksi.
