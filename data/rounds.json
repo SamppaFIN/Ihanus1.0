@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T10:17:01.518Z",
+ "generatedAt": "2026-12-23T10:28:15.077Z",
  "today": "2026-12-23",
  "budgetEur": 40,
  "assumptions": {
@@ -458,28 +458,34 @@
       0.09
      ],
      "crowdEstimated": false,
-     "market": null,
+     "market": [
+      0.6852362607297027,
+      0.1843325613658849,
+      0.13043117790441236
+     ],
      "model": null,
      "p": [
-      0.73,
-      0.18,
-      0.09
+      0.6925902502396722,
+      0.183893459660596,
+      0.12351629009973177
      ],
-     "basis": "crowd",
+     "basis": "market",
      "pLow": null,
      "ratio": [
-      1,
-      1,
-      1
+      0.9487537674516059,
+      1.0216303314477557,
+      1.372403223330353
      ],
      "result": null,
      "explain": {
-      "headline": "Ei omaa tietoa tästä ottelusta",
-      "tone": "neutral",
+      "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
+      "tone": "good",
       "lines": [
+       "Meidän arvio: kotivoitto 69 %, tasapeli 18 %, vierasvoitto 12 %. Todennäköisin tulos on kotivoitto, noin 7 kertaa kymmenestä.",
+       "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Genk - Lommel SK). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
        "Pelaajat veikkaavat: kotivoitto 73 %, tasapeli 18 %, vierasvoitto 9 %.",
-       "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
-       "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
+       "Vierasvoitto: vain 9 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 12 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
       "sources": [
@@ -488,9 +494,60 @@
         "url": "https://yle.fi/tekstitv/txt/479_0001.htm",
         "what": "pelaajien osuudet (peliprosentit)",
         "note": "Eri kierrokset ovat sivun alasivuilla."
+       },
+       {
+        "label": "BetExplorer, belgium / jupiler-pro-league",
+        "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/genk-lommel-sk/rqRmLUiC/",
+        "what": "vedonvälittäjän kertoimet"
        }
       ],
-      "quick": null
+      "quick": {
+       "summary": "Todennäköisin: kotivoitto (69 %). Pelaajat aliarvostavat: vierasvoitto (arvio 12 %, pelaajat 9 %).",
+       "signs": [
+        {
+         "sign": "1",
+         "label": "Kotivoitto",
+         "tags": [
+          {
+           "text": "todennäköisin",
+           "tone": "neutral"
+          }
+         ],
+         "pros": [
+          "Oma arvio: 69 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 69 %"
+         ],
+         "cons": []
+        },
+        {
+         "sign": "X",
+         "label": "Tasapeli",
+         "tags": [],
+         "pros": [],
+         "cons": [
+          "Oma arvio vain 18 %",
+          "Toinen joukkue on selvä suosikki, tasapeli on epätodennäköisempi"
+         ]
+        },
+        {
+         "sign": "2",
+         "label": "Vierasvoitto",
+         "tags": [
+          {
+           "text": "pelaajat aliarvostavat",
+           "tone": "good"
+          }
+         ],
+         "pros": [
+          "Vain 9 % pelaajista veikkaa tätä (oma arvio 12 %), joten voitto jaetaan harvempien kesken"
+         ],
+         "cons": [
+          "Oma arvio vain 12 %",
+          "Kertoimet antavat vain 13 %"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -503,28 +560,36 @@
       0.08
      ],
      "crowdEstimated": false,
-     "market": null,
+     "market": [
+      0.5555332879073309,
+      0.2438574692372439,
+      0.20060924285542506
+     ],
      "model": null,
      "p": [
-      0.73,
-      0.19,
-      0.08
+      0.5855391876454055,
+      0.23764717488194312,
+      0.17681363747265144
      ],
-     "basis": "crowd",
+     "basis": "market",
      "pLow": null,
      "ratio": [
-      1,
-      1,
-      1
+      0.8021084762265829,
+      1.2507746046418058,
+      2.210170468408143
      ],
      "result": null,
      "explain": {
-      "headline": "Ei omaa tietoa tästä ottelusta",
-      "tone": "neutral",
+      "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
+      "tone": "good",
       "lines": [
+       "Meidän arvio: kotivoitto 59 %, tasapeli 24 %, vierasvoitto 18 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
+       "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Gent - Antwerp). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
        "Pelaajat veikkaavat: kotivoitto 73 %, tasapeli 19 %, vierasvoitto 8 %.",
-       "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
-       "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
+       "Vierasvoitto: vain 8 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 18 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Tasapeli: vain 19 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 24 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 73 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 59 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
       "sources": [
@@ -533,9 +598,69 @@
         "url": "https://yle.fi/tekstitv/txt/479_0001.htm",
         "what": "pelaajien osuudet (peliprosentit)",
         "note": "Eri kierrokset ovat sivun alasivuilla."
+       },
+       {
+        "label": "BetExplorer, belgium / jupiler-pro-league",
+        "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/gent-antwerp/jBRhCZ8s/",
+        "what": "vedonvälittäjän kertoimet"
        }
       ],
-      "quick": null
+      "quick": {
+       "summary": "Todennäköisin: kotivoitto (59 %). Pelaajat aliarvostavat: tasapeli (arvio 24 %, pelaajat 19 %) ja vierasvoitto (arvio 18 %, pelaajat 8 %). Ylipelattu: kotivoitto (73 % pelaajista veikkaa).",
+       "signs": [
+        {
+         "sign": "1",
+         "label": "Kotivoitto",
+         "tags": [
+          {
+           "text": "todennäköisin",
+           "tone": "neutral"
+          },
+          {
+           "text": "ylipelattu",
+           "tone": "warn"
+          }
+         ],
+         "pros": [
+          "Oma arvio: 59 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 56 %"
+         ],
+         "cons": [
+          "73 % pelaajista veikkaa tätä (oma arvio 59 %), joten voitto jaetaan monen kanssa"
+         ]
+        },
+        {
+         "sign": "X",
+         "label": "Tasapeli",
+         "tags": [
+          {
+           "text": "pelaajat aliarvostavat",
+           "tone": "good"
+          }
+         ],
+         "pros": [
+          "Vain 19 % pelaajista veikkaa tätä (oma arvio 24 %), joten voitto jaetaan harvempien kesken"
+         ],
+         "cons": []
+        },
+        {
+         "sign": "2",
+         "label": "Vierasvoitto",
+         "tags": [
+          {
+           "text": "pelaajat aliarvostavat",
+           "tone": "good"
+          }
+         ],
+         "pros": [
+          "Vain 8 % pelaajista veikkaa tätä (oma arvio 18 %), joten voitto jaetaan harvempien kesken"
+         ],
+         "cons": [
+          "Oma arvio vain 18 %"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -548,28 +673,34 @@
       0.41
      ],
      "crowdEstimated": false,
-     "market": null,
+     "market": [
+      0.33134821096240674,
+      0.2679186962924603,
+      0.40073309274513297
+     ],
      "model": null,
      "p": [
-      0.35,
-      0.24,
-      0.41
+      0.334173685348217,
+      0.26360543501726513,
+      0.40222087963451797
      ],
-     "basis": "crowd",
+     "basis": "market",
      "pLow": null,
      "ratio": [
-      1,
-      1,
-      1
+      0.9547819581377629,
+      1.0983559792386048,
+      0.9810265356939464
      ],
      "result": null,
      "explain": {
-      "headline": "Ei omaa tietoa tästä ottelusta",
+      "headline": "Pelaajat ja meidän arvio ovat samaa mieltä",
       "tone": "neutral",
       "lines": [
+       "Meidän arvio: kotivoitto 33 %, tasapeli 26 %, vierasvoitto 40 %. Todennäköisin tulos on vierasvoitto, noin 4 kertaa kymmenestä.",
+       "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: KV Mechelen - Waregem). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
        "Pelaajat veikkaavat: kotivoitto 35 %, tasapeli 24 %, vierasvoitto 41 %.",
-       "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
-       "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
+       "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
+       "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
       "sources": [
@@ -578,9 +709,51 @@
         "url": "https://yle.fi/tekstitv/txt/479_0001.htm",
         "what": "pelaajien osuudet (peliprosentit)",
         "note": "Eri kierrokset ovat sivun alasivuilla."
+       },
+       {
+        "label": "BetExplorer, belgium / jupiler-pro-league",
+        "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-waregem/vFWG6VxJ/",
+        "what": "vedonvälittäjän kertoimet"
        }
       ],
-      "quick": null
+      "quick": {
+       "summary": "Todennäköisin: vierasvoitto (40 %).",
+       "signs": [
+        {
+         "sign": "1",
+         "label": "Kotivoitto",
+         "tags": [],
+         "pros": [
+          "Oma arvio: 33 %"
+         ],
+         "cons": []
+        },
+        {
+         "sign": "X",
+         "label": "Tasapeli",
+         "tags": [],
+         "pros": [
+          "Joukkueet ovat arviossamme lähes yhtä vahvat"
+         ],
+         "cons": []
+        },
+        {
+         "sign": "2",
+         "label": "Vierasvoitto",
+         "tags": [
+          {
+           "text": "todennäköisin",
+           "tone": "neutral"
+          }
+         ],
+         "pros": [
+          "Oma arvio: 40 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 40 %"
+         ],
+         "cons": []
+        }
+       ]
+      }
      }
     },
     {
@@ -1124,28 +1297,35 @@
       0.21
      ],
      "crowdEstimated": false,
-     "market": null,
+     "market": [
+      0.32828116419549697,
+      0.29922020867655136,
+      0.37249862712795156
+     ],
      "model": null,
      "p": [
-      0.46,
-      0.33,
-      0.21
+      0.34853383359778617,
+      0.3064725433886684,
+      0.34499362301354525
      ],
-     "basis": "crowd",
+     "basis": "market",
      "pLow": null,
      "ratio": [
-      1,
-      1,
-      1
+      0.757682246951709,
+      0.9287046769353587,
+      1.6428267762549775
      ],
      "result": null,
      "explain": {
-      "headline": "Ei omaa tietoa tästä ottelusta",
-      "tone": "neutral",
+      "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
+      "tone": "good",
       "lines": [
+       "Meidän arvio: kotivoitto 35 %, tasapeli 31 %, vierasvoitto 34 %. Todennäköisin tulos on kotivoitto, noin 3 kertaa kymmenestä.",
+       "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Sampdoria - Verona). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
        "Pelaajat veikkaavat: kotivoitto 46 %, tasapeli 33 %, vierasvoitto 21 %.",
-       "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
-       "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
+       "Vierasvoitto: vain 21 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 34 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Kotivoitto: 46 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 35 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
       "sources": [
@@ -1154,9 +1334,67 @@
         "url": "https://yle.fi/tekstitv/txt/479_0001.htm",
         "what": "pelaajien osuudet (peliprosentit)",
         "note": "Eri kierrokset ovat sivun alasivuilla."
+       },
+       {
+        "label": "BetExplorer, italy / serie-b",
+        "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-verona/hrlWUR74/",
+        "what": "vedonvälittäjän kertoimet"
        }
       ],
-      "quick": null
+      "quick": {
+       "summary": "Todennäköisimmät: kotivoitto ja vierasvoitto (noin 35 %). Pelaajat aliarvostavat: vierasvoitto (arvio 34 %, pelaajat 21 %). Ylipelattu: kotivoitto (46 % pelaajista veikkaa).",
+       "signs": [
+        {
+         "sign": "1",
+         "label": "Kotivoitto",
+         "tags": [
+          {
+           "text": "yksi todennäköisimmistä",
+           "tone": "neutral"
+          },
+          {
+           "text": "ylipelattu",
+           "tone": "warn"
+          }
+         ],
+         "pros": [
+          "Oma arvio: 35 % — yksi ottelun todennäköisimmistä lopputuloksista"
+         ],
+         "cons": [
+          "46 % pelaajista veikkaa tätä (oma arvio 35 %), joten voitto jaetaan monen kanssa"
+         ]
+        },
+        {
+         "sign": "X",
+         "label": "Tasapeli",
+         "tags": [],
+         "pros": [
+          "Oma arvio: 31 %",
+          "Joukkueet ovat arviossamme lähes yhtä vahvat"
+         ],
+         "cons": []
+        },
+        {
+         "sign": "2",
+         "label": "Vierasvoitto",
+         "tags": [
+          {
+           "text": "yksi todennäköisimmistä",
+           "tone": "neutral"
+          },
+          {
+           "text": "pelaajat aliarvostavat",
+           "tone": "good"
+          }
+         ],
+         "pros": [
+          "Oma arvio: 34 % — yksi ottelun todennäköisimmistä lopputuloksista",
+          "Vain 21 % pelaajista veikkaa tätä (oma arvio 34 %), joten voitto jaetaan harvempien kesken"
+         ],
+         "cons": []
+        }
+       ]
+      }
      }
     }
    ],
@@ -1164,25 +1402,30 @@
    "path": [],
    "prizes": null,
    "calibration": null,
-   "oddsFetchedAt": "2026-12-23T10:14:08.792Z",
+   "oddsFetchedAt": "2026-12-23T10:26:42.422Z",
    "freshness": {
     "crowd": "2026-12-23T10:13:56.692Z",
-    "odds": "2026-12-23T10:14:08.792Z",
-    "tables": "2026-12-23T10:14:54.878Z",
-    "absences": "2026-12-23T10:16:41.767Z",
+    "odds": "2026-12-23T10:26:42.422Z",
+    "tables": "2026-12-23T10:26:42.792Z",
+    "absences": "2026-12-23T10:27:54.956Z",
     "sheet": null
    },
    "insights": {
     "couponId": "2026-12-27-sunnuntaivakio-2",
-    "fetchedAt": "2026-12-23T10:16:41.767Z",
+    "fetchedAt": "2026-12-23T10:27:54.956Z",
     "updated": {
-     "tables": "2026-12-23T10:14:54.878Z",
-     "absences": "2026-12-23T10:16:41.767Z"
+     "tables": "2026-12-23T10:26:42.792Z",
+     "absences": "2026-12-23T10:27:54.956Z"
     },
     "sources": [
      {
       "label": "BetExplorer — Valioliiga (taulukot, tulokset)",
       "url": "https://www.betexplorer.com/football/england/premier-league/results/",
+      "part": "tables"
+     },
+     {
+      "label": "BetExplorer — belgium/jupiler-pro-league (taulukot, tulokset)",
+      "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/results/",
       "part": "tables"
      },
      {
@@ -1212,6 +1455,7 @@
      }
     ],
     "notes": [
+     "belgium/jupiler-pro-league: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
      "portugal/liga-portugal: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
      "italy/serie-b: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
      "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
@@ -1219,6 +1463,7 @@
     "notesBy": {
      "tables": [],
      "absences": [
+      "belgium/jupiler-pro-league: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "portugal/liga-portugal: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "italy/serie-b: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
@@ -3986,6 +4231,1777 @@
         "firstSeen": null
        }
       ]
+     },
+     {
+      "n": 4,
+      "league": "belgium/jupiler-pro-league",
+      "leagueLabel": "belgium/jupiler-pro-league",
+      "home": {
+       "name": "Genk",
+       "pos": 6,
+       "played": 15,
+       "w": 6,
+       "d": 4,
+       "l": 5,
+       "gf": 27,
+       "ga": 22,
+       "pts": 22,
+       "venue": {
+        "kind": "home",
+        "pos": 5,
+        "played": 7,
+        "w": 5,
+        "d": 1,
+        "l": 1,
+        "gf": 16,
+        "ga": 6,
+        "pts": 16
+       },
+       "season": {
+        "all": {
+         "pos": 6,
+         "played": 15,
+         "w": 6,
+         "d": 4,
+         "l": 5,
+         "gf": 27,
+         "ga": 22,
+         "pts": 22
+        },
+        "home": {
+         "pos": 5,
+         "played": 7,
+         "w": 5,
+         "d": 1,
+         "l": 1,
+         "gf": 16,
+         "ga": 6,
+         "pts": 16
+        },
+        "away": {
+         "pos": 12,
+         "played": 8,
+         "w": 1,
+         "d": 3,
+         "l": 4,
+         "gf": 11,
+         "ga": 16,
+         "pts": 6
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-12-19",
+         "venue": "V",
+         "opp": "Charleroi",
+         "gf": 3,
+         "ga": 2,
+         "res": "V",
+         "oppPos": 4,
+         "oppVenue": "K",
+         "oppVenuePos": 7,
+         "ownPos": 7,
+         "oppVenueGf": 17,
+         "oppVenueGa": 10,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/charleroi-genk/hhs835Q9/"
+        },
+        {
+         "date": "2026-12-11",
+         "venue": "K",
+         "opp": "Leuven",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 14,
+         "oppVenue": "V",
+         "oppVenuePos": 14,
+         "ownPos": 7,
+         "oppVenueGf": 4,
+         "oppVenueGa": 10,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/genk-leuven/Usryk6BG/"
+        },
+        {
+         "date": "2026-10-31",
+         "venue": "V",
+         "opp": "KV Mechelen",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 15,
+         "oppVenue": "K",
+         "oppVenuePos": 16,
+         "ownPos": 5,
+         "oppVenueGf": 7,
+         "oppVenueGa": 11,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-genk/bwCXfJLG/"
+        }
+       ],
+       "formPts": 7,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-19",
+         "venue": "V",
+         "opp": "Charleroi",
+         "gf": 3,
+         "ga": 2,
+         "res": "V",
+         "oppPos": 4,
+         "oppVenue": "K",
+         "oppVenuePos": 7,
+         "ownPos": 7,
+         "oppVenueGf": 17,
+         "oppVenueGa": 10,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/charleroi-genk/hhs835Q9/"
+        },
+        {
+         "date": "2026-12-11",
+         "venue": "K",
+         "opp": "Leuven",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 14,
+         "oppVenue": "V",
+         "oppVenuePos": 14,
+         "ownPos": 7,
+         "oppVenueGf": 4,
+         "oppVenueGa": 10,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/genk-leuven/Usryk6BG/"
+        },
+        {
+         "date": "2026-11-29",
+         "venue": "V",
+         "opp": "St. Truiden",
+         "gf": 3,
+         "ga": 3,
+         "res": "T",
+         "oppPos": 14,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 6,
+         "oppVenueGf": 10,
+         "oppVenueGa": 9,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/st-truiden-genk/OKBsd21n/"
+        },
+        {
+         "date": "2026-11-21",
+         "venue": "K",
+         "opp": "RAAL La Louviere",
+         "gf": 3,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 17,
+         "oppVenue": "V",
+         "oppVenuePos": 18,
+         "ownPos": 7,
+         "oppVenueGf": 3,
+         "oppVenueGa": 15,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/genk-raal-la-louviere/viCcmYIE/"
+        },
+        {
+         "date": "2026-11-08",
+         "venue": "V",
+         "opp": "Royale Union SG",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 3,
+         "oppVenue": "K",
+         "oppVenuePos": 6,
+         "ownPos": 7,
+         "oppVenueGf": 14,
+         "oppVenueGa": 3,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/royale-union-sg-genk/U5OOEDCk/"
+        },
+        {
+         "date": "2026-10-31",
+         "venue": "V",
+         "opp": "KV Mechelen",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 15,
+         "oppVenue": "K",
+         "oppVenuePos": 16,
+         "ownPos": 5,
+         "oppVenueGf": 7,
+         "oppVenueGa": 11,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-genk/bwCXfJLG/"
+        },
+        {
+         "date": "2026-10-25",
+         "venue": "K",
+         "opp": "St. Liege",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 9,
+         "oppVenue": "V",
+         "oppVenuePos": 10,
+         "ownPos": 7,
+         "oppVenueGf": 8,
+         "oppVenueGa": 10,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/genk-st-liege/hMIoSToD/"
+        },
+        {
+         "date": "2026-10-10",
+         "venue": "K",
+         "opp": "Kortrijk",
+         "gf": 3,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 18,
+         "oppVenue": "V",
+         "oppVenuePos": 16,
+         "ownPos": 10,
+         "oppVenueGf": 0,
+         "oppVenueGa": 7,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/genk-kortrijk/2kX2lxm9/"
+        },
+        {
+         "date": "2026-09-20",
+         "venue": "V",
+         "opp": "Club Brugge KV",
+         "gf": 0,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 4,
+         "oppVenue": "K",
+         "oppVenuePos": 3,
+         "ownPos": 8,
+         "oppVenueGf": 7,
+         "oppVenueGa": 1,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/club-brugge-genk/jZBTnPB4/"
+        },
+        {
+         "date": "2026-09-13",
+         "venue": "K",
+         "opp": "Gent",
+         "gf": 1,
+         "ga": 1,
+         "res": "T",
+         "oppPos": 2,
+         "oppVenue": "V",
+         "oppVenuePos": 2,
+         "ownPos": 9,
+         "oppVenueGf": 5,
+         "oppVenueGa": 1,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/genk-gent/4vy9N8rg/"
+        }
+       ],
+       "expected": 5,
+       "surprises": 3,
+       "drawsWeaker": 1,
+       "drawsStronger": 1,
+       "predictability": 0.6,
+       "volatility": 5.5,
+       "seasonChar": {
+        "rated": 11,
+        "expected": 5,
+        "surprises": 3,
+        "drawsWeaker": 2,
+        "drawsStronger": 1
+       }
+      },
+      "away": {
+       "name": "Lommel SK",
+       "pos": 10,
+       "played": 15,
+       "w": 4,
+       "d": 6,
+       "l": 5,
+       "gf": 20,
+       "ga": 20,
+       "pts": 18,
+       "venue": {
+        "kind": "away",
+        "pos": 6,
+        "played": 7,
+        "w": 2,
+        "d": 4,
+        "l": 1,
+        "gf": 10,
+        "ga": 12,
+        "pts": 10
+       },
+       "season": {
+        "all": {
+         "pos": 10,
+         "played": 15,
+         "w": 4,
+         "d": 6,
+         "l": 5,
+         "gf": 20,
+         "ga": 20,
+         "pts": 18
+        },
+        "home": {
+         "pos": 15,
+         "played": 8,
+         "w": 2,
+         "d": 2,
+         "l": 4,
+         "gf": 10,
+         "ga": 8,
+         "pts": 8
+        },
+        "away": {
+         "pos": 6,
+         "played": 7,
+         "w": 2,
+         "d": 4,
+         "l": 1,
+         "gf": 10,
+         "ga": 12,
+         "pts": 10
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-11-28",
+         "venue": "K",
+         "opp": "Waregem",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 15,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 8,
+         "oppVenueGf": 5,
+         "oppVenueGa": 12,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-waregem/nwJ2qPHt/"
+        },
+        {
+         "date": "2026-11-22",
+         "venue": "K",
+         "opp": "St. Liege",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 8,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 7,
+         "oppVenueGf": 9,
+         "oppVenueGa": 12,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-st-liege/CpKBPUQ7/"
+        },
+        {
+         "date": "2026-11-01",
+         "venue": "K",
+         "opp": "Gent",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 3,
+         "oppVenue": "V",
+         "oppVenuePos": 4,
+         "ownPos": 8,
+         "oppVenueGf": 8,
+         "oppVenueGa": 2,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-gent/2Z0BmyEj/"
+        },
+        {
+         "date": "2026-10-09",
+         "venue": "V",
+         "opp": "Beveren",
+         "gf": 3,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 10,
+         "oppVenue": "K",
+         "oppVenuePos": 4,
+         "ownPos": 12,
+         "oppVenueGf": 6,
+         "oppVenueGa": 0,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/sk-beveren-lommel-sk/AFzBnGHL/"
+        }
+       ],
+       "formPts": 3,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-19",
+         "venue": "K",
+         "opp": "RAAL La Louviere",
+         "gf": 3,
+         "ga": 3,
+         "res": "T",
+         "oppPos": 17,
+         "oppVenue": "V",
+         "oppVenuePos": 16,
+         "ownPos": 9,
+         "oppVenueGf": 5,
+         "oppVenueGa": 18,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-raal-la-louviere/W47mqyue/"
+        },
+        {
+         "date": "2026-12-12",
+         "venue": "V",
+         "opp": "Kortrijk",
+         "gf": 1,
+         "ga": 1,
+         "res": "T",
+         "oppPos": 18,
+         "oppVenue": "K",
+         "oppVenuePos": 18,
+         "ownPos": 8,
+         "oppVenueGf": 3,
+         "oppVenueGa": 12,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kortrijk-lommel-sk/ADoLhlCi/"
+        },
+        {
+         "date": "2026-11-28",
+         "venue": "K",
+         "opp": "Waregem",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 15,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 8,
+         "oppVenueGf": 5,
+         "oppVenueGa": 12,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-waregem/nwJ2qPHt/"
+        },
+        {
+         "date": "2026-11-22",
+         "venue": "K",
+         "opp": "St. Liege",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 8,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 7,
+         "oppVenueGf": 9,
+         "oppVenueGa": 12,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-st-liege/CpKBPUQ7/"
+        },
+        {
+         "date": "2026-11-07",
+         "venue": "V",
+         "opp": "Antwerp",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 12,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 8,
+         "oppVenueGf": 10,
+         "oppVenueGa": 11,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/antwerp-lommel-sk/bNXhKZlS/"
+        },
+        {
+         "date": "2026-11-01",
+         "venue": "K",
+         "opp": "Gent",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 3,
+         "oppVenue": "V",
+         "oppVenuePos": 4,
+         "ownPos": 8,
+         "oppVenueGf": 8,
+         "oppVenueGa": 2,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-gent/2Z0BmyEj/"
+        },
+        {
+         "date": "2026-10-24",
+         "venue": "V",
+         "opp": "Leuven",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 15,
+         "oppVenue": "K",
+         "oppVenuePos": 14,
+         "ownPos": 10,
+         "oppVenueGf": 4,
+         "oppVenueGa": 6,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/leuven-lommel-sk/Gbd3pB1s/"
+        },
+        {
+         "date": "2026-10-09",
+         "venue": "V",
+         "opp": "Beveren",
+         "gf": 3,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 10,
+         "oppVenue": "K",
+         "oppVenuePos": 4,
+         "ownPos": 12,
+         "oppVenueGf": 6,
+         "oppVenueGa": 0,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/sk-beveren-lommel-sk/AFzBnGHL/"
+        },
+        {
+         "date": "2026-09-19",
+         "venue": "K",
+         "opp": "KV Mechelen",
+         "gf": 0,
+         "ga": 0,
+         "res": "T",
+         "oppPos": 16,
+         "oppVenue": "V",
+         "oppVenuePos": 14,
+         "ownPos": 12,
+         "oppVenueGf": 2,
+         "oppVenueGa": 6,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-kv-mechelen/fVK4W3RN/"
+        },
+        {
+         "date": "2026-09-12",
+         "venue": "V",
+         "opp": "Royale Union SG",
+         "gf": 0,
+         "ga": 5,
+         "res": "H",
+         "oppPos": 2,
+         "oppVenue": "K",
+         "oppVenuePos": 9,
+         "ownPos": 10,
+         "oppVenueGf": 3,
+         "oppVenueGa": 0,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/royale-union-sg-lommel-sk/foaq7mbC/"
+        }
+       ],
+       "expected": 1,
+       "surprises": 4,
+       "drawsWeaker": 5,
+       "drawsStronger": 0,
+       "predictability": -7.3,
+       "volatility": 8.2,
+       "seasonChar": {
+        "rated": 11,
+        "expected": 2,
+        "surprises": 4,
+        "drawsWeaker": 5,
+        "drawsStronger": 0
+       }
+      },
+      "homeAbsences": null,
+      "awayAbsences": null
+     },
+     {
+      "n": 5,
+      "league": "belgium/jupiler-pro-league",
+      "leagueLabel": "belgium/jupiler-pro-league",
+      "home": {
+       "name": "Gent",
+       "pos": 4,
+       "played": 15,
+       "w": 9,
+       "d": 2,
+       "l": 4,
+       "gf": 25,
+       "ga": 15,
+       "pts": 29,
+       "venue": {
+        "kind": "home",
+        "pos": 3,
+        "played": 7,
+        "w": 6,
+        "d": 1,
+        "l": 0,
+        "gf": 14,
+        "ga": 4,
+        "pts": 19
+       },
+       "season": {
+        "all": {
+         "pos": 4,
+         "played": 15,
+         "w": 9,
+         "d": 2,
+         "l": 4,
+         "gf": 25,
+         "ga": 15,
+         "pts": 29
+        },
+        "home": {
+         "pos": 3,
+         "played": 7,
+         "w": 6,
+         "d": 1,
+         "l": 0,
+         "gf": 14,
+         "ga": 4,
+         "pts": 19
+        },
+        "away": {
+         "pos": 5,
+         "played": 8,
+         "w": 3,
+         "d": 1,
+         "l": 4,
+         "gf": 11,
+         "ga": 11,
+         "pts": 10
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-12-20",
+         "venue": "V",
+         "opp": "Westerlo",
+         "gf": 2,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 15,
+         "oppVenue": "K",
+         "oppVenuePos": 16,
+         "ownPos": 3,
+         "oppVenueGf": 17,
+         "oppVenueGa": 21,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/westerlo-gent/Iudk3dWQ/"
+        },
+        {
+         "date": "2026-11-22",
+         "venue": "V",
+         "opp": "Beveren",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 8,
+         "ownPos": 3,
+         "oppVenueGf": 8,
+         "oppVenueGa": 5,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/sk-beveren-gent/I3xwT3Xa/"
+        },
+        {
+         "date": "2026-11-01",
+         "venue": "V",
+         "opp": "Lommel SK",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 8,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 3,
+         "oppVenueGf": 4,
+         "oppVenueGa": 2,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-gent/2Z0BmyEj/"
+        }
+       ],
+       "formPts": 4,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-20",
+         "venue": "V",
+         "opp": "Westerlo",
+         "gf": 2,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 15,
+         "oppVenue": "K",
+         "oppVenuePos": 16,
+         "ownPos": 3,
+         "oppVenueGf": 17,
+         "oppVenueGa": 21,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/westerlo-gent/Iudk3dWQ/"
+        },
+        {
+         "date": "2026-12-13",
+         "venue": "K",
+         "opp": "St. Truiden",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 14,
+         "oppVenue": "V",
+         "oppVenuePos": 11,
+         "ownPos": 4,
+         "oppVenueGf": 14,
+         "oppVenueGa": 15,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/gent-st-truiden/YwXEsO3j/"
+        },
+        {
+         "date": "2026-11-29",
+         "venue": "V",
+         "opp": "Royale Union SG",
+         "gf": 1,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 1,
+         "oppVenue": "K",
+         "oppVenuePos": 5,
+         "ownPos": 4,
+         "oppVenueGf": 15,
+         "oppVenueGa": 3,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/royale-union-sg-gent/WpFkftWb/"
+        },
+        {
+         "date": "2026-11-22",
+         "venue": "V",
+         "opp": "Beveren",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 8,
+         "ownPos": 3,
+         "oppVenueGf": 8,
+         "oppVenueGa": 5,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/sk-beveren-gent/I3xwT3Xa/"
+        },
+        {
+         "date": "2026-11-08",
+         "venue": "K",
+         "opp": "Kortrijk",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 18,
+         "oppVenue": "V",
+         "oppVenuePos": 16,
+         "ownPos": 4,
+         "oppVenueGf": 1,
+         "oppVenueGa": 11,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/gent-kortrijk/8jfD7d5M/"
+        },
+        {
+         "date": "2026-11-01",
+         "venue": "V",
+         "opp": "Lommel SK",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 8,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 3,
+         "oppVenueGf": 4,
+         "oppVenueGa": 2,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-gent/2Z0BmyEj/"
+        },
+        {
+         "date": "2026-10-25",
+         "venue": "K",
+         "opp": "Anderlecht",
+         "gf": 4,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 5,
+         "oppVenue": "V",
+         "oppVenuePos": 7,
+         "ownPos": 1,
+         "oppVenueGf": 3,
+         "oppVenueGa": 5,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/gent-anderlecht/AubJtT06/"
+        },
+        {
+         "date": "2026-10-10",
+         "venue": "V",
+         "opp": "Waregem",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "K",
+         "oppVenuePos": 9,
+         "ownPos": 2,
+         "oppVenueGf": 6,
+         "oppVenueGa": 2,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/waregem-gent/lh8hwffE/"
+        },
+        {
+         "date": "2026-09-18",
+         "venue": "K",
+         "opp": "St. Liege",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "V",
+         "oppVenuePos": 7,
+         "ownPos": 2,
+         "oppVenueGf": 7,
+         "oppVenueGa": 8,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/gent-st-liege/jFuXH4CU/"
+        },
+        {
+         "date": "2026-09-13",
+         "venue": "V",
+         "opp": "Genk",
+         "gf": 1,
+         "ga": 1,
+         "res": "T",
+         "oppPos": 9,
+         "oppVenue": "K",
+         "oppVenuePos": 6,
+         "ownPos": 2,
+         "oppVenueGf": 7,
+         "oppVenueGa": 2,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/genk-gent/4vy9N8rg/"
+        }
+       ],
+       "expected": 5,
+       "surprises": 3,
+       "drawsWeaker": 2,
+       "drawsStronger": 0,
+       "predictability": 0.4,
+       "volatility": 5.3,
+       "seasonChar": {
+        "rated": 11,
+        "expected": 6,
+        "surprises": 3,
+        "drawsWeaker": 2,
+        "drawsStronger": 0
+       }
+      },
+      "away": {
+       "name": "Antwerp",
+       "pos": 14,
+       "played": 15,
+       "w": 4,
+       "d": 4,
+       "l": 7,
+       "gf": 23,
+       "ga": 29,
+       "pts": 16,
+       "venue": {
+        "kind": "away",
+        "pos": 14,
+        "played": 7,
+        "w": 1,
+        "d": 2,
+        "l": 4,
+        "gf": 10,
+        "ga": 15,
+        "pts": 5
+       },
+       "season": {
+        "all": {
+         "pos": 14,
+         "played": 15,
+         "w": 4,
+         "d": 4,
+         "l": 7,
+         "gf": 23,
+         "ga": 29,
+         "pts": 16
+        },
+        "home": {
+         "pos": 10,
+         "played": 8,
+         "w": 3,
+         "d": 2,
+         "l": 3,
+         "gf": 13,
+         "ga": 14,
+         "pts": 11
+        },
+        "away": {
+         "pos": 14,
+         "played": 7,
+         "w": 1,
+         "d": 2,
+         "l": 4,
+         "gf": 10,
+         "ga": 15,
+         "pts": 5
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-12-18",
+         "venue": "K",
+         "opp": "Leuven",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 11,
+         "oppVenue": "V",
+         "oppVenuePos": 9,
+         "ownPos": 15,
+         "oppVenueGf": 6,
+         "oppVenueGa": 10,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/antwerp-leuven/U1lyfhgD/"
+        },
+        {
+         "date": "2026-11-01",
+         "venue": "V",
+         "opp": "Cercle Brugge KSV",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 18,
+         "oppVenue": "K",
+         "oppVenuePos": 18,
+         "ownPos": 11,
+         "oppVenueGf": 4,
+         "oppVenueGa": 9,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/cercle-brugge-antwerp/Qi8WzbUp/"
+        },
+        {
+         "date": "2026-10-24",
+         "venue": "K",
+         "opp": "Charleroi",
+         "gf": 3,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 3,
+         "oppVenue": "V",
+         "oppVenuePos": 2,
+         "ownPos": 13,
+         "oppVenueGf": 6,
+         "oppVenueGa": 1,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/antwerp-charleroi/CrHVVBnl/"
+        }
+       ],
+       "formPts": 6,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-18",
+         "venue": "K",
+         "opp": "Leuven",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 11,
+         "oppVenue": "V",
+         "oppVenuePos": 9,
+         "ownPos": 15,
+         "oppVenueGf": 6,
+         "oppVenueGa": 10,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/antwerp-leuven/U1lyfhgD/"
+        },
+        {
+         "date": "2026-12-12",
+         "venue": "V",
+         "opp": "RAAL La Louviere",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 17,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 15,
+         "oppVenueGf": 10,
+         "oppVenueGa": 9,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/raal-la-louviere-antwerp/0pP05Rec/"
+        },
+        {
+         "date": "2026-11-29",
+         "venue": "K",
+         "opp": "Anderlecht",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 5,
+         "oppVenue": "V",
+         "oppVenuePos": 8,
+         "ownPos": 15,
+         "oppVenueGf": 4,
+         "oppVenueGa": 10,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/antwerp-anderlecht/dEwgPLWO/"
+        },
+        {
+         "date": "2026-11-21",
+         "venue": "V",
+         "opp": "Waregem",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 15,
+         "oppVenue": "K",
+         "oppVenuePos": 17,
+         "ownPos": 14,
+         "oppVenueGf": 8,
+         "oppVenueGa": 8,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/waregem-antwerp/QTL3Rjde/"
+        },
+        {
+         "date": "2026-11-07",
+         "venue": "K",
+         "opp": "Lommel SK",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 8,
+         "oppVenue": "V",
+         "oppVenuePos": 5,
+         "ownPos": 12,
+         "oppVenueGf": 7,
+         "oppVenueGa": 9,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/antwerp-lommel-sk/bNXhKZlS/"
+        },
+        {
+         "date": "2026-11-01",
+         "venue": "V",
+         "opp": "Cercle Brugge KSV",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 18,
+         "oppVenue": "K",
+         "oppVenuePos": 18,
+         "ownPos": 11,
+         "oppVenueGf": 4,
+         "oppVenueGa": 9,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/cercle-brugge-antwerp/Qi8WzbUp/"
+        },
+        {
+         "date": "2026-10-24",
+         "venue": "K",
+         "opp": "Charleroi",
+         "gf": 3,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 3,
+         "oppVenue": "V",
+         "oppVenuePos": 2,
+         "ownPos": 13,
+         "oppVenueGf": 6,
+         "oppVenueGa": 1,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/antwerp-charleroi/CrHVVBnl/"
+        },
+        {
+         "date": "2026-10-11",
+         "venue": "V",
+         "opp": "Westerlo",
+         "gf": 1,
+         "ga": 5,
+         "res": "H",
+         "oppPos": 10,
+         "oppVenue": "K",
+         "oppVenuePos": 13,
+         "ownPos": 13,
+         "oppVenueGf": 7,
+         "oppVenueGa": 9,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/westerlo-antwerp/h2KluY9e/"
+        },
+        {
+         "date": "2026-09-20",
+         "venue": "K",
+         "opp": "Royale Union SG",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 3,
+         "oppVenue": "V",
+         "oppVenuePos": 1,
+         "ownPos": 12,
+         "oppVenueGf": 11,
+         "oppVenueGa": 3,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/antwerp-royale-union-sg/jFLZQsko/"
+        },
+        {
+         "date": "2026-09-13",
+         "venue": "V",
+         "opp": "Club Brugge KV",
+         "gf": 1,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 3,
+         "oppVenue": "K",
+         "oppVenuePos": 8,
+         "ownPos": 11,
+         "oppVenueGf": 4,
+         "oppVenueGa": 0,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/club-brugge-antwerp/dEX0PUDt/"
+        }
+       ],
+       "expected": 4,
+       "surprises": 3,
+       "drawsWeaker": 2,
+       "drawsStronger": 1,
+       "predictability": -0.6,
+       "volatility": 5.8,
+       "seasonChar": {
+        "rated": 11,
+        "expected": 5,
+        "surprises": 3,
+        "drawsWeaker": 2,
+        "drawsStronger": 1
+       }
+      },
+      "homeAbsences": null,
+      "awayAbsences": null
+     },
+     {
+      "n": 6,
+      "league": "belgium/jupiler-pro-league",
+      "leagueLabel": "belgium/jupiler-pro-league",
+      "home": {
+       "name": "KV Mechelen",
+       "pos": 16,
+       "played": 15,
+       "w": 3,
+       "d": 4,
+       "l": 8,
+       "gf": 16,
+       "ga": 33,
+       "pts": 13,
+       "venue": {
+        "kind": "home",
+        "pos": 17,
+        "played": 7,
+        "w": 2,
+        "d": 1,
+        "l": 4,
+        "gf": 9,
+        "ga": 20,
+        "pts": 7
+       },
+       "season": {
+        "all": {
+         "pos": 16,
+         "played": 15,
+         "w": 3,
+         "d": 4,
+         "l": 8,
+         "gf": 16,
+         "ga": 33,
+         "pts": 13
+        },
+        "home": {
+         "pos": 17,
+         "played": 7,
+         "w": 2,
+         "d": 1,
+         "l": 4,
+         "gf": 9,
+         "ga": 20,
+         "pts": 7
+        },
+        "away": {
+         "pos": 13,
+         "played": 8,
+         "w": 1,
+         "d": 3,
+         "l": 4,
+         "gf": 7,
+         "ga": 13,
+         "pts": 6
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-11-07",
+         "venue": "V",
+         "opp": "Leuven",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 14,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 10,
+         "oppVenueGf": 6,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/leuven-kv-mechelen/vZpq2zTq/"
+        },
+        {
+         "date": "2026-10-31",
+         "venue": "K",
+         "opp": "Genk",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 5,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 15,
+         "oppVenueGf": 5,
+         "oppVenueGa": 9,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-genk/bwCXfJLG/"
+        },
+        {
+         "date": "2026-10-11",
+         "venue": "K",
+         "opp": "St. Truiden",
+         "gf": 4,
+         "ga": 3,
+         "res": "V",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 9,
+         "ownPos": 17,
+         "oppVenueGf": 7,
+         "oppVenueGa": 6,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-st-truiden/2Vt9SfQk/"
+        },
+        {
+         "date": "2026-09-05",
+         "venue": "K",
+         "opp": "Westerlo",
+         "gf": 0,
+         "ga": 4,
+         "res": "H",
+         "oppPos": 16,
+         "oppVenue": "V",
+         "oppVenuePos": 17,
+         "ownPos": 14,
+         "oppVenueGf": 2,
+         "oppVenueGa": 7,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-westerlo/bNsNfJ8k/"
+        }
+       ],
+       "formPts": 1,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-19",
+         "venue": "V",
+         "opp": "Beveren",
+         "gf": 1,
+         "ga": 1,
+         "res": "T",
+         "oppPos": 10,
+         "oppVenue": "K",
+         "oppVenuePos": 6,
+         "ownPos": 16,
+         "oppVenueGf": 12,
+         "oppVenueGa": 5,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/sk-beveren-kv-mechelen/lOnLczfl/"
+        },
+        {
+         "date": "2026-12-13",
+         "venue": "K",
+         "opp": "Royale Union SG",
+         "gf": 0,
+         "ga": 4,
+         "res": "H",
+         "oppPos": 1,
+         "oppVenue": "V",
+         "oppVenuePos": 1,
+         "ownPos": 16,
+         "oppVenueGf": 16,
+         "oppVenueGa": 4,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-royale-union-sg/x8oqmptT/"
+        },
+        {
+         "date": "2026-11-28",
+         "venue": "V",
+         "opp": "Cercle Brugge KSV",
+         "gf": 1,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 14,
+         "oppVenue": "K",
+         "oppVenuePos": 16,
+         "ownPos": 16,
+         "oppVenueGf": 7,
+         "oppVenueGa": 10,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/cercle-brugge-kv-mechelen/88yYyaGU/"
+        },
+        {
+         "date": "2026-11-21",
+         "venue": "K",
+         "opp": "Club Brugge KV",
+         "gf": 1,
+         "ga": 5,
+         "res": "H",
+         "oppPos": 2,
+         "oppVenue": "V",
+         "oppVenuePos": 3,
+         "ownPos": 12,
+         "oppVenueGf": 13,
+         "oppVenueGa": 5,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-club-brugge/AwZUUP2m/"
+        },
+        {
+         "date": "2026-11-07",
+         "venue": "V",
+         "opp": "Leuven",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 14,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 10,
+         "oppVenueGf": 6,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/leuven-kv-mechelen/vZpq2zTq/"
+        },
+        {
+         "date": "2026-11-04",
+         "venue": "V",
+         "opp": "Kortrijk",
+         "gf": 3,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 18,
+         "oppVenue": "K",
+         "oppVenuePos": 18,
+         "ownPos": 13,
+         "oppVenueGf": 2,
+         "oppVenueGa": 8,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kortrijk-kv-mechelen/rgdRv7VI/"
+        },
+        {
+         "date": "2026-10-31",
+         "venue": "K",
+         "opp": "Genk",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 5,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 15,
+         "oppVenueGf": 5,
+         "oppVenueGa": 9,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-genk/bwCXfJLG/"
+        },
+        {
+         "date": "2026-10-11",
+         "venue": "K",
+         "opp": "St. Truiden",
+         "gf": 4,
+         "ga": 3,
+         "res": "V",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 9,
+         "ownPos": 17,
+         "oppVenueGf": 7,
+         "oppVenueGa": 6,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-st-truiden/2Vt9SfQk/"
+        },
+        {
+         "date": "2026-09-19",
+         "venue": "V",
+         "opp": "Lommel SK",
+         "gf": 0,
+         "ga": 0,
+         "res": "T",
+         "oppPos": 12,
+         "oppVenue": "K",
+         "oppVenuePos": 14,
+         "ownPos": 16,
+         "oppVenueGf": 4,
+         "oppVenueGa": 2,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-kv-mechelen/fVK4W3RN/"
+        },
+        {
+         "date": "2026-09-11",
+         "venue": "K",
+         "opp": "Anderlecht",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 11,
+         "oppVenue": "V",
+         "oppVenuePos": 14,
+         "ownPos": 15,
+         "oppVenueGf": 0,
+         "oppVenueGa": 4,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/kv-mechelen-anderlecht/rP6cGiyQ/"
+        }
+       ],
+       "expected": 5,
+       "surprises": 3,
+       "drawsWeaker": 0,
+       "drawsStronger": 2,
+       "predictability": 1.5,
+       "volatility": 5.2,
+       "seasonChar": {
+        "rated": 11,
+        "expected": 5,
+        "surprises": 4,
+        "drawsWeaker": 0,
+        "drawsStronger": 2
+       }
+      },
+      "away": {
+       "name": "Waregem",
+       "pos": 8,
+       "played": 15,
+       "w": 5,
+       "d": 4,
+       "l": 6,
+       "gf": 23,
+       "ga": 27,
+       "pts": 19,
+       "venue": {
+        "kind": "away",
+        "pos": 7,
+        "played": 8,
+        "w": 2,
+        "d": 3,
+        "l": 3,
+        "gf": 9,
+        "ga": 15,
+        "pts": 9
+       },
+       "season": {
+        "all": {
+         "pos": 8,
+         "played": 15,
+         "w": 5,
+         "d": 4,
+         "l": 6,
+         "gf": 23,
+         "ga": 27,
+         "pts": 19
+        },
+        "home": {
+         "pos": 13,
+         "played": 7,
+         "w": 3,
+         "d": 1,
+         "l": 3,
+         "gf": 14,
+         "ga": 12,
+         "pts": 10
+        },
+        "away": {
+         "pos": 7,
+         "played": 8,
+         "w": 2,
+         "d": 3,
+         "l": 3,
+         "gf": 9,
+         "ga": 15,
+         "pts": 9
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-12-12",
+         "venue": "K",
+         "opp": "St. Liege",
+         "gf": 4,
+         "ga": 2,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "V",
+         "oppVenuePos": 8,
+         "ownPos": 11,
+         "oppVenueGf": 11,
+         "oppVenueGa": 13,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/waregem-st-liege/tv7yoxgo/"
+        },
+        {
+         "date": "2026-11-28",
+         "venue": "V",
+         "opp": "Lommel SK",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 8,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 15,
+         "oppVenueGf": 7,
+         "oppVenueGa": 4,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-waregem/nwJ2qPHt/"
+        },
+        {
+         "date": "2026-11-08",
+         "venue": "V",
+         "opp": "St. Truiden",
+         "gf": 1,
+         "ga": 4,
+         "res": "H",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 16,
+         "ownPos": 12,
+         "oppVenueGf": 6,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/st-truiden-waregem/IqWxOHk3/"
+        },
+        {
+         "date": "2026-10-24",
+         "venue": "V",
+         "opp": "RAAL La Louviere",
+         "gf": 0,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 8,
+         "oppVenueGf": 7,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/raal-la-louviere-waregem/2FfBrkWg/"
+        },
+        {
+         "date": "2026-09-19",
+         "venue": "V",
+         "opp": "Anderlecht",
+         "gf": 0,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 8,
+         "oppVenue": "K",
+         "oppVenuePos": 7,
+         "ownPos": 5,
+         "oppVenueGf": 3,
+         "oppVenueGa": 1,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/anderlecht-waregem/MHMdYPdB/"
+        }
+       ],
+       "formPts": 8,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-19",
+         "venue": "V",
+         "opp": "Cercle Brugge KSV",
+         "gf": 3,
+         "ga": 3,
+         "res": "T",
+         "oppPos": 13,
+         "oppVenue": "K",
+         "oppVenuePos": 11,
+         "ownPos": 8,
+         "oppVenueGf": 10,
+         "oppVenueGa": 11,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/cercle-brugge-waregem/vVAesF97/"
+        },
+        {
+         "date": "2026-12-12",
+         "venue": "K",
+         "opp": "St. Liege",
+         "gf": 4,
+         "ga": 2,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "V",
+         "oppVenuePos": 8,
+         "ownPos": 11,
+         "oppVenueGf": 11,
+         "oppVenueGa": 13,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/waregem-st-liege/tv7yoxgo/"
+        },
+        {
+         "date": "2026-11-28",
+         "venue": "V",
+         "opp": "Lommel SK",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 8,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 15,
+         "oppVenueGf": 7,
+         "oppVenueGa": 4,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/lommel-sk-waregem/nwJ2qPHt/"
+        },
+        {
+         "date": "2026-11-21",
+         "venue": "K",
+         "opp": "Antwerp",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 14,
+         "oppVenue": "V",
+         "oppVenuePos": 14,
+         "ownPos": 15,
+         "oppVenueGf": 6,
+         "oppVenueGa": 11,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/waregem-antwerp/QTL3Rjde/"
+        },
+        {
+         "date": "2026-11-08",
+         "venue": "V",
+         "opp": "St. Truiden",
+         "gf": 1,
+         "ga": 4,
+         "res": "H",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 16,
+         "ownPos": 12,
+         "oppVenueGf": 6,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/st-truiden-waregem/IqWxOHk3/"
+        },
+        {
+         "date": "2026-10-30",
+         "venue": "K",
+         "opp": "Club Brugge KV",
+         "gf": 2,
+         "ga": 4,
+         "res": "H",
+         "oppPos": 2,
+         "oppVenue": "V",
+         "oppVenuePos": 4,
+         "ownPos": 10,
+         "oppVenueGf": 9,
+         "oppVenueGa": 3,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/waregem-club-brugge/vFvqclom/"
+        },
+        {
+         "date": "2026-10-24",
+         "venue": "V",
+         "opp": "RAAL La Louviere",
+         "gf": 0,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 8,
+         "oppVenueGf": 7,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/raal-la-louviere-waregem/2FfBrkWg/"
+        },
+        {
+         "date": "2026-10-10",
+         "venue": "K",
+         "opp": "Gent",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 2,
+         "oppVenue": "V",
+         "oppVenuePos": 3,
+         "ownPos": 6,
+         "oppVenueGf": 6,
+         "oppVenueGa": 2,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/waregem-gent/lh8hwffE/"
+        },
+        {
+         "date": "2026-09-19",
+         "venue": "V",
+         "opp": "Anderlecht",
+         "gf": 0,
+         "ga": 3,
+         "res": "H",
+         "oppPos": 8,
+         "oppVenue": "K",
+         "oppVenuePos": 7,
+         "ownPos": 5,
+         "oppVenueGf": 3,
+         "oppVenueGa": 1,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/anderlecht-waregem/MHMdYPdB/"
+        },
+        {
+         "date": "2026-09-13",
+         "venue": "K",
+         "opp": "Charleroi",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 4,
+         "oppVenue": "V",
+         "oppVenuePos": 4,
+         "ownPos": 5,
+         "oppVenueGf": 4,
+         "oppVenueGa": 1,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/waregem-charleroi/xhZGLnD5/"
+        }
+       ],
+       "expected": 3,
+       "surprises": 5,
+       "drawsWeaker": 1,
+       "drawsStronger": 1,
+       "predictability": -2.5,
+       "volatility": 7.7,
+       "seasonChar": {
+        "rated": 11,
+        "expected": 4,
+        "surprises": 5,
+        "drawsWeaker": 1,
+        "drawsStronger": 1
+       }
+      },
+      "homeAbsences": null,
+      "awayAbsences": null
      },
      {
       "n": 7,
@@ -7007,6 +9023,671 @@
       },
       "homeAbsences": null,
       "awayAbsences": null
+     },
+     {
+      "n": 12,
+      "league": "italy/serie-b",
+      "leagueLabel": "italy/serie-b",
+      "home": {
+       "name": "Sampdoria",
+       "pos": 10,
+       "played": 18,
+       "w": 7,
+       "d": 2,
+       "l": 9,
+       "gf": 20,
+       "ga": 27,
+       "pts": 23,
+       "venue": {
+        "kind": "home",
+        "pos": 9,
+        "played": 8,
+        "w": 5,
+        "d": 0,
+        "l": 3,
+        "gf": 13,
+        "ga": 9,
+        "pts": 15
+       },
+       "season": {
+        "all": {
+         "pos": 10,
+         "played": 18,
+         "w": 7,
+         "d": 2,
+         "l": 9,
+         "gf": 20,
+         "ga": 27,
+         "pts": 23
+        },
+        "home": {
+         "pos": 9,
+         "played": 8,
+         "w": 5,
+         "d": 0,
+         "l": 3,
+         "gf": 13,
+         "ga": 9,
+         "pts": 15
+        },
+        "away": {
+         "pos": 14,
+         "played": 10,
+         "w": 2,
+         "d": 2,
+         "l": 6,
+         "gf": 7,
+         "ga": 18,
+         "pts": 8
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-12-19",
+         "venue": "V",
+         "opp": "Empoli",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 20,
+         "oppVenue": "K",
+         "oppVenuePos": 19,
+         "ownPos": 10,
+         "oppVenueGf": 7,
+         "oppVenueGa": 14,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/empoli-sampdoria/Cp8bBtBE/"
+        },
+        {
+         "date": "2026-12-08",
+         "venue": "K",
+         "opp": "Modena",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 2,
+         "oppVenue": "V",
+         "oppVenuePos": 1,
+         "ownPos": 14,
+         "oppVenueGf": 12,
+         "oppVenueGa": 6,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-modena/M3oEV4cM/"
+        },
+        {
+         "date": "2026-11-29",
+         "venue": "K",
+         "opp": "Cremonese",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 14,
+         "oppVenue": "V",
+         "oppVenuePos": 10,
+         "ownPos": 12,
+         "oppVenueGf": 9,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-cremonese/8r6SgaNj/"
+        },
+        {
+         "date": "2026-11-25",
+         "venue": "V",
+         "opp": "Padova",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 11,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 14,
+         "oppVenueGf": 7,
+         "oppVenueGa": 7,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/padova-sampdoria/nTyHnrGN/"
+        },
+        {
+         "date": "2026-11-21",
+         "venue": "K",
+         "opp": "Benevento",
+         "gf": 3,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 8,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 14,
+         "oppVenueGf": 4,
+         "oppVenueGa": 3,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-benevento/0Y0dNRnC/"
+        },
+        {
+         "date": "2026-11-08",
+         "venue": "V",
+         "opp": "Carrarese",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 19,
+         "oppVenueGf": 5,
+         "oppVenueGa": 6,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/carrarese-sampdoria/6wpzBcck/"
+        },
+        {
+         "date": "2026-10-31",
+         "venue": "K",
+         "opp": "Entella",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 8,
+         "ownPos": 19,
+         "oppVenueGf": 6,
+         "oppVenueGa": 3,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-entella/jTKPaCXj/"
+        },
+        {
+         "date": "2026-09-19",
+         "venue": "K",
+         "opp": "Catanzaro",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 17,
+         "oppVenue": "V",
+         "oppVenuePos": 20,
+         "ownPos": 20,
+         "oppVenueGf": 3,
+         "oppVenueGa": 7,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-catanzaro/WQK18U13/"
+        }
+       ],
+       "formPts": 6,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-19",
+         "venue": "V",
+         "opp": "Empoli",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 20,
+         "oppVenue": "K",
+         "oppVenuePos": 19,
+         "ownPos": 10,
+         "oppVenueGf": 7,
+         "oppVenueGa": 14,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/empoli-sampdoria/Cp8bBtBE/"
+        },
+        {
+         "date": "2026-12-12",
+         "venue": "K",
+         "opp": "L.R. Vicenza",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 19,
+         "oppVenue": "V",
+         "oppVenuePos": 15,
+         "ownPos": 13,
+         "oppVenueGf": 11,
+         "oppVenueGa": 15,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-vicenza/SKKIb3R8/"
+        },
+        {
+         "date": "2026-12-08",
+         "venue": "K",
+         "opp": "Modena",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 2,
+         "oppVenue": "V",
+         "oppVenuePos": 1,
+         "ownPos": 14,
+         "oppVenueGf": 12,
+         "oppVenueGa": 6,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-modena/M3oEV4cM/"
+        },
+        {
+         "date": "2026-12-04",
+         "venue": "V",
+         "opp": "Pisa",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 7,
+         "oppVenue": "K",
+         "oppVenuePos": 13,
+         "ownPos": 13,
+         "oppVenueGf": 12,
+         "oppVenueGa": 13,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/pisa-sampdoria/Wxo2X5BC/"
+        },
+        {
+         "date": "2026-11-29",
+         "venue": "K",
+         "opp": "Cremonese",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 14,
+         "oppVenue": "V",
+         "oppVenuePos": 10,
+         "ownPos": 12,
+         "oppVenueGf": 9,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-cremonese/8r6SgaNj/"
+        },
+        {
+         "date": "2026-11-25",
+         "venue": "V",
+         "opp": "Padova",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 11,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 14,
+         "oppVenueGf": 7,
+         "oppVenueGa": 7,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/padova-sampdoria/nTyHnrGN/"
+        },
+        {
+         "date": "2026-11-21",
+         "venue": "K",
+         "opp": "Benevento",
+         "gf": 3,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 8,
+         "oppVenue": "V",
+         "oppVenuePos": 12,
+         "ownPos": 14,
+         "oppVenueGf": 4,
+         "oppVenueGa": 3,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-benevento/0Y0dNRnC/"
+        },
+        {
+         "date": "2026-11-08",
+         "venue": "V",
+         "opp": "Carrarese",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 15,
+         "ownPos": 19,
+         "oppVenueGf": 5,
+         "oppVenueGa": 6,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/carrarese-sampdoria/6wpzBcck/"
+        },
+        {
+         "date": "2026-10-31",
+         "venue": "K",
+         "opp": "Entella",
+         "gf": 2,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 8,
+         "ownPos": 19,
+         "oppVenueGf": 6,
+         "oppVenueGa": 3,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sampdoria-entella/jTKPaCXj/"
+        },
+        {
+         "date": "2026-10-27",
+         "venue": "V",
+         "opp": "Ascoli",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 4,
+         "oppVenue": "K",
+         "oppVenuePos": 6,
+         "ownPos": 19,
+         "oppVenueGf": 6,
+         "oppVenueGa": 3,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/ascoli-sampdoria/8MUo28cK/"
+        }
+       ],
+       "expected": 3,
+       "surprises": 7,
+       "drawsWeaker": 0,
+       "drawsStronger": 0,
+       "predictability": -3.1,
+       "volatility": 9.1,
+       "seasonChar": {
+        "rated": 14,
+        "expected": 5,
+        "surprises": 8,
+        "drawsWeaker": 0,
+        "drawsStronger": 1
+       }
+      },
+      "away": {
+       "name": "Verona",
+       "pos": 11,
+       "played": 18,
+       "w": 5,
+       "d": 7,
+       "l": 6,
+       "gf": 27,
+       "ga": 24,
+       "pts": 22,
+       "venue": {
+        "kind": "away",
+        "pos": 18,
+        "played": 8,
+        "w": 1,
+        "d": 3,
+        "l": 4,
+        "gf": 8,
+        "ga": 12,
+        "pts": 6
+       },
+       "season": {
+        "all": {
+         "pos": 11,
+         "played": 18,
+         "w": 5,
+         "d": 7,
+         "l": 6,
+         "gf": 27,
+         "ga": 24,
+         "pts": 22
+        },
+        "home": {
+         "pos": 6,
+         "played": 10,
+         "w": 4,
+         "d": 4,
+         "l": 2,
+         "gf": 19,
+         "ga": 12,
+         "pts": 16
+        },
+        "away": {
+         "pos": 18,
+         "played": 8,
+         "w": 1,
+         "d": 3,
+         "l": 4,
+         "gf": 8,
+         "ga": 12,
+         "pts": 6
+        }
+       },
+       "upsets": [
+        {
+         "date": "2026-12-09",
+         "venue": "K",
+         "opp": "Avellino",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "V",
+         "oppVenuePos": 9,
+         "ownPos": 13,
+         "oppVenueGf": 7,
+         "oppVenueGa": 8,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/verona-avellino/UTUvUiMH/"
+        },
+        {
+         "date": "2026-11-24",
+         "venue": "V",
+         "opp": "Entella",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 17,
+         "oppVenue": "K",
+         "oppVenuePos": 19,
+         "ownPos": 9,
+         "oppVenueGf": 5,
+         "oppVenueGa": 9,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/entella-verona/4nHl1sVG/"
+        },
+        {
+         "date": "2026-11-20",
+         "venue": "K",
+         "opp": "Cesena",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 17,
+         "ownPos": 5,
+         "oppVenueGf": 4,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/verona-cesena/nBftR9mm/"
+        },
+        {
+         "date": "2026-09-20",
+         "venue": "K",
+         "opp": "L.R. Vicenza",
+         "gf": 2,
+         "ga": 1,
+         "res": "V",
+         "oppPos": 14,
+         "oppVenue": "V",
+         "oppVenuePos": 18,
+         "ownPos": 16,
+         "oppVenueGf": 2,
+         "oppVenueGa": 5,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/verona-vicenza/4KSFpR9d/"
+        }
+       ],
+       "formPts": 6,
+       "formMax": 15,
+       "last10": [
+        {
+         "date": "2026-12-18",
+         "venue": "K",
+         "opp": "Cremonese",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 13,
+         "oppVenue": "V",
+         "oppVenuePos": 4,
+         "ownPos": 12,
+         "oppVenueGf": 13,
+         "oppVenueGa": 11,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/verona-cremonese/0jA37X9t/"
+        },
+        {
+         "date": "2026-12-13",
+         "venue": "V",
+         "opp": "Sudtirol",
+         "gf": 0,
+         "ga": 1,
+         "res": "H",
+         "oppPos": 11,
+         "oppVenue": "K",
+         "oppVenuePos": 11,
+         "ownPos": 12,
+         "oppVenueGf": 7,
+         "oppVenueGa": 5,
+         "cls": "expected_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/sudtirol-verona/b3Vop4CF/"
+        },
+        {
+         "date": "2026-12-09",
+         "venue": "K",
+         "opp": "Avellino",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 6,
+         "oppVenue": "V",
+         "oppVenuePos": 9,
+         "ownPos": 13,
+         "oppVenueGf": 7,
+         "oppVenueGa": 8,
+         "cls": "upset_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/verona-avellino/UTUvUiMH/"
+        },
+        {
+         "date": "2026-12-06",
+         "venue": "K",
+         "opp": "Palermo",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 2,
+         "oppVenue": "V",
+         "oppVenuePos": 3,
+         "ownPos": 12,
+         "oppVenueGf": 15,
+         "oppVenueGa": 12,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/verona-palermo/OCsfZRt0/"
+        },
+        {
+         "date": "2026-11-28",
+         "venue": "V",
+         "opp": "Empoli",
+         "gf": 2,
+         "ga": 2,
+         "res": "T",
+         "oppPos": 20,
+         "oppVenue": "K",
+         "oppVenuePos": 18,
+         "ownPos": 11,
+         "oppVenueGf": 5,
+         "oppVenueGa": 10,
+         "cls": "draw_weaker",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/empoli-verona/hpV2FXkR/"
+        },
+        {
+         "date": "2026-11-24",
+         "venue": "V",
+         "opp": "Entella",
+         "gf": 1,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 17,
+         "oppVenue": "K",
+         "oppVenuePos": 19,
+         "ownPos": 9,
+         "oppVenueGf": 5,
+         "oppVenueGa": 9,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/entella-verona/4nHl1sVG/"
+        },
+        {
+         "date": "2026-11-20",
+         "venue": "K",
+         "opp": "Cesena",
+         "gf": 0,
+         "ga": 2,
+         "res": "H",
+         "oppPos": 12,
+         "oppVenue": "V",
+         "oppVenuePos": 17,
+         "ownPos": 5,
+         "oppVenueGf": 4,
+         "oppVenueGa": 8,
+         "cls": "upset_loss",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/verona-cesena/nBftR9mm/"
+        },
+        {
+         "date": "2026-11-07",
+         "venue": "V",
+         "opp": "Mantova",
+         "gf": 0,
+         "ga": 0,
+         "res": "T",
+         "oppPos": 4,
+         "oppVenue": "K",
+         "oppVenuePos": 9,
+         "ownPos": 5,
+         "oppVenueGf": 7,
+         "oppVenueGa": 7,
+         "cls": "draw_stronger",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/mantova-verona/fHilK1z3/"
+        },
+        {
+         "date": "2026-11-01",
+         "venue": "K",
+         "opp": "Carrarese",
+         "gf": 3,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 14,
+         "oppVenue": "V",
+         "oppVenuePos": 15,
+         "ownPos": 9,
+         "oppVenueGf": 4,
+         "oppVenueGa": 4,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/verona-carrarese/reTQJXOM/"
+        },
+        {
+         "date": "2026-10-28",
+         "venue": "V",
+         "opp": "Juve Stabia",
+         "gf": 1,
+         "ga": 0,
+         "res": "V",
+         "oppPos": 16,
+         "oppVenue": "K",
+         "oppVenuePos": 12,
+         "ownPos": 13,
+         "oppVenueGf": 4,
+         "oppVenueGa": 4,
+         "cls": "expected_win",
+         "url": "https://www.betexplorer.com/football/italy/serie-b/juve-stabia-verona/4hGHdnLs/"
+        }
+       ],
+       "expected": 3,
+       "surprises": 3,
+       "drawsWeaker": 2,
+       "drawsStronger": 2,
+       "predictability": -2.1,
+       "volatility": 6.3,
+       "seasonChar": {
+        "rated": 14,
+        "expected": 4,
+        "surprises": 4,
+        "drawsWeaker": 3,
+        "drawsStronger": 3
+       }
+      },
+      "homeAbsences": null,
+      "awayAbsences": null
      }
     ],
     "rankings": [
@@ -7139,6 +9820,134 @@
       ]
      },
      {
+      "league": "belgium/jupiler-pro-league",
+      "label": "belgium/jupiler-pro-league",
+      "predictable": [
+       {
+        "name": "KV Mechelen",
+        "pos": 16,
+        "expected": 5,
+        "surprises": 3,
+        "drawsWeaker": 0,
+        "predictability": 1.5,
+        "volatility": 5.2,
+        "games": 10
+       },
+       {
+        "name": "Genk",
+        "pos": 6,
+        "expected": 5,
+        "surprises": 3,
+        "drawsWeaker": 1,
+        "predictability": 0.6,
+        "volatility": 5.5,
+        "games": 10
+       },
+       {
+        "name": "Gent",
+        "pos": 4,
+        "expected": 5,
+        "surprises": 3,
+        "drawsWeaker": 2,
+        "predictability": 0.4,
+        "volatility": 5.3,
+        "games": 10
+       },
+       {
+        "name": "Antwerp",
+        "pos": 14,
+        "expected": 4,
+        "surprises": 3,
+        "drawsWeaker": 2,
+        "predictability": -0.6,
+        "volatility": 5.8,
+        "games": 10
+       },
+       {
+        "name": "Waregem",
+        "pos": 8,
+        "expected": 3,
+        "surprises": 5,
+        "drawsWeaker": 1,
+        "predictability": -2.5,
+        "volatility": 7.7,
+        "games": 10
+       },
+       {
+        "name": "Lommel SK",
+        "pos": 10,
+        "expected": 1,
+        "surprises": 4,
+        "drawsWeaker": 5,
+        "predictability": -7.3,
+        "volatility": 8.2,
+        "games": 10
+       }
+      ],
+      "volatile": [
+       {
+        "name": "Lommel SK",
+        "pos": 10,
+        "expected": 1,
+        "surprises": 4,
+        "drawsWeaker": 5,
+        "predictability": -7.3,
+        "volatility": 8.2,
+        "games": 10
+       },
+       {
+        "name": "Waregem",
+        "pos": 8,
+        "expected": 3,
+        "surprises": 5,
+        "drawsWeaker": 1,
+        "predictability": -2.5,
+        "volatility": 7.7,
+        "games": 10
+       },
+       {
+        "name": "Antwerp",
+        "pos": 14,
+        "expected": 4,
+        "surprises": 3,
+        "drawsWeaker": 2,
+        "predictability": -0.6,
+        "volatility": 5.8,
+        "games": 10
+       },
+       {
+        "name": "Genk",
+        "pos": 6,
+        "expected": 5,
+        "surprises": 3,
+        "drawsWeaker": 1,
+        "predictability": 0.6,
+        "volatility": 5.5,
+        "games": 10
+       },
+       {
+        "name": "Gent",
+        "pos": 4,
+        "expected": 5,
+        "surprises": 3,
+        "drawsWeaker": 2,
+        "predictability": 0.4,
+        "volatility": 5.3,
+        "games": 10
+       },
+       {
+        "name": "KV Mechelen",
+        "pos": 16,
+        "expected": 5,
+        "surprises": 3,
+        "drawsWeaker": 0,
+        "predictability": 1.5,
+        "volatility": 5.2,
+        "games": 10
+       }
+      ]
+     },
+     {
       "league": "portugal/liga-portugal",
       "label": "portugal/liga-portugal",
       "predictable": [
@@ -7231,6 +10040,16 @@
         "games": 10
        },
        {
+        "name": "Verona",
+        "pos": 11,
+        "expected": 3,
+        "surprises": 3,
+        "drawsWeaker": 2,
+        "predictability": -2.1,
+        "volatility": 6.3,
+        "games": 10
+       },
+       {
         "name": "Pisa",
         "pos": 9,
         "expected": 2,
@@ -7269,9 +10088,29 @@
         "predictability": -2.9,
         "volatility": 7.6,
         "games": 10
+       },
+       {
+        "name": "Sampdoria",
+        "pos": 10,
+        "expected": 3,
+        "surprises": 7,
+        "drawsWeaker": 0,
+        "predictability": -3.1,
+        "volatility": 9.1,
+        "games": 10
        }
       ],
       "volatile": [
+       {
+        "name": "Sampdoria",
+        "pos": 10,
+        "expected": 3,
+        "surprises": 7,
+        "drawsWeaker": 0,
+        "predictability": -3.1,
+        "volatility": 9.1,
+        "games": 10
+       },
        {
         "name": "Cesena",
         "pos": 12,
@@ -7300,6 +10139,16 @@
         "drawsWeaker": 1,
         "predictability": -1.7,
         "volatility": 6.7,
+        "games": 10
+       },
+       {
+        "name": "Verona",
+        "pos": 11,
+        "expected": 3,
+        "surprises": 3,
+        "drawsWeaker": 2,
+        "predictability": -2.1,
+        "volatility": 6.3,
         "games": 10
        },
        {
