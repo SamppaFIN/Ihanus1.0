@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-26-lauantaivakio-1",
-  "fetchedAt": "2026-12-22T23:31:59.608Z",
+  "fetchedAt": "2026-12-23T18:12:06.290Z",
   "updated": {
-    "tables": "2026-12-22T23:31:59.608Z",
-    "absences": "2026-12-22T23:31:59.608Z"
+    "tables": "2026-12-23T18:12:06.290Z",
+    "absences": "2026-12-23T18:12:06.290Z"
   },
   "sources": [
     {
@@ -740,10 +740,10 @@
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "doubtful",
-          "reason": "Ankle injury - 75% chance of playing",
+          "reason": "Ankle injury - 50% chance of playing",
           "since": "2026-12-19",
           "returns": "Late December 2026",
-          "chance": 75,
+          "chance": 50,
           "importance": 5,
           "key": [
             "joukkueen parhaita arvosanalla"
@@ -1501,15 +1501,39 @@
           "firstSeen": null
         },
         {
+          "player": "Coyle",
+          "full": "Lewie Coyle",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "injury",
+          "reason": "Concussion - Expected back 29 Dec",
+          "since": "2026-12-23",
+          "returns": "Expected back 29 Dec",
+          "chance": 0,
+          "importance": 7,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {
+            "FPL": "Expected back 29 Dec"
+          },
+          "firstSeen": "2026-12-23T18:12:06.290Z"
+        },
+        {
           "player": "Ryan Giles",
           "full": "Ryan Giles",
           "position": "vasen laitapuolustaja",
           "pos": "VP",
-          "kind": "injury",
-          "reason": "Calf injury - Expected back 26 Dec",
+          "kind": "doubtful",
+          "reason": "Calf injury - 50% chance of playing",
           "since": "2026-12-17",
-          "returns": "Expected back 26 Dec",
-          "chance": 0,
+          "returns": "Late December 2026",
+          "chance": 50,
           "importance": 6,
           "key": [],
           "source": "FPL",
@@ -1524,8 +1548,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
-            "FPL": "Expected back 26 Dec"
+            "FotMob": "Late December 2026"
           },
           "injury": null,
           "firstSeen": null
@@ -1676,7 +1699,7 @@
           ],
           "ret": {
             "Transfermarkt": "2027-01-09",
-            "FotMob": "Mid December 2026",
+            "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
           "injury": "Calf problems",
@@ -1706,7 +1729,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -1844,11 +1867,11 @@
           "full": "Giovanni Leoni",
           "position": "keskipuolustaja",
           "pos": "KP",
-          "kind": "injury",
-          "reason": "Knee injury - Expected back 30 Dec",
+          "kind": "doubtful",
+          "reason": "Knee injury - 50% chance of playing",
           "since": "2026-07-23",
-          "returns": "Expected back 30 Dec",
-          "chance": 0,
+          "returns": "Early January 2027",
+          "chance": 50,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -1868,8 +1891,7 @@
           ],
           "ret": {
             "Transfermarkt": "2027-01-01",
-            "FotMob": "Mid December 2026",
-            "FPL": "Expected back 30 Dec"
+            "FotMob": "Early January 2027"
           },
           "injury": "Cruciate ligament tear",
           "firstSeen": null
@@ -3777,9 +3799,9 @@
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "injury",
-          "reason": "Knee injury - Expected back 26 Dec",
+          "reason": "Knee injury - Unknown return date",
           "since": "2026-11-16",
-          "returns": "Expected back 26 Dec",
+          "returns": "Unknown return date",
           "chance": 0,
           "importance": 2,
           "key": [],
@@ -3801,7 +3823,7 @@
           "ret": {
             "Transfermarkt": "2026-12-25",
             "FotMob": "Late December 2026",
-            "FPL": "Expected back 26 Dec"
+            "FPL": "Unknown return date"
           },
           "injury": "Knee injury",
           "firstSeen": null
@@ -3846,11 +3868,11 @@
           "full": "Kaye Furo",
           "position": "hyökkääjä",
           "pos": "H",
-          "kind": "injury",
-          "reason": "Foot injury - Expected back 26 Dec",
+          "kind": "doubtful",
+          "reason": "Foot injury - 75% chance of playing",
           "since": "2026-09-14",
-          "returns": "Expected back 26 Dec",
-          "chance": 0,
+          "returns": null,
+          "chance": 75,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -3860,9 +3882,7 @@
               "url": "https://fantasy.premierleague.com/statistics"
             }
           ],
-          "ret": {
-            "FPL": "Expected back 26 Dec"
-          },
+          "ret": {},
           "firstSeen": null
         },
         {
@@ -4498,32 +4518,26 @@
       "homeAbsences": [
         {
           "player": "Lucá Williams-Barnett",
-          "full": "Luca Williams-Barnett",
-          "position": "keskikenttäpelaaja",
+          "full": "Lucá Williams-Barnett",
+          "position": "hyökkäävä keskikenttä",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Fatigue - Expected back 26 Dec",
-          "since": "2026-12-18",
-          "returns": "Expected back 26 Dec",
-          "chance": 0,
+          "reason": "Unavailable – expected return: Late December 2026",
+          "since": null,
+          "returns": "Late December 2026",
+          "chance": null,
           "importance": 2,
           "key": [],
-          "source": "FPL",
+          "source": "FotMob",
           "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
-            "FPL": "Expected back 26 Dec"
+            "FotMob": "Late December 2026"
           },
-          "injury": null,
           "firstSeen": null
         },
         {
@@ -4602,9 +4616,9 @@
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "injury",
-          "reason": "Calf injury - Unknown return date",
+          "reason": "Calf injury - Expected back 6 Jan",
           "since": "2026-12-14",
-          "returns": "Unknown return date",
+          "returns": "Expected back 6 Jan",
           "chance": 0,
           "importance": 1,
           "key": [],
@@ -4621,7 +4635,7 @@
           ],
           "ret": {
             "FotMob": "Late December 2026",
-            "FPL": "Unknown return date"
+            "FPL": "Expected back 6 Jan"
           },
           "injury": null,
           "firstSeen": null
@@ -4699,58 +4713,6 @@
       ],
       "awayAbsences": [
         {
-          "player": "Scott",
-          "full": "Alex Scott",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Head injury - 75% chance of playing",
-          "since": "2026-12-19",
-          "returns": null,
-          "chance": 75,
-          "importance": 5,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {},
-          "firstSeen": null
-        },
-        {
-          "player": "J.Araujo",
-          "full": "Julián Araujo Zúñiga",
-          "position": "oikea puolustaja",
-          "pos": "OP",
-          "kind": "injury",
-          "reason": "Thigh injury - Unknown return date",
-          "since": "2026-08-09",
-          "returns": "Unknown return date",
-          "chance": 0,
-          "importance": 1,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
-            }
-          ],
-          "ret": {
-            "FotMob": "A few days",
-            "FPL": "Unknown return date"
-          },
-          "injury": null,
-          "firstSeen": null
-        },
-        {
           "player": "Juanlu Sánchez",
           "full": "Juanlu Sánchez",
           "position": "oikea laitapuolustaja",
@@ -4782,6 +4744,30 @@
             "FPL": "Unknown return date"
           },
           "injury": "Ankle injury",
+          "firstSeen": null
+        },
+        {
+          "player": "Julián Araujo",
+          "full": "Julián Araujo",
+          "position": "oikea puolustaja",
+          "pos": "OP",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: A few days",
+          "since": null,
+          "returns": "A few days",
+          "chance": null,
+          "importance": 1,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
+            }
+          ],
+          "ret": {
+            "FotMob": "A few days"
+          },
           "firstSeen": null
         },
         {
@@ -5468,7 +5454,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -5484,7 +5470,7 @@
           "kind": "doubtful",
           "reason": "Knee injury - 50% chance of playing",
           "since": "2026-11-29",
-          "returns": "Mid December 2026",
+          "returns": "Doubtful",
           "chance": 50,
           "importance": 7,
           "key": [
@@ -5504,7 +5490,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
@@ -5535,7 +5521,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -5546,11 +5532,11 @@
           "full": "Brian Brobbey",
           "position": "keskushyökkääjä",
           "pos": "KH",
-          "kind": "doubtful",
-          "reason": "Hamstring injury - 75% chance of playing",
+          "kind": "injury",
+          "reason": "Unspecified injury - Unknown return date",
           "since": "2026-12-20",
-          "returns": null,
-          "chance": 75,
+          "returns": "Unknown return date",
+          "chance": 0,
           "importance": 5,
           "key": [],
           "source": "FPL",
@@ -5564,7 +5550,9 @@
               "url": "https://www.transfermarkt.com/brian-brobbey/profil/spieler/473169"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FPL": "Unknown return date"
+          },
           "injury": "Muscle injury",
           "firstSeen": null
         },
@@ -5700,7 +5688,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Doubtful",
             "FPL": "Expected back 2 Jan"
           },
           "injury": null,
@@ -7478,35 +7466,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9841/overview/wrexham"
-            }
-          ],
-          "ret": {
-            "FotMob": "Mid February 2027"
-          },
-          "firstSeen": null
-        },
-        {
-          "player": "Callum O&#039;Hare",
-          "full": "Callum O&#039;Hare",
-          "position": "hyökkäävä keskikenttä",
-          "pos": "KK",
-          "kind": "injury",
-          "reason": "Ankle surgery",
-          "since": null,
-          "returns": null,
-          "chance": null,
-          "importance": null,
-          "key": [],
-          "source": "Transfermarkt",
-          "sources": [
+            },
             {
               "name": "Transfermarkt",
               "url": "https://www.transfermarkt.com/callum-ohare/profil/spieler/371262"
             }
           ],
+          "ret": {
+            "FotMob": "Mid February 2027"
+          },
           "injury": "Ankle surgery",
-          "ret": {},
-          "firstSeen": "2026-12-22T23:31:59.608Z"
+          "firstSeen": null
         },
         {
           "player": "Josh Windass",
