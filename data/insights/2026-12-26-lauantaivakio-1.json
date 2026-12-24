@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-26-lauantaivakio-1",
-  "fetchedAt": "2026-12-23T18:12:06.290Z",
+  "fetchedAt": "2026-12-24T11:24:06.562Z",
   "updated": {
-    "tables": "2026-12-23T18:12:06.290Z",
-    "absences": "2026-12-23T18:12:06.290Z"
+    "tables": "2026-12-24T11:24:06.562Z",
+    "absences": "2026-12-24T11:24:06.562Z"
   },
   "sources": [
     {
@@ -713,28 +713,6 @@
           "firstSeen": null
         },
         {
-          "player": "Botman",
-          "full": "Sven Botman",
-          "position": "puolustaja",
-          "pos": "P",
-          "kind": "doubtful",
-          "reason": "Back injury - 75% chance of playing",
-          "since": "2026-12-19",
-          "returns": null,
-          "chance": 75,
-          "importance": 5,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {},
-          "firstSeen": null
-        },
-        {
           "player": "Daniel Burn",
           "full": "Dan Burn",
           "position": "keskipuolustaja",
@@ -742,7 +720,7 @@
           "kind": "doubtful",
           "reason": "Ankle injury - 50% chance of playing",
           "since": "2026-12-19",
-          "returns": "Late December 2026",
+          "returns": "Doubtful",
           "chance": 50,
           "importance": 5,
           "key": [
@@ -760,7 +738,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
@@ -813,7 +791,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -843,7 +821,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -5521,7 +5499,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
+            "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -5530,15 +5508,17 @@
         {
           "player": "Brian Brobbey",
           "full": "Brian Brobbey",
-          "position": "keskushyökkääjä",
-          "pos": "KH",
+          "position": "hyökkääjä",
+          "pos": "K",
           "kind": "injury",
           "reason": "Unspecified injury - Unknown return date",
           "since": "2026-12-20",
           "returns": "Unknown return date",
           "chance": 0,
           "importance": 5,
-          "key": [],
+          "key": [
+            "joukkueen maalikuninkaita"
+          ],
           "source": "FPL",
           "sources": [
             {
@@ -5546,11 +5526,16 @@
               "url": "https://fantasy.premierleague.com/statistics"
             },
             {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
+            },
+            {
               "name": "Transfermarkt",
               "url": "https://www.transfermarkt.com/brian-brobbey/profil/spieler/473169"
             }
           ],
           "ret": {
+            "FotMob": "Late January 2027",
             "FPL": "Unknown return date"
           },
           "injury": "Muscle injury",
@@ -6636,9 +6621,9 @@
           "position": "puolustava keskikenttä",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Early January 2027",
+          "reason": "Unavailable – expected return: Early February 2027",
           "since": null,
-          "returns": "Early January 2027",
+          "returns": "Early February 2027",
           "chance": null,
           "importance": null,
           "key": [],
@@ -6650,7 +6635,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early January 2027"
+            "FotMob": "Early February 2027"
           },
           "firstSeen": null
         },

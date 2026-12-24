@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-27-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-23T10:27:54.956Z",
+  "fetchedAt": "2026-12-24T11:26:03.740Z",
   "updated": {
-    "tables": "2026-12-23T10:26:42.792Z",
-    "absences": "2026-12-23T10:27:54.956Z"
+    "tables": "2026-12-24T11:26:03.740Z",
+    "absences": "2026-12-24T11:26:03.740Z"
   },
   "sources": [
     {
@@ -754,6 +754,28 @@
       },
       "homeAbsences": [
         {
+          "player": "Rudoni",
+          "full": "Jack Rudoni",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Shoulder injury - 75% chance of playing",
+          "since": "2026-12-23",
+          "returns": null,
+          "chance": 75,
+          "importance": 8,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-24T11:26:03.740Z"
+        },
+        {
           "player": "Taiwo Awoniyi",
           "full": "Taiwo Awoniyi",
           "position": "hyökkääjä",
@@ -812,7 +834,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Mid December 2026",
+            "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -847,7 +869,7 @@
           ],
           "ret": {
             "Transfermarkt": "2027-01-01",
-            "FotMob": "Mid December 2026",
+            "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
           "injury": "Ankle surgery",
@@ -1870,11 +1892,11 @@
           "full": "James McAtee",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "injury",
-          "reason": "Hamstring injury - Expected back 2 Jan",
+          "kind": "doubtful",
+          "reason": "Hamstring injury - 75% chance of playing",
           "since": "2026-12-02",
-          "returns": "Expected back 2 Jan",
-          "chance": 0,
+          "returns": "Late December 2026",
+          "chance": 75,
           "importance": 7,
           "key": [
             "joukkueen parhaita arvosanalla"
@@ -1896,8 +1918,7 @@
           ],
           "ret": {
             "Transfermarkt": "2027-01-02",
-            "FotMob": "Late December 2026",
-            "FPL": "Expected back 2 Jan"
+            "FotMob": "Late December 2026"
           },
           "injury": "Thigh problems",
           "firstSeen": null
@@ -1942,11 +1963,11 @@
           "full": "Nicolás Domínguez",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "injury",
-          "reason": "Muscular injury - Expected back 30 Dec",
+          "kind": "doubtful",
+          "reason": "Muscular injury - 75% chance of playing",
           "since": "2026-10-24",
-          "returns": "Expected back 30 Dec",
-          "chance": 0,
+          "returns": "Early January 2027",
+          "chance": 75,
           "importance": 1,
           "key": [],
           "source": "FPL",
@@ -1966,8 +1987,7 @@
           ],
           "ret": {
             "Transfermarkt": "2026-12-27",
-            "FotMob": "Early January 2027",
-            "FPL": "Expected back 30 Dec"
+            "FotMob": "Early January 2027"
           },
           "injury": "Hamstring injury",
           "firstSeen": null
@@ -2534,10 +2554,10 @@
           "position": "vasen laitapuolustaja",
           "pos": "VP",
           "kind": "doubtful",
-          "reason": "Knee injury - 25% chance of playing",
+          "reason": "Knee injury - 50% chance of playing",
           "since": "2026-12-03",
           "returns": "Late December 2026",
-          "chance": 25,
+          "chance": 50,
           "importance": 8,
           "key": [],
           "source": "FPL",
@@ -2558,26 +2578,35 @@
           "firstSeen": null
         },
         {
-          "player": "Canvot",
-          "full": "Jaydee Canvot",
-          "position": "puolustaja",
-          "pos": "P",
+          "player": "Jørgen Strand Larsen",
+          "full": "Jørgen Strand Larsen",
+          "position": "hyökkääjä",
+          "pos": "K",
           "kind": "doubtful",
-          "reason": "Illness - 75% chance of playing",
-          "since": "2026-12-20",
-          "returns": null,
+          "reason": "Ankle injury - 75% chance of playing",
+          "since": "2026-12-23",
+          "returns": "Late December 2026",
           "chance": 75,
-          "importance": 7,
-          "key": [],
+          "importance": 5,
+          "key": [
+            "joukkueen maalikuninkaita"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
             }
           ],
-          "ret": {},
-          "firstSeen": null
+          "ret": {
+            "FotMob": "Late December 2026"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-24T11:26:03.740Z"
         },
         {
           "player": "Quinten Timber",
@@ -2614,11 +2643,11 @@
           "full": "Jean-Philippe Mateta",
           "position": "hyökkääjä",
           "pos": "K",
-          "kind": "doubtful",
-          "reason": "Thigh injury - 75% chance of playing",
+          "kind": "injury",
+          "reason": "Hamstring injury - Unknown return date",
           "since": "2026-12-20",
-          "returns": "Late December 2026",
-          "chance": 75,
+          "returns": "Unknown return date",
+          "chance": 0,
           "importance": 3,
           "key": [
             "joukkueen maalikuninkaita"
@@ -2635,21 +2664,22 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026"
+            "FotMob": "Late December 2026",
+            "FPL": "Unknown return date"
           },
           "injury": null,
           "firstSeen": null
         },
         {
-          "player": "Chilwell",
+          "player": "Ben Chilwell",
           "full": "Ben Chilwell",
-          "position": "puolustaja",
-          "pos": "P",
-          "kind": "doubtful",
-          "reason": "Leg injury - 75% chance of playing",
+          "position": "vasen puolustaja",
+          "pos": "VP",
+          "kind": "injury",
+          "reason": "Calf injury - Unknown return date",
           "since": "2026-12-20",
-          "returns": null,
-          "chance": 75,
+          "returns": "Unknown return date",
+          "chance": 0,
           "importance": 2,
           "key": [],
           "source": "FPL",
@@ -2657,9 +2687,21 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/ben-chilwell/profil/spieler/316125"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Late December 2026",
+            "FPL": "Unknown return date"
+          },
+          "injury": "Calf injury",
           "firstSeen": null
         },
         {
@@ -2759,8 +2801,8 @@
         {
           "player": "Ismaïla Sarr",
           "full": "Ismaïla Sarr",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
+          "position": "oikea laitahyökkääjä",
+          "pos": "OH",
           "kind": "injury",
           "reason": "Groin injury - Unknown return date",
           "since": "2026-10-27",
@@ -2777,13 +2819,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/ismaila-sarr/profil/spieler/410225"
             }
           ],
           "ret": {
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "Groin injury",
           "firstSeen": null
         }
       ],
@@ -2794,9 +2840,9 @@
           "position": "oikea laitahyökkääjä",
           "pos": "OH",
           "kind": "injury",
-          "reason": "Thigh injury - Expected back 27 Dec",
+          "reason": "Thigh injury - Expected back 30 Dec",
           "since": "2026-10-21",
-          "returns": "Expected back 27 Dec",
+          "returns": "Expected back 30 Dec",
           "chance": 0,
           "importance": 4,
           "key": [],
@@ -2812,8 +2858,8 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
-            "FPL": "Expected back 27 Dec"
+            "FotMob": "Back in training",
+            "FPL": "Expected back 30 Dec"
           },
           "injury": null,
           "firstSeen": null
