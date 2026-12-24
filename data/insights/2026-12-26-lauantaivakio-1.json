@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-26-lauantaivakio-1",
-  "fetchedAt": "2026-12-24T11:24:06.562Z",
+  "fetchedAt": "2026-12-24T22:47:20.787Z",
   "updated": {
-    "tables": "2026-12-24T11:24:06.562Z",
-    "absences": "2026-12-24T11:24:06.562Z"
+    "tables": "2026-12-24T22:47:20.787Z",
+    "absences": "2026-12-24T22:47:20.787Z"
   },
   "sources": [
     {
@@ -2750,21 +2750,17 @@
         {
           "player": "Emile Smith Rowe",
           "full": "Emile Smith Rowe",
-          "position": "keskikenttäpelaaja",
+          "position": "hyökkäävä keskikenttä",
           "pos": "KK",
           "kind": "doubtful",
-          "reason": "Hip injury - 75% chance of playing",
-          "since": "2026-11-20",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
           "returns": "Doubtful",
-          "chance": 75,
+          "chance": null,
           "importance": 1,
           "key": [],
-          "source": "FPL",
+          "source": "FotMob",
           "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
@@ -2784,21 +2780,17 @@
         {
           "player": "Hugo Larsson",
           "full": "Hugo Larsson",
-          "position": "keskikenttäpelaaja",
+          "position": "puolustava keskikenttä",
           "pos": "KK",
           "kind": "doubtful",
-          "reason": "Muscular injury - 75% chance of playing",
-          "since": "2026-12-06",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
           "returns": "Doubtful",
-          "chance": 75,
+          "chance": null,
           "importance": 1,
           "key": [],
-          "source": "FPL",
+          "source": "FotMob",
           "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
@@ -3570,21 +3562,17 @@
           "full": "Leif Davis",
           "position": "vasen puolustaja",
           "pos": "VP",
-          "kind": "doubtful",
-          "reason": "Illness - 75% chance of playing",
-          "since": "2026-12-20",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Late December 2026",
+          "since": null,
           "returns": "Late December 2026",
-          "chance": 75,
+          "chance": null,
           "importance": 9,
           "key": [
             "joukkueen maalikuninkaita"
           ],
-          "source": "FPL",
+          "source": "FotMob",
           "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9902/overview/ipswich-town"
@@ -3593,7 +3581,6 @@
           "ret": {
             "FotMob": "Late December 2026"
           },
-          "injury": null,
           "firstSeen": null
         },
         {
@@ -3626,28 +3613,6 @@
             "FPL": "Unknown return date"
           },
           "injury": null,
-          "firstSeen": null
-        },
-        {
-          "player": "Philogene",
-          "full": "Jaden Philogene",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Illness - 75% chance of playing",
-          "since": "2026-12-21",
-          "returns": null,
-          "chance": 75,
-          "importance": 3,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {},
           "firstSeen": null
         },
         {

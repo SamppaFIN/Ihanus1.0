@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-27-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-24T11:26:03.740Z",
+  "fetchedAt": "2026-12-24T22:49:09.102Z",
   "updated": {
-    "tables": "2026-12-24T11:26:03.740Z",
-    "absences": "2026-12-24T11:26:03.740Z"
+    "tables": "2026-12-24T22:49:09.102Z",
+    "absences": "2026-12-24T22:49:09.102Z"
   },
   "sources": [
     {
@@ -1065,14 +1065,14 @@
           "firstSeen": null
         },
         {
-          "player": "Gittens",
+          "player": "Jamie Gittens",
           "full": "Jamie Bynoe-Gittens",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
+          "position": "oikea laitahyökkääjä",
+          "pos": "OH",
           "kind": "doubtful",
           "reason": "Unspecified injury - 75% chance of playing",
           "since": "2026-12-21",
-          "returns": null,
+          "returns": "Late December 2026",
           "chance": 75,
           "importance": 1,
           "key": [],
@@ -1081,9 +1081,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8455/overview/chelsea"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Late December 2026"
+          },
+          "injury": null,
           "firstSeen": null
         }
       ]
@@ -1966,7 +1973,7 @@
           "kind": "doubtful",
           "reason": "Muscular injury - 75% chance of playing",
           "since": "2026-10-24",
-          "returns": "Early January 2027",
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 1,
           "key": [],
@@ -1987,7 +1994,7 @@
           ],
           "ret": {
             "Transfermarkt": "2026-12-27",
-            "FotMob": "Early January 2027"
+            "FotMob": "Doubtful"
           },
           "injury": "Hamstring injury",
           "firstSeen": null
@@ -2556,7 +2563,7 @@
           "kind": "doubtful",
           "reason": "Knee injury - 50% chance of playing",
           "since": "2026-12-03",
-          "returns": "Late December 2026",
+          "returns": "Doubtful",
           "chance": 50,
           "importance": 8,
           "key": [],
@@ -2572,7 +2579,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
