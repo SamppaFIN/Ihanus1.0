@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-26-lauantaivakio-1",
-  "fetchedAt": "2026-12-24T22:47:20.787Z",
+  "fetchedAt": "2026-12-25T11:28:04.556Z",
   "updated": {
-    "tables": "2026-12-24T22:47:20.787Z",
-    "absences": "2026-12-24T22:47:20.787Z"
+    "tables": "2026-12-25T11:28:04.556Z",
+    "absences": "2026-12-25T11:28:04.556Z"
   },
   "sources": [
     {
@@ -1479,10 +1479,10 @@
           "firstSeen": null
         },
         {
-          "player": "Coyle",
+          "player": "Lewie Coyle",
           "full": "Lewie Coyle",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "oikea puolustaja",
+          "pos": "OP",
           "kind": "injury",
           "reason": "Concussion - Expected back 29 Dec",
           "since": "2026-12-23",
@@ -1495,11 +1495,17 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
             }
           ],
           "ret": {
+            "FotMob": "Late December 2026",
             "FPL": "Expected back 29 Dec"
           },
+          "injury": null,
           "firstSeen": "2026-12-23T18:12:06.290Z"
         },
         {
@@ -1510,7 +1516,7 @@
           "kind": "doubtful",
           "reason": "Calf injury - 50% chance of playing",
           "since": "2026-12-17",
-          "returns": "Late December 2026",
+          "returns": "Doubtful",
           "chance": 50,
           "importance": 6,
           "key": [],
@@ -1526,7 +1532,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
@@ -1800,7 +1806,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
+            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
           "injury": "Heel injury",
@@ -2764,17 +2770,11 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/emile-smith-rowe/profil/spieler/392765"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-25",
             "FotMob": "Doubtful"
           },
-          "injury": "Hip problems",
           "firstSeen": null
         },
         {
@@ -2794,17 +2794,11 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9879/overview/fulham"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/hugo-larsson/profil/spieler/931838"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-25",
             "FotMob": "Doubtful"
           },
-          "injury": "Knock",
           "firstSeen": null
         }
       ],
@@ -2953,7 +2947,7 @@
           "kind": "doubtful",
           "reason": "Lack of match fitness - 50% chance of playing",
           "since": "2026-07-23",
-          "returns": "Doubtful",
+          "returns": "Late December 2026",
           "chance": 50,
           "importance": 1,
           "key": [],
@@ -2969,7 +2963,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "Late December 2026"
           },
           "injury": null,
           "firstSeen": null
@@ -3562,10 +3556,10 @@
           "full": "Leif Davis",
           "position": "vasen puolustaja",
           "pos": "VP",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: Late December 2026",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
           "since": null,
-          "returns": "Late December 2026",
+          "returns": "Doubtful",
           "chance": null,
           "importance": 9,
           "key": [
@@ -3579,7 +3573,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026"
+            "FotMob": "Doubtful"
           },
           "firstSeen": null
         },
@@ -3757,18 +3751,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9937/overview/brentford"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/nathan-collins/profil/spieler/469050"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-25",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Knee injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -4460,30 +4449,6 @@
       },
       "homeAbsences": [
         {
-          "player": "Lucá Williams-Barnett",
-          "full": "Lucá Williams-Barnett",
-          "position": "hyökkäävä keskikenttä",
-          "pos": "KK",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: Late December 2026",
-          "since": null,
-          "returns": "Late December 2026",
-          "chance": null,
-          "importance": 2,
-          "key": [],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
-            }
-          ],
-          "ret": {
-            "FotMob": "Late December 2026"
-          },
-          "firstSeen": null
-        },
-        {
           "player": "Sávio",
           "full": "Sávio Moreira de Oliveira",
           "position": "oikea laitahyökkääjä",
@@ -4687,30 +4652,6 @@
             "FPL": "Unknown return date"
           },
           "injury": "Ankle injury",
-          "firstSeen": null
-        },
-        {
-          "player": "Julián Araujo",
-          "full": "Julián Araujo",
-          "position": "oikea puolustaja",
-          "pos": "OP",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: A few days",
-          "since": null,
-          "returns": "A few days",
-          "chance": null,
-          "importance": 1,
-          "key": [],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
-            }
-          ],
-          "ret": {
-            "FotMob": "A few days"
-          },
           "firstSeen": null
         },
         {
@@ -11018,9 +10959,9 @@
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Early January 2027",
+          "reason": "Unavailable – expected return: Early March 2027",
           "since": null,
-          "returns": "Early January 2027",
+          "returns": "Early March 2027",
           "chance": null,
           "importance": null,
           "key": [
@@ -11038,7 +10979,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early January 2027"
+            "FotMob": "Early March 2027"
           },
           "injury": "Injury to the ankle",
           "firstSeen": null
@@ -11075,21 +11016,27 @@
           "position": "vasen puolustaja",
           "pos": "VP",
           "kind": "injury",
-          "reason": "Ankle injury",
+          "reason": "Unavailable – expected return: Early January 2027",
           "since": null,
-          "returns": null,
+          "returns": "Early January 2027",
           "chance": null,
           "importance": null,
           "key": [],
-          "source": "Transfermarkt",
+          "source": "FotMob",
           "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8427/overview/bristol-city"
+            },
             {
               "name": "Transfermarkt",
               "url": "https://www.transfermarkt.com/cameron-pring/profil/spieler/547382"
             }
           ],
+          "ret": {
+            "FotMob": "Early January 2027"
+          },
           "injury": "Ankle injury",
-          "ret": {},
           "firstSeen": null
         },
         {
@@ -11153,9 +11100,9 @@
           "position": "hyökkäävä keskikenttä",
           "pos": "KK",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Early January 2027",
+          "reason": "Unavailable – expected return: Late January 2027",
           "since": null,
-          "returns": "Early January 2027",
+          "returns": "Late January 2027",
           "chance": null,
           "importance": null,
           "key": [
@@ -11170,7 +11117,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early January 2027"
+            "FotMob": "Late January 2027"
           },
           "firstSeen": null
         }
