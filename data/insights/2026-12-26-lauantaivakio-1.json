@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-26-lauantaivakio-1",
-  "fetchedAt": "2026-12-25T22:48:50.276Z",
+  "fetchedAt": "2026-12-26T10:55:13.789Z",
   "updated": {
-    "tables": "2026-12-25T17:55:43.603Z",
-    "absences": "2026-12-25T22:48:50.276Z"
+    "tables": "2026-12-26T10:55:13.789Z",
+    "absences": "2026-12-26T10:55:13.789Z"
   },
   "sources": [
     {
@@ -3781,18 +3781,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9937/overview/brentford"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/callum-wilson/profil/spieler/123682"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-26",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Thigh problems",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -4504,18 +4499,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/mykhaylo-mudryk/profil/spieler/537860"
             }
           ],
           "ret": {
-            "Transfermarkt": "2026-12-26",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Ankle injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -5528,31 +5518,6 @@
             "FPL": "Expected back 16 Jan"
           },
           "injury": null,
-          "firstSeen": null
-        },
-        {
-          "player": "Dan Ballard",
-          "full": "Dan Ballard",
-          "position": "keskipuolustaja",
-          "pos": "KP",
-          "kind": "injury",
-          "reason": "Hamstring injury",
-          "since": null,
-          "returns": "2026-12-26",
-          "chance": null,
-          "importance": 3,
-          "key": [],
-          "source": "Transfermarkt",
-          "sources": [
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/dan-ballard/profil/spieler/503686"
-            }
-          ],
-          "injury": "Hamstring injury",
-          "ret": {
-            "Transfermarkt": "2026-12-26"
-          },
           "firstSeen": null
         },
         {
@@ -7269,6 +7234,30 @@
           "firstSeen": null
         },
         {
+          "player": "Eric Bocat",
+          "full": "Eric Bocat",
+          "position": "vasen puolustaja",
+          "pos": "VP",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Early January 2027",
+          "since": null,
+          "returns": "Early January 2027",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10194/overview/stoke-city"
+            }
+          ],
+          "ret": {
+            "FotMob": "Early January 2027"
+          },
+          "firstSeen": "2026-12-26T10:55:13.789Z"
+        },
+        {
           "player": "Junior Tchamadeu",
           "full": "Junior Tchamadeu",
           "position": "oikea puolustaja",
@@ -7394,6 +7383,30 @@
           "firstSeen": null
         },
         {
+          "player": "Oliver Rathbone",
+          "full": "Oliver Rathbone",
+          "position": "hyökkäävä keskikenttä",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
+          "returns": "Doubtful",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9841/overview/wrexham"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "firstSeen": "2026-12-26T10:55:13.789Z"
+        },
+        {
           "player": "Sam Smith",
           "full": "Sam Smith",
           "position": "hyökkääjä",
@@ -7450,6 +7463,30 @@
           },
           "injury": "Hamstring injury",
           "firstSeen": null
+        },
+        {
+          "player": "Zak Vyner",
+          "full": "Zak Vyner",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
+          "returns": "Doubtful",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/9841/overview/wrexham"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "firstSeen": "2026-12-26T10:55:13.789Z"
         }
       ]
     },
@@ -8075,6 +8112,30 @@
             "FotMob": "Early January 2027"
           },
           "firstSeen": null
+        },
+        {
+          "player": "Deji Elerewe",
+          "full": "Deji Elerewe",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Early January 2027",
+          "since": null,
+          "returns": "Early January 2027",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8430/overview/lincoln-city"
+            }
+          ],
+          "ret": {
+            "FotMob": "Early January 2027"
+          },
+          "firstSeen": "2026-12-26T10:55:13.789Z"
         },
         {
           "player": "Tendayi Darikwa",
