@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-27-sunnuntaivakio-2",
-  "fetchedAt": "2026-12-26T10:57:00.109Z",
+  "fetchedAt": "2026-12-26T16:50:27.692Z",
   "updated": {
-    "tables": "2026-12-26T10:57:00.109Z",
-    "absences": "2026-12-26T10:57:00.109Z"
+    "tables": "2026-12-26T16:50:27.692Z",
+    "absences": "2026-12-26T16:50:27.692Z"
   },
   "sources": [
     {
@@ -74,7 +74,7 @@
         "pts": 16,
         "venue": {
           "kind": "home",
-          "pos": 12,
+          "pos": 13,
           "played": 8,
           "w": 4,
           "d": 0,
@@ -95,7 +95,7 @@
             "pts": 16
           },
           "home": {
-            "pos": 12,
+            "pos": 13,
             "played": 8,
             "w": 4,
             "d": 0,
@@ -754,25 +754,36 @@
       },
       "homeAbsences": [
         {
-          "player": "Rudoni",
+          "player": "Jack Rudoni",
           "full": "Jack Rudoni",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "doubtful",
           "reason": "Shoulder injury - 75% chance of playing",
           "since": "2026-12-23",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 8,
-          "key": [],
+          "key": [
+            "joukkueen maalikuninkaita",
+            "joukkueen syöttökuninkaita",
+            "joukkueen parhaita arvosanalla"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": "2026-12-24T11:26:03.740Z"
         },
         {
@@ -1413,7 +1424,7 @@
             "pts": 18
           },
           "home": {
-            "pos": 13,
+            "pos": 14,
             "played": 8,
             "w": 3,
             "d": 2,
@@ -3472,7 +3483,7 @@
       "leagueLabel": "belgium/jupiler-pro-league",
       "home": {
         "name": "Gent",
-        "pos": 4,
+        "pos": 5,
         "played": 15,
         "w": 9,
         "d": 2,
@@ -3493,7 +3504,7 @@
         },
         "season": {
           "all": {
-            "pos": 4,
+            "pos": 5,
             "played": 15,
             "w": 9,
             "d": 2,
@@ -8494,7 +8505,7 @@
         },
         {
           "name": "Gent",
-          "pos": 4,
+          "pos": 5,
           "expected": 5,
           "surprises": 3,
           "drawsWeaker": 2,
@@ -8576,7 +8587,7 @@
         },
         {
           "name": "Gent",
-          "pos": 4,
+          "pos": 5,
           "expected": 5,
           "surprises": 3,
           "drawsWeaker": 2,
