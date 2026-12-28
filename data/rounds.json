@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T21:35:49.414Z",
- "today": "2026-12-27",
+ "generatedAt": "2026-12-28T01:44:32.877Z",
+ "today": "2026-12-28",
  "budgetEur": 40,
  "assumptions": {
   "prize": {
@@ -128,7 +128,7 @@
    "date": "2026-12-29",
    "closesAt": "2026-12-29T19:28:00.000Z",
    "status": "open",
-   "turnoverEur": 2508,
+   "turnoverEur": 2659,
    "turnoverEstimated": false,
    "guaranteeEur": 50000,
    "bonusPoolEur": null,
@@ -136,10 +136,10 @@
    "rowPriceEstimated": false,
    "avgRowEv": 0.065,
    "pools": [
-    912.9120000000001,
-    260.832,
-    179.322,
-    277.134
+    967.8760000000002,
+    276.536,
+    190.1185,
+    293.81950000000006
    ],
    "source": "Yle Teksti-TV 479 (pelijakauma 12.55)",
    "note": null,
@@ -158,9 +158,9 @@
      ],
      "crowdEstimated": false,
      "market": [
-      0.3455346510106121,
-      0.27085136909189195,
-      0.3836139798974959
+      0.33873197708868263,
+      0.27552834287971556,
+      0.3857396800316018
      ],
      "model": [
       0.2439556688734369,
@@ -168,30 +168,29 @@
       0.5030617918927148
      ],
      "p": [
-      0.3024701060242822,
-      0.27524525946953454,
-      0.4222846345061832
+      0.29874502728851365,
+      0.27788098456784105,
+      0.4233739881436452
      ],
      "basis": "model+market",
      "pLow": [
-      0.28118084759875184,
-      0.3067306782524237,
-      0.4120884741488243
+      0.2793715448133901,
+      0.3081158401002882,
+      0.4125126150863217
      ],
      "ratio": [
-      1.1633465616318546,
-      0.8095448807927486,
-      1.055711586265458
+      1.1490193357250524,
+      0.8172970134348265,
+      1.058434970359113
      ],
      "result": null,
      "explain": {
-      "headline": "Pelaajat aliarvostavat tässä: kotivoitto",
-      "tone": "good",
+      "headline": "Pelaajat ja meidän arvio ovat samaa mieltä",
+      "tone": "neutral",
       "lines": [
        "Meidän arvio: kotivoitto 30 %, tasapeli 28 %, vierasvoitto 42 %. Todennäköisin tulos on vierasvoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Tottenham - Brighton) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
        "Pelaajat veikkaavat: kotivoitto 26 %, tasapeli 34 %, vierasvoitto 40 %.",
-       "Kotivoitto: vain 26 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 30 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tasapeli: 34 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 28 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -215,21 +214,13 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (42 %). Pelaajat aliarvostavat: kotivoitto (arvio 30 %, pelaajat 26 %).",
+       "summary": "Todennäköisin: vierasvoitto (42 %).",
        "signs": [
         {
          "sign": "1",
          "label": "Kotivoitto",
-         "tags": [
-          {
-           "text": "pelaajat aliarvostavat",
-           "tone": "good"
-          }
-         ],
-         "pros": [
-          "Oma arvio: 30 %",
-          "Vain 26 % pelaajista veikkaa tätä (oma arvio 30 %), joten voitto jaetaan harvempien kesken"
-         ],
+         "tags": [],
+         "pros": [],
          "cons": [
           "Tällä kaudella Brighton on kerännyt enemmän pisteitä (1,9 vs 1,4 per ottelu)"
          ]
@@ -272,15 +263,15 @@
      "home": "Hull",
      "away": "Leeds U",
      "crowd": [
-      0.36,
-      0.26,
+      0.35,
+      0.27,
       0.38
      ],
      "crowdEstimated": false,
      "market": [
-      0.20522144642591864,
-      0.2644309953947411,
-      0.5303475581793403
+      0.20679468242245203,
+      0.2658788774002954,
+      0.5273264401772526
      ],
      "model": [
       0.42036346102285527,
@@ -288,20 +279,20 @@
       0.30644908973549545
      ],
      "p": [
-      0.29181538719290595,
-      0.26690542637955716,
-      0.44127918642753694
+      0.29138094288962335,
+      0.26912704338090837,
+      0.4394920137294683
      ],
      "basis": "model+market",
      "pLow": [
-      0.3250803649139853,
-      0.2642109239558937,
-      0.4107087111301211
+      0.3201241697630002,
+      0.2702180919431076,
+      0.40965773829389224
      ],
      "ratio": [
-      0.8105982977580721,
-      1.026559332229066,
-      1.161261016914571
+      0.8325169796846382,
+      0.9967668273366976,
+      1.1565579308670217
      ],
      "result": null,
      "explain": {
@@ -310,9 +301,9 @@
       "lines": [
        "Meidän arvio: kotivoitto 29 %, tasapeli 27 %, vierasvoitto 44 %. Todennäköisin tulos on vierasvoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Hull - Leeds) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 36 %, tasapeli 26 %, vierasvoitto 38 %.",
+       "Pelaajat veikkaavat: kotivoitto 35 %, tasapeli 27 %, vierasvoitto 38 %.",
        "Vierasvoitto: vain 38 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 44 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 36 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 29 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Kotivoitto: 35 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 29 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -348,7 +339,7 @@
          ],
          "pros": [],
          "cons": [
-          "36 % pelaajista veikkaa tätä (oma arvio 29 %), joten voitto jaetaan monen kanssa"
+          "35 % pelaajista veikkaa tätä (oma arvio 29 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -391,15 +382,15 @@
      "home": "Everton",
      "away": "Mancheste.C",
      "crowd": [
-      0.06,
-      0.14,
-      0.8
+      0.0505,
+      0.1414,
+      0.8081
      ],
      "crowdEstimated": false,
      "market": [
-      0.19396400432610128,
-      0.22652390912904397,
-      0.5795120865448548
+      0.19225634178905207,
+      0.22029372496662214,
+      0.5874499332443257
      ],
      "model": [
       0.25267561559924734,
@@ -407,32 +398,32 @@
       0.49130619992277696
      ],
      "p": [
-      0.18143290473623067,
-      0.22411681271532397,
-      0.5944502825484453
+      0.17649805702610546,
+      0.22178096318661267,
+      0.6017209797872818
      ],
      "basis": "model+market",
      "pLow": [
-      0.10744331158830067,
-      0.18240929723047467,
-      0.7101473911812247
+      0.0974485846005127,
+      0.18278759530586328,
+      0.719763820093624
      ],
      "ratio": [
-      3.0238817456038447,
-      1.6008343765380282,
-      0.7430628531855566
+      3.49501103021991,
+      1.5684650861853795,
+      0.7446120279510974
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: kotivoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 18 %, tasapeli 22 %, vierasvoitto 59 %. Todennäköisin tulos on vierasvoitto, noin 6 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 18 %, tasapeli 22 %, vierasvoitto 60 %. Todennäköisin tulos on vierasvoitto, noin 6 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Everton - Manchester City) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 6 %, tasapeli 14 %, vierasvoitto 80 %.",
-       "Kotivoitto: vain 6 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 18 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 5 %, tasapeli 14 %, vierasvoitto 81 %.",
+       "Kotivoitto: vain 5 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 18 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tasapeli: vain 14 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 22 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Vierasvoitto: 80 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 59 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Vierasvoitto: 81 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 60 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -455,7 +446,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (59 %). Pelaajat aliarvostavat: kotivoitto (arvio 18 %, pelaajat 6 %) ja tasapeli (arvio 22 %, pelaajat 14 %). Ylipelattu: vierasvoitto (80 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: vierasvoitto (60 %). Pelaajat aliarvostavat: kotivoitto (arvio 18 %, pelaajat 5 %) ja tasapeli (arvio 22 %, pelaajat 14 %). Ylipelattu: vierasvoitto (81 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -467,7 +458,7 @@
           }
          ],
          "pros": [
-          "Vain 6 % pelaajista veikkaa tätä (oma arvio 18 %), joten voitto jaetaan harvempien kesken"
+          "Vain 5 % pelaajista veikkaa tätä (oma arvio 18 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
           "Oma arvio vain 18 %",
@@ -486,7 +477,9 @@
          "pros": [
           "Vain 14 % pelaajista veikkaa tätä (oma arvio 22 %), joten voitto jaetaan harvempien kesken"
          ],
-         "cons": []
+         "cons": [
+          "Toinen joukkue on selvä suosikki, tasapeli on epätodennäköisempi"
+         ]
         },
         {
          "sign": "2",
@@ -502,12 +495,12 @@
           }
          ],
          "pros": [
-          "Oma arvio: 59 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 58 %",
+          "Oma arvio: 60 % — ottelun todennäköisin lopputulos",
+          "Kertoimet antavat 59 %",
           "Tällä kaudella Mancheste.C on kerännyt enemmän pisteitä (2,0 vs 1,1 per ottelu)"
          ],
          "cons": [
-          "80 % pelaajista veikkaa tätä (oma arvio 59 %), joten voitto jaetaan monen kanssa"
+          "81 % pelaajista veikkaa tätä (oma arvio 60 %), joten voitto jaetaan monen kanssa"
          ]
         }
        ]
@@ -519,15 +512,15 @@
      "home": "Middlesbrou",
      "away": "Bolton",
      "crowd": [
-      0.81,
-      0.14,
-      0.05
+      0.8182,
+      0.1414,
+      0.0404
      ],
      "crowdEstimated": false,
      "market": [
-      0.6804811660374046,
-      0.18781280182632368,
-      0.13170603213627186
+      0.6853058937929407,
+      0.183015414131838,
+      0.13167869207522143
      ],
      "model": [
       0.6212064105161837,
@@ -535,20 +528,20 @@
       0.15432561051575153
      ],
      "p": [
-      0.6871283727487325,
-      0.19199018086012376,
-      0.12088144639114384
+      0.6925084371978729,
+      0.19016272423694738,
+      0.11732883856517975
      ],
      "basis": "model+market",
      "pLow": [
-      0.7553068438690386,
-      0.16598372099101258,
-      0.07870943513994876
+      0.7637622962082083,
+      0.16638085168803254,
+      0.06985685210375904
      ],
      "ratio": [
-      0.8483066330231265,
-      1.3713584347151695,
-      2.417628927822877
+      0.8463803925664543,
+      1.3448566070505472,
+      2.9041791724054398
      ],
      "result": null,
      "explain": {
@@ -557,10 +550,10 @@
       "lines": [
        "Meidän arvio: kotivoitto 69 %, tasapeli 19 %, vierasvoitto 12 %. Todennäköisin tulos on kotivoitto, noin 7 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Middlesbrough - Bolton) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 81 %, tasapeli 14 %, vierasvoitto 5 %.",
-       "Vierasvoitto: vain 5 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 12 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 82 %, tasapeli 14 %, vierasvoitto 4 %.",
+       "Vierasvoitto: vain 4 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 12 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tasapeli: vain 14 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 19 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 81 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 69 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Kotivoitto: 82 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 69 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -583,7 +576,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (69 %). Pelaajat aliarvostavat: tasapeli (arvio 19 %, pelaajat 14 %) ja vierasvoitto (arvio 12 %, pelaajat 5 %). Ylipelattu: kotivoitto (81 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (69 %). Pelaajat aliarvostavat: tasapeli (arvio 19 %, pelaajat 14 %) ja vierasvoitto (arvio 12 %, pelaajat 4 %). Ylipelattu: kotivoitto (82 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -600,11 +593,11 @@
          ],
          "pros": [
           "Oma arvio: 69 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 68 %",
+          "Kertoimet antavat 69 %",
           "Middlesbrou: 8 voittoa 11 kotiottelussa"
          ],
          "cons": [
-          "81 % pelaajista veikkaa tätä (oma arvio 69 %), joten voitto jaetaan monen kanssa"
+          "82 % pelaajista veikkaa tätä (oma arvio 69 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -634,7 +627,7 @@
           }
          ],
          "pros": [
-          "Vain 5 % pelaajista veikkaa tätä (oma arvio 12 %), joten voitto jaetaan harvempien kesken"
+          "Vain 4 % pelaajista veikkaa tätä (oma arvio 12 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
           "Oma arvio vain 12 %",
@@ -650,15 +643,15 @@
      "home": "Watford",
      "away": "Wolverhampt",
      "crowd": [
-      0.08,
-      0.18,
-      0.74
+      0.0891,
+      0.1782,
+      0.7327
      ],
      "crowdEstimated": false,
      "market": [
-      0.15701400140255845,
-      0.2190893042826397,
-      0.6238966943148018
+      0.156610334939906,
+      0.2210969434445732,
+      0.6222927216155206
      ],
      "model": [
       0.31437018200664746,
@@ -666,20 +659,20 @@
       0.41525741061544924
      ],
      "p": [
-      0.18574178935253555,
-      0.2305648237893756,
-      0.5836933868580888
+      0.188239448857746,
+      0.23088986422815255,
+      0.5808706869141015
      ],
      "basis": "model+market",
      "pLow": [
-      0.12402788537578505,
-      0.2072775709648026,
-      0.6686945436594124
+      0.13151527676190666,
+      0.20598628919507303,
+      0.6624984340430203
      ],
      "ratio": [
-      2.321772366906694,
-      1.2809156877187533,
-      0.7887748471055254
+      2.1126761936896297,
+      1.2956782504385664,
+      0.7927810658033322
      ],
      "result": null,
      "explain": {
@@ -688,10 +681,10 @@
       "lines": [
        "Meidän arvio: kotivoitto 19 %, tasapeli 23 %, vierasvoitto 58 %. Todennäköisin tulos on vierasvoitto, noin 6 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Watford - Wolves) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 8 %, tasapeli 18 %, vierasvoitto 74 %.",
-       "Kotivoitto: vain 8 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 19 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 9 %, tasapeli 18 %, vierasvoitto 73 %.",
+       "Kotivoitto: vain 9 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 19 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tasapeli: vain 18 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 23 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Vierasvoitto: 74 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 58 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Vierasvoitto: 73 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 58 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -714,7 +707,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (58 %). Pelaajat aliarvostavat: kotivoitto (arvio 19 %, pelaajat 8 %) ja tasapeli (arvio 23 %, pelaajat 18 %). Ylipelattu: vierasvoitto (74 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: vierasvoitto (58 %). Pelaajat aliarvostavat: kotivoitto (arvio 19 %, pelaajat 9 %) ja tasapeli (arvio 23 %, pelaajat 18 %). Ylipelattu: vierasvoitto (73 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -726,7 +719,7 @@
           }
          ],
          "pros": [
-          "Vain 8 % pelaajista veikkaa tätä (oma arvio 19 %), joten voitto jaetaan harvempien kesken"
+          "Vain 9 % pelaajista veikkaa tätä (oma arvio 19 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
           "Oma arvio vain 19 %",
@@ -766,7 +759,7 @@
           "Tällä kaudella Wolverhampt on kerännyt enemmän pisteitä (1,9 vs 0,9 per ottelu)"
          ],
          "cons": [
-          "74 % pelaajista veikkaa tätä (oma arvio 58 %), joten voitto jaetaan monen kanssa"
+          "73 % pelaajista veikkaa tätä (oma arvio 58 %), joten voitto jaetaan monen kanssa"
          ]
         }
        ]
@@ -784,9 +777,9 @@
      ],
      "crowdEstimated": false,
      "market": [
-      0.3658944206944159,
-      0.2501422983299626,
-      0.38396328097562155
+      0.3631850364831889,
+      0.25121109762107974,
+      0.3856038658957314
      ],
      "model": [
       0.43430975747734807,
@@ -794,20 +787,20 @@
       0.29377222391997343
      ],
      "p": [
-      0.3776494278319734,
-      0.26939641588177543,
-      0.35295415628625126
+      0.37617094708935206,
+      0.26999345346731113,
+      0.35383559944333687
      ],
      "basis": "model+market",
      "pLow": [
-      0.343435430341478,
-      0.30377721744750114,
-      0.3527873522110208
+      0.34272694864630626,
+      0.3040821012867511,
+      0.35319095006694257
      ],
      "ratio": [
-      1.2182239607483014,
-      0.7923423996522806,
-      1.0084404465321466
+      1.2134546680301679,
+      0.7940983925509151,
+      1.0109588555523912
      ],
      "result": null,
      "explain": {
@@ -900,9 +893,9 @@
      "home": "Swansea",
      "away": "QPR",
      "crowd": [
-      0.66,
-      0.22,
-      0.12
+      0.6566,
+      0.2222,
+      0.1212
      ],
      "crowdEstimated": false,
      "market": [
@@ -916,20 +909,20 @@
       0.25536549964267835
      ],
      "p": [
-      0.47664504584467915,
-      0.26190790091540206,
-      0.2614470532399188
+      0.4760794941973306,
+      0.2621909257413643,
+      0.2617295800613051
      ],
      "basis": "model+market",
      "pLow": [
-      0.5734690098133721,
-      0.24542911680052923,
-      0.1811018733860987
+      0.5713417730670743,
+      0.24665314470912514,
+      0.1820050822238005
      ],
      "ratio": [
-      0.722189463401029,
-      1.190490458706373,
-      2.17872544366599
+      0.7250677645405583,
+      1.1799771635524947,
+      2.1594849840041674
      ],
      "result": null,
      "explain": {
@@ -1026,8 +1019,8 @@
      "home": "Bristol C",
      "away": "Stoke",
      "crowd": [
-      0.22,
-      0.31,
+      0.23,
+      0.3,
       0.47
      ],
      "crowdEstimated": false,
@@ -1042,30 +1035,30 @@
       0.4364360847469409
      ],
      "p": [
-      0.2933838896677028,
-      0.28422960859747565,
-      0.4223865017348215
+      0.29517891775014404,
+      0.2826744474021004,
+      0.4221466348477555
      ],
      "basis": "model+market",
      "pLow": [
-      0.25496138411196184,
-      0.2978930987439194,
-      0.4471455171441188
+      0.2612912155716755,
+      0.29202640797561025,
+      0.4466823764527143
      ],
      "ratio": [
-      1.3335631348531944,
-      0.9168697051531473,
-      0.8986946845421735
+      1.2833865989136697,
+      0.9422481580070013,
+      0.8981843294633096
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: kotivoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 29 %, tasapeli 28 %, vierasvoitto 42 %. Todennäköisin tulos on vierasvoitto, noin 4 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 30 %, tasapeli 28 %, vierasvoitto 42 %. Todennäköisin tulos on vierasvoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Bristol City - Stoke) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 22 %, tasapeli 31 %, vierasvoitto 47 %.",
-       "Kotivoitto: vain 22 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 29 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 23 %, tasapeli 30 %, vierasvoitto 47 %.",
+       "Kotivoitto: vain 23 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 30 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1088,7 +1081,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: vierasvoitto (42 %). Pelaajat aliarvostavat: kotivoitto (arvio 29 %, pelaajat 22 %).",
+       "summary": "Todennäköisin: vierasvoitto (42 %). Pelaajat aliarvostavat: kotivoitto (arvio 30 %, pelaajat 23 %).",
        "signs": [
         {
          "sign": "1",
@@ -1100,7 +1093,7 @@
           }
          ],
          "pros": [
-          "Vain 22 % pelaajista veikkaa tätä (oma arvio 29 %), joten voitto jaetaan harvempien kesken"
+          "Vain 23 % pelaajista veikkaa tätä (oma arvio 30 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
           "Bristol C: vain 2 voittoa 11 kotiottelussa",
@@ -1113,7 +1106,7 @@
          "tags": [],
          "pros": [],
          "cons": [],
-         "note": "Ei erityistä puolesta tai vastaan: oma arvio 28 %, pelaajista 31 % veikkaa tätä"
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 28 %, pelaajista 30 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -1140,15 +1133,15 @@
      "home": "West Bromwi",
      "away": "Preston",
      "crowd": [
-      0.83,
+      0.84,
       0.11,
-      0.06
+      0.05
      ],
      "crowdEstimated": false,
      "market": [
-      0.6887998723834169,
-      0.1959765327283362,
-      0.11522359488824686
+      0.6947910328372087,
+      0.1889831609317208,
+      0.11622580623107058
      ],
      "model": [
       0.6276399778413709,
@@ -1156,32 +1149,32 @@
       0.15049091283620736
      ],
      "p": [
-      0.6963676432418365,
-      0.18859134385056583,
-      0.11504101290759765
+      0.7021083089587584,
+      0.18530334568533025,
+      0.11258834535591139
      ],
      "basis": "model+market",
      "pLow": [
-      0.7699814383436948,
-      0.14587441862826472,
-      0.08414414302804055
+      0.7790551306426708,
+      0.1448319792163408,
+      0.0761128901409885
      ],
      "ratio": [
-      0.8389971605323332,
-      1.7144667622778713,
-      1.9173502151266275
+      0.8358432249509029,
+      1.6845758698666387,
+      2.2517669071182276
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: vierasvoitto",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 70 %, tasapeli 19 %, vierasvoitto 12 %. Todennäköisin tulos on kotivoitto, noin 7 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 70 %, tasapeli 19 %, vierasvoitto 11 %. Todennäköisin tulos on kotivoitto, noin 7 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: West Brom - Preston) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 83 %, tasapeli 11 %, vierasvoitto 6 %.",
-       "Vierasvoitto: vain 6 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 12 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
+       "Pelaajat veikkaavat: kotivoitto 84 %, tasapeli 11 %, vierasvoitto 5 %.",
+       "Vierasvoitto: vain 5 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 11 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Tasapeli: vain 11 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 19 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 83 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 70 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Kotivoitto: 84 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 70 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1204,7 +1197,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (70 %). Pelaajat aliarvostavat: tasapeli (arvio 19 %, pelaajat 11 %) ja vierasvoitto (arvio 12 %, pelaajat 6 %). Ylipelattu: kotivoitto (83 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (70 %). Pelaajat aliarvostavat: tasapeli (arvio 19 %, pelaajat 11 %) ja vierasvoitto (arvio 11 %, pelaajat 5 %). Ylipelattu: kotivoitto (84 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -1225,7 +1218,7 @@
           "Tällä kaudella West Bromwi on kerännyt enemmän pisteitä (1,9 vs 0,7 per ottelu)"
          ],
          "cons": [
-          "83 % pelaajista veikkaa tätä (oma arvio 70 %), joten voitto jaetaan monen kanssa"
+          "84 % pelaajista veikkaa tätä (oma arvio 70 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -1255,10 +1248,10 @@
           }
          ],
          "pros": [
-          "Vain 6 % pelaajista veikkaa tätä (oma arvio 12 %), joten voitto jaetaan harvempien kesken"
+          "Vain 5 % pelaajista veikkaa tätä (oma arvio 11 %), joten voitto jaetaan harvempien kesken"
          ],
          "cons": [
-          "Oma arvio vain 12 %",
+          "Oma arvio vain 11 %",
           "Kertoimet antavat vain 12 %"
          ]
         }
@@ -1277,9 +1270,9 @@
      ],
      "crowdEstimated": false,
      "market": [
-      0.5228935707858683,
-      0.23399487292667606,
-      0.24311155628745565
+      0.5244084954680748,
+      0.23177560663897626,
+      0.24381589789294902
      ],
      "model": [
       0.559781409720776,
@@ -1287,32 +1280,32 @@
       0.19416020586422933
      ],
      "p": [
-      0.5744070421195899,
-      0.20941404913277661,
-      0.21617890874763349
+      0.5751943488152972,
+      0.20829588145799105,
+      0.21650976972671163
      ],
      "basis": "model+market",
      "pLow": [
-      0.6755272612317177,
-      0.1403622650017987,
-      0.1841104737664836
+      0.6758356971788505,
+      0.13995506553894585,
+      0.18420923728220365
      ],
      "ratio": [
-      0.7557987396310394,
-      2.3268227681419624,
-      1.4411927249842234
+      0.7568346694938121,
+      2.3143986828665675,
+      1.4433984648447442
      ],
      "result": null,
      "explain": {
       "headline": "Pelaajat aliarvostavat tässä: tasapeli",
       "tone": "good",
       "lines": [
-       "Meidän arvio: kotivoitto 57 %, tasapeli 21 %, vierasvoitto 22 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
+       "Meidän arvio: kotivoitto 58 %, tasapeli 21 %, vierasvoitto 22 %. Todennäköisin tulos on kotivoitto, noin 6 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Birmingham - Cardiff) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
        "Pelaajat veikkaavat: kotivoitto 76 %, tasapeli 9 %, vierasvoitto 15 %.",
        "Tasapeli: vain 9 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 21 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
        "Vierasvoitto: vain 15 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 22 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Kotivoitto: 76 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 57 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
+       "Kotivoitto: 76 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 58 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1335,7 +1328,7 @@
        }
       ],
       "quick": {
-       "summary": "Todennäköisin: kotivoitto (57 %). Pelaajat aliarvostavat: tasapeli (arvio 21 %, pelaajat 9 %) ja vierasvoitto (arvio 22 %, pelaajat 15 %). Ylipelattu: kotivoitto (76 % pelaajista veikkaa).",
+       "summary": "Todennäköisin: kotivoitto (58 %). Pelaajat aliarvostavat: tasapeli (arvio 21 %, pelaajat 9 %) ja vierasvoitto (arvio 22 %, pelaajat 15 %). Ylipelattu: kotivoitto (76 % pelaajista veikkaa).",
        "signs": [
         {
          "sign": "1",
@@ -1351,12 +1344,12 @@
           }
          ],
          "pros": [
-          "Oma arvio: 57 % — ottelun todennäköisin lopputulos",
+          "Oma arvio: 58 % — ottelun todennäköisin lopputulos",
           "Kertoimet antavat 52 %",
           "Cardiff C: 7 tappiota 11 vierasottelussa"
          ],
          "cons": [
-          "76 % pelaajista veikkaa tätä (oma arvio 57 %), joten voitto jaetaan monen kanssa"
+          "76 % pelaajista veikkaa tätä (oma arvio 58 %), joten voitto jaetaan monen kanssa"
          ]
         },
         {
@@ -1400,9 +1393,9 @@
      "home": "Derby",
      "away": "Sheffield U",
      "crowd": [
-      0.1782,
-      0.3267,
-      0.495
+      0.1818,
+      0.3232,
+      0.4949
      ],
      "crowdEstimated": false,
      "market": [
@@ -1416,20 +1409,20 @@
       0.42225261252268376
      ],
      "p": [
-      0.2801782236026238,
-      0.28259396827046723,
-      0.43722780812690903
+      0.2809154438444249,
+      0.28203274365254277,
+      0.4370518125030324
      ],
      "basis": "model+market",
      "pLow": [
-      0.2251312301546802,
-      0.30614045058464934,
-      0.4687283192606704
+      0.22758519566629068,
+      0.30404978643752606,
+      0.46836501789618323
      ],
      "ratio": [
-      1.5722683703850941,
-      0.8649953115104598,
-      0.883288501266483
+      1.5451894600903462,
+      0.8726260632813824,
+      0.8831113608871133
      ],
      "result": null,
      "explain": {
@@ -1438,9 +1431,8 @@
       "lines": [
        "Meidän arvio: kotivoitto 28 %, tasapeli 28 %, vierasvoitto 44 %. Todennäköisin tulos on vierasvoitto, noin 4 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Derby - Sheffield Utd) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 18 %, tasapeli 33 %, vierasvoitto 50 %.",
+       "Pelaajat veikkaavat: kotivoitto 18 %, tasapeli 32 %, vierasvoitto 49 %.",
        "Kotivoitto: vain 18 % pelaajista veikkaa sitä, vaikka sen mahdollisuus on meidän arviomme mukaan 28 %. Jos tämä tulee ja koko rivisi osuu, voitto jaetaan harvempien kesken.",
-       "Tasapeli: 33 % pelaajista veikkaa sitä, mutta meidän arviomme on vain 28 %. Jos tämä tulee ja rivisi osuu, joudut jakamaan voiton monen kanssa.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
       "facts": [],
@@ -1485,16 +1477,10 @@
         {
          "sign": "X",
          "label": "Tasapeli",
-         "tags": [
-          {
-           "text": "ylipelattu",
-           "tone": "warn"
-          }
-         ],
+         "tags": [],
          "pros": [],
-         "cons": [
-          "33 % pelaajista veikkaa tätä (oma arvio 28 %), joten voitto jaetaan monen kanssa"
-         ]
+         "cons": [],
+         "note": "Ei erityistä puolesta tai vastaan: oma arvio 28 %, pelaajista 32 % veikkaa tätä"
         },
         {
          "sign": "2",
@@ -1523,15 +1509,15 @@
      "home": "Norwich C",
      "away": "Charlton",
      "crowd": [
-      0.82,
-      0.12,
-      0.06
+      0.8182,
+      0.1212,
+      0.0606
      ],
      "crowdEstimated": false,
      "market": [
-      0.6243525579421639,
-      0.21385869226064927,
-      0.16178874979718683
+      0.626474365452829,
+      0.21118705984722064,
+      0.16233857469995047
      ],
      "model": [
       0.5604559381525789,
@@ -1539,20 +1525,20 @@
       0.1936913740752097
      ],
      "p": [
-      0.6415171277931209,
-      0.20835850225460553,
-      0.1501243699522737
+      0.6422542161058581,
+      0.2072034966042699,
+      0.150542287289872
      ],
      "basis": "model+market",
      "pLow": [
-      0.7413616418992095,
-      0.16162751438825232,
-      0.09701084371253833
+      0.7405389214502426,
+      0.16188794850710087,
+      0.09757313004265661
      ],
      "ratio": [
-      0.7823379607233182,
-      1.7363208521217128,
-      2.502072832537895
+      0.7849599316864557,
+      1.7095998069659233,
+      2.484196159898878
      ],
      "result": null,
      "explain": {
@@ -1604,7 +1590,7 @@
          ],
          "pros": [
           "Oma arvio: 64 % — ottelun todennäköisin lopputulos",
-          "Kertoimet antavat 62 %",
+          "Kertoimet antavat 63 %",
           "Charlton: 7 tappiota 11 vierasottelussa"
          ],
          "cons": [
@@ -1653,9 +1639,9 @@
      "home": "Millwall",
      "away": "Portsmouth",
      "crowd": [
-      0.49,
+      0.48,
       0.26,
-      0.25
+      0.26
      ],
      "crowdEstimated": false,
      "market": [
@@ -1669,20 +1655,20 @@
       0.2591651124664032
      ],
      "p": [
-      0.4703119945750824,
-      0.2709053564099459,
-      0.2587826490149718
+      0.4688246635267932,
+      0.27088516039703353,
+      0.26029017607617333
      ],
      "basis": "model+market",
      "pLow": [
-      0.4801486258201954,
-      0.2654483883084732,
-      0.25440298587133137
+      0.4744215296400565,
+      0.26541033279319287,
+      0.2601681375667506
      ],
      "ratio": [
-      0.9598203970920048,
-      1.041943678499792,
-      1.035130596059887
+      0.9767180490141525,
+      1.041866001527052,
+      1.0011160618314359
      ],
      "result": null,
      "explain": {
@@ -1691,7 +1677,7 @@
       "lines": [
        "Meidän arvio: kotivoitto 47 %, tasapeli 27 %, vierasvoitto 26 %. Todennäköisin tulos on kotivoitto, noin 5 kertaa kymmenestä.",
        "Arvio on laskettu vedonvälittäjien kertoimista (haettu ottelu: Millwall - Portsmouth) ja joukkueiden tilastotaulukosta (tämän ja viime kauden tulokset, kotona ja vieraissa). Varmuuden vuoksi sitä on vedetty kohti pelaajien arviota, koska yksittäinen lähde voi olla väärässä.",
-       "Pelaajat veikkaavat: kotivoitto 49 %, tasapeli 26 %, vierasvoitto 25 %.",
+       "Pelaajat veikkaavat: kotivoitto 48 %, tasapeli 26 %, vierasvoitto 26 %.",
        "Erot ovat pieniä, joten tästä ottelusta ei synny erityistä etua. Se on silti mukana, koska kuponki tarvitsee merkin jokaiseen otteluun.",
        "Tämä on arvio, ei lupaus: ottelu voi päättyä miten tahansa."
       ],
@@ -1762,12 +1748,12 @@
    "ev": {
     "cfg": {
      "rowPriceEur": 0.1,
-     "otherRows": 25080,
+     "otherRows": 26590,
      "pools": [
-      912.9120000000001,
-      260.832,
-      179.322,
-      277.134
+      967.8760000000002,
+      276.536,
+      190.1185,
+      293.81950000000006
      ],
      "guaranteeEur": 50000,
      "avgRowEv": 0.065
@@ -1778,23 +1764,23 @@
     {
      "rows": 1,
      "costEur": 0.1,
-     "evEur": 0.6103887268392841,
-     "roi": 6.103887268392841,
-     "valueMultiple": 9.390595797527448,
+     "evEur": 0.786593251585638,
+     "roi": 7.86593251585638,
+     "valueMultiple": 12.101434639779045,
      "pAtLeast": [
-      0.000015200327261438286,
-      0.00032422772347288345,
-      0.0030717072137302465,
-      0.017284781284709973
+      0.000021098041724240654,
+      0.00042927773149408497,
+      0.003888735432572149,
+      0.02098768811668051
      ],
-     "valueMultipleLow": 8.0736053062236,
-     "roiLow": 5.24784344904534,
+     "valueMultipleLow": 9.274340229175532,
+     "roiLow": 6.028321148964096,
      "selection": [
       "2",
       "2",
       "1",
+      "1",
       "X",
-      "2",
       "1",
       "1",
       "2",
@@ -1809,23 +1795,23 @@
     {
      "rows": 2,
      "costEur": 0.2,
-     "evEur": 1.1818766932918032,
-     "roi": 5.9093834664590155,
-     "valueMultiple": 9.091359179167716,
+     "evEur": 1.557685929820779,
+     "roi": 7.788429649103895,
+     "valueMultiple": 11.982199460159839,
      "pAtLeast": [
-      0.00006960194347747686,
-      0.001201274930051578,
-      0.009213731515459499,
-      0.04230371970873325
+      0.000038298813007229456,
+      0.00070476073077165,
+      0.005791502561346129,
+      0.028589840555963114
      ],
-     "valueMultipleLow": 6.616902392994464,
-     "roiLow": 4.300986555446402,
+     "valueMultipleLow": 8.504682145335016,
+     "roiLow": 5.528043394467761,
      "selection": [
       "2",
       "2",
       "1",
+      "1",
       "1X",
-      "2",
       "1",
       "1",
       "2",
@@ -1836,32 +1822,32 @@
       "1"
      ],
      "added": {
-      "match": 3,
+      "match": 4,
       "sign": "1"
      }
     },
     {
      "rows": 4,
      "costEur": 0.4,
-     "evEur": 2.7962855563246944,
-     "roi": 6.990713890811736,
-     "valueMultiple": 10.754944447402671,
+     "evEur": 2.9711404227392366,
+     "roi": 7.427851056848091,
+     "valueMultiple": 11.42746316438168,
      "pAtLeast": [
-      0.00010777966751048299,
-      0.0017800957296490033,
-      0.012973142100027165,
-      0.056326258721790826
+      0.00007432361386768084,
+      0.0012719088224226079,
+      0.009635677395019911,
+      0.04365946698188942
      ],
-     "valueMultipleLow": 7.0740342467928565,
-     "roiLow": 4.598122260415357,
+     "valueMultipleLow": 8.407206332392448,
+     "roiLow": 5.464684116055092,
      "selection": [
       "2",
       "2",
       "1",
-      "1X",
-      "2",
       "1",
+      "1X",
       "12",
+      "1",
       "2",
       "1",
       "1",
@@ -1870,33 +1856,101 @@
       "1"
      ],
      "added": {
-      "match": 6,
+      "match": 5,
       "sign": "2"
      }
     },
     {
      "rows": 8,
      "costEur": 0.8,
-     "evEur": 5.534261419153336,
-     "roi": 6.91782677394167,
-     "valueMultiple": 10.642810421448722,
+     "evEur": 5.416357387001783,
+     "roi": 6.7704467337522285,
+     "valueMultiple": 10.416071898080352,
      "pAtLeast": [
-      0.00017684553025360352,
-      0.002762828732092974,
-      0.018880801665434325,
-      0.07650322943655893
+      0.0001262931478961913,
+      0.002038161846724728,
+      0.014435019850163619,
+      0.060880471722125434
      ],
-     "valueMultipleLow": 6.741104855086047,
-     "roiLow": 4.381718155805931,
+     "valueMultipleLow": 7.310046636135643,
+     "roiLow": 4.751530313488168,
      "selection": [
       "2",
       "2",
       "1",
+      "1",
       "1X",
-      "2",
+      "12",
       "1",
       "12",
+      "1",
+      "1",
       "2",
+      "1",
+      "1"
+     ],
+     "added": {
+      "match": 7,
+      "sign": "1"
+     }
+    },
+    {
+     "rows": 12,
+     "costEur": 1.2000000000000002,
+     "evEur": 8.409054426841768,
+     "roi": 7.007545355701472,
+     "valueMultiple": 10.780839008771498,
+     "pAtLeast": [
+      0.000301322632307295,
+      0.004445244711223013,
+      0.028279834244914825,
+      0.10606164634768556
+     ],
+     "valueMultipleLow": 7.419235624810448,
+     "roiLow": 4.822503156126791,
+     "selection": [
+      "2",
+      "2",
+      "1",
+      "1",
+      "1X2",
+      "12",
+      "1",
+      "12",
+      "1",
+      "1",
+      "2",
+      "1",
+      "1"
+     ],
+     "added": {
+      "match": 4,
+      "sign": "2"
+     }
+    },
+    {
+     "rows": 24,
+     "costEur": 2.4000000000000004,
+     "evEur": 16.361585455609802,
+     "roi": 6.81732727317075,
+     "valueMultiple": 10.488195804878078,
+     "pAtLeast": [
+      0.000494998024042198,
+      0.006859289154313085,
+      0.040490108178729105,
+      0.1403284317986372
+     ],
+     "valueMultipleLow": 6.906368859547486,
+     "roiLow": 4.489139758705865,
+     "selection": [
+      "2",
+      "2",
+      "1",
+      "1",
+      "1X2",
+      "12",
+      "1",
+      "12",
       "1",
       "1",
       "12",
@@ -1909,28 +1963,28 @@
      }
     },
     {
-     "rows": 16,
-     "costEur": 1.6,
-     "evEur": 10.518717426313014,
-     "roi": 6.574198391445633,
-     "valueMultiple": 10.11415137145482,
+     "rows": 36,
+     "costEur": 3.6,
+     "evEur": 23.238191805499696,
+     "roi": 6.455053279305471,
+     "valueMultiple": 9.930851198931494,
      "pAtLeast": [
-      0.00029968001791609675,
-      0.004391041161751527,
-      0.0278495449840994,
-      0.10426222443307442
+      0.0006900604924075134,
+      0.009290379607714092,
+      0.05278489678756429,
+      0.174826464516501
      ],
-     "valueMultipleLow": 6.237280722317137,
-     "roiLow": 4.054232469506139,
+     "valueMultipleLow": 6.710923473884574,
+     "roiLow": 4.362100258024974,
      "selection": [
       "2",
       "2",
       "1",
-      "1X",
-      "2",
       "1",
+      "1X2",
       "12",
-      "12",
+      "1",
+      "1X2",
       "1",
       "1",
       "12",
@@ -1939,134 +1993,32 @@
      ],
      "added": {
       "match": 7,
-      "sign": "1"
-     }
-    },
-    {
-     "rows": 32,
-     "costEur": 3.2,
-     "evEur": 19.895335386015965,
-     "roi": 6.217292308129989,
-     "valueMultiple": 9.565065089430751,
-     "pAtLeast": [
-      0.0005797633441021119,
-      0.0077532941103860605,
-      0.04423319585712847,
-      0.1486785456909928
-     ],
-     "valueMultipleLow": 6.1126241826189185,
-     "roiLow": 3.9732057187022973,
-     "selection": [
-      "2",
-      "2",
-      "1",
-      "1X",
-      "2",
-      "12",
-      "12",
-      "12",
-      "1",
-      "1",
-      "12",
-      "1",
-      "1"
-     ],
-     "added": {
-      "match": 5,
-      "sign": "2"
-     }
-    },
-    {
-     "rows": 64,
-     "costEur": 6.4,
-     "evEur": 37.05192940051651,
-     "roi": 5.7893639688307035,
-     "valueMultiple": 8.906713798201084,
-     "pAtLeast": [
-      0.0012959218215196648,
-      0.013383392400063506,
-      0.06389416148959355,
-      0.18899173689789148
-     ],
-     "valueMultipleLow": 6.120548257225928,
-     "roiLow": 3.9783563671968536,
-     "selection": [
-      "2",
-      "2",
-      "1X",
-      "1X",
-      "2",
-      "12",
-      "12",
-      "12",
-      "1",
-      "1",
-      "12",
-      "1",
-      "1"
-     ],
-     "added": {
-      "match": 2,
       "sign": "X"
      }
     },
     {
-     "rows": 96,
-     "costEur": 9.600000000000001,
-     "evEur": 53.50150626164713,
-     "roi": 5.573073568921576,
-     "valueMultiple": 8.573959336802425,
+     "rows": 72,
+     "costEur": 7.2,
+     "evEur": 42.208332409068156,
+     "roi": 5.862268390148355,
+     "valueMultiple": 9.018874446382085,
      "pAtLeast": [
-      0.001755772515553144,
-      0.01750938903431992,
-      0.08035354156325367,
-      0.22754139992046127
+      0.0011769872909548607,
+      0.014695831938203948,
+      0.07611378939500042,
+      0.2291691162158706
      ],
-     "valueMultipleLow": 6.0667261582412895,
-     "roiLow": 3.9433720028568375,
-     "selection": [
-      "2",
-      "2",
-      "1X",
-      "1X",
-      "2",
-      "12",
-      "1X2",
-      "12",
-      "1",
-      "1",
-      "12",
-      "1",
-      "1"
-     ],
-     "added": {
-      "match": 6,
-      "sign": "X"
-     }
-    },
-    {
-     "rows": 192,
-     "costEur": 19.200000000000003,
-     "evEur": 98.15237404253209,
-     "roi": 5.112102814715212,
-     "valueMultiple": 7.864773561100327,
-     "pAtLeast": [
-      0.0030133809046315406,
-      0.027072745212967746,
-      0.11228361565677525,
-      0.2892851399646584
-     ],
-     "valueMultipleLow": 5.649051403126288,
-     "roiLow": 3.6718834120320865,
+     "valueMultipleLow": 6.189622915256611,
+     "roiLow": 4.023254894916797,
      "selection": [
       "12",
       "2",
-      "1X",
-      "1X",
-      "2",
-      "12",
+      "1",
+      "1",
       "1X2",
       "12",
+      "1",
+      "1X2",
       "1",
       "1",
       "12",
@@ -2079,56 +2031,124 @@
      }
     },
     {
-     "rows": 288,
-     "costEur": 28.8,
-     "evEur": 138.59562389721532,
-     "roi": 4.812348051986643,
-     "valueMultiple": 7.4036123876717586,
+     "rows": 108,
+     "costEur": 10.8,
+     "evEur": 59.203033982151965,
+     "roi": 5.481762405754811,
+     "valueMultiple": 8.433480624238172,
      "pAtLeast": [
-      0.004209982615691796,
-      0.036151458362512386,
-      0.14251539602845115,
-      0.3475668283021669
+      0.0016393328254864907,
+      0.019824701304740372,
+      0.09822533530666121,
+      0.2806066065297605
      ],
-     "valueMultipleLow": 5.479730921457612,
-     "roiLow": 3.561825098947448,
+     "valueMultipleLow": 6.037726199732363,
+     "roiLow": 3.924522029826036,
      "selection": [
       "12",
       "2",
-      "1X",
-      "1X",
-      "2",
-      "12",
+      "1",
+      "1",
       "1X2",
+      "12",
+      "1",
       "1X2",
       "1",
       "1",
-      "12",
+      "1X2",
       "1",
       "1"
      ],
      "added": {
-      "match": 7,
+      "match": 10,
+      "sign": "X"
+     }
+    },
+    {
+     "rows": 216,
+     "costEur": 21.6,
+     "evEur": 105.77601190237841,
+     "roi": 4.897037588073075,
+     "valueMultiple": 7.533903981650885,
+     "pAtLeast": [
+      0.003699258125208344,
+      0.033064598048672955,
+      0.13496617845954528,
+      0.3383553344642069
+     ],
+     "valueMultipleLow": 5.901774611785925,
+     "roiLow": 3.8361534976608507,
+     "selection": [
+      "12",
+      "2",
+      "1X",
+      "1",
+      "1X2",
+      "12",
+      "1",
+      "1X2",
+      "1",
+      "1",
+      "1X2",
+      "1",
+      "1"
+     ],
+     "added": {
+      "match": 2,
+      "sign": "X"
+     }
+    },
+    {
+     "rows": 324,
+     "costEur": 32.4,
+     "evEur": 146.1071348220338,
+     "roi": 4.509479469815858,
+     "valueMultiple": 6.937660722793628,
+     "pAtLeast": [
+      0.005122781766097775,
+      0.04381697993210665,
+      0.17004160022255596,
+      0.4031246940681351
+     ],
+     "valueMultipleLow": 5.663776274774894,
+     "roiLow": 3.681454578603681,
+     "selection": [
+      "1X2",
+      "2",
+      "1X",
+      "1",
+      "1X2",
+      "12",
+      "1",
+      "1X2",
+      "1",
+      "1",
+      "1X2",
+      "1",
+      "1"
+     ],
+     "added": {
+      "match": 0,
       "sign": "X"
      }
     }
    ],
    "prizes": null,
    "calibration": null,
-   "oddsFetchedAt": "2026-12-27T21:35:18.938Z",
+   "oddsFetchedAt": "2026-12-28T01:42:15.031Z",
    "freshness": {
-    "crowd": "2026-12-27T21:35:04.967Z",
-    "odds": "2026-12-27T21:35:18.938Z",
+    "crowd": "2026-12-28T01:42:07.303Z",
+    "odds": "2026-12-28T01:42:15.031Z",
     "tables": "2026-12-27T17:22:16.249Z",
-    "absences": "2026-12-27T17:22:16.249Z",
+    "absences": "2026-12-28T01:42:15.284Z",
     "sheet": "2026-12-27T21:35:42.917Z"
    },
    "insights": {
     "couponId": "2026-12-29-futisvakio-6",
-    "fetchedAt": "2026-12-27T17:22:16.249Z",
+    "fetchedAt": "2026-12-28T01:42:15.284Z",
     "updated": {
      "tables": "2026-12-27T17:22:16.249Z",
-     "absences": "2026-12-27T17:22:16.249Z"
+     "absences": "2026-12-28T01:42:15.284Z"
     },
     "sources": [
      {
@@ -2152,27 +2172,23 @@
       "part": "absences"
      },
      {
-      "label": "Transfermarkt — Valioliiga (loukkaantuneet)",
-      "url": "https://www.transfermarkt.com/premier-league/verletztespieler/wettbewerb/GB1",
-      "part": "absences"
-     },
-     {
       "label": "FotMob — Championship (poissaolot)",
       "url": "https://www.fotmob.com/leagues/48/overview/championship",
-      "part": "absences"
-     },
-     {
-      "label": "Transfermarkt — Championship (loukkaantuneet)",
-      "url": "https://www.transfermarkt.com/championship/verletztespieler/wettbewerb/GB2",
       "part": "absences"
      }
     ],
     "notes": [
+     "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
+     "Transfermarkt (Championship): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
+     "Poissaolojen päivitys epäonnistui osalle joukkueista, näytetään edellinen haku",
      "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
     ],
     "notesBy": {
      "tables": [],
      "absences": [
+      "Transfermarkt (Valioliiga): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
+      "Transfermarkt (Championship): poissaolot, haku epäonnistui (page.waitForSelector: Timeout 40000ms exceeded.\nCall log:\n  - waiting for locator('table.items') to be visible\n)",
+      "Poissaolojen päivitys epäonnistui osalle joukkueista, näytetään edellinen haku",
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
      ]
     },
@@ -2809,6 +2825,30 @@
       },
       "homeAbsences": [
        {
+        "player": "Omar Marmoush",
+        "full": "Omar Marmoush",
+        "position": "hyökkääjä",
+        "pos": "K",
+        "kind": "doubtful",
+        "reason": "Unavailable – expected return: Doubtful",
+        "since": null,
+        "returns": "Doubtful",
+        "chance": null,
+        "importance": 6,
+        "key": [],
+        "source": "FotMob",
+        "sources": [
+         {
+          "name": "FotMob",
+          "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
+         }
+        ],
+        "ret": {
+         "FotMob": "Doubtful"
+        },
+        "firstSeen": "2026-12-28T01:42:15.284Z"
+       },
+       {
         "player": "Sávio",
         "full": "Sávio Moreira de Oliveira",
         "position": "oikea laitahyökkääjä",
@@ -2829,18 +2869,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/savio/profil/spieler/743591"
          }
         ],
         "ret": {
-         "Transfermarkt": "2027-01-31",
          "FotMob": "Late January 2027",
          "FPL": "Unknown return date"
         },
-        "injury": "Calf injury",
+        "injury": null,
         "firstSeen": null
        },
        {
@@ -2924,18 +2959,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/wilson-odobert/profil/spieler/743498"
          }
         ],
         "ret": {
-         "Transfermarkt": "2027-02-06",
          "FotMob": "Mid January 2027",
          "FPL": "Unknown return date"
         },
-        "injury": "Cruciate ligament tear",
+        "injury": null,
         "firstSeen": null
        },
        {
@@ -2959,18 +2989,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/xavi-simons/profil/spieler/566931"
          }
         ],
         "ret": {
-         "Transfermarkt": "2027-02-20",
          "FotMob": "Mid January 2027",
          "FPL": "Unknown return date"
         },
-        "injury": "Cruciate ligament tear",
+        "injury": null,
         "firstSeen": null
        }
       ],
@@ -2996,17 +3021,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10204/overview/brighton-hove-albion"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/lewis-dunk/profil/spieler/148153"
          }
         ],
         "ret": {
          "FotMob": "Late December 2026",
          "FPL": "Unknown return date"
         },
-        "injury": "Hip injury",
+        "injury": null,
         "firstSeen": null
        },
        {
@@ -3030,17 +3051,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10204/overview/brighton-hove-albion"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/malick-yalcouye/profil/spieler/1178758"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027",
          "FPL": "Unknown return date"
         },
-        "injury": "Knee injury",
+        "injury": null,
         "firstSeen": null
        },
        {
@@ -3064,17 +3081,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10204/overview/brighton-hove-albion"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/evan-ferguson/profil/spieler/648046"
          }
         ],
         "ret": {
          "FotMob": "Unknown",
          "FPL": "Unknown return date"
         },
-        "injury": "Ankle injury",
+        "injury": null,
         "firstSeen": null
        },
        {
@@ -3098,17 +3111,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10204/overview/brighton-hove-albion"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/kaoru-mitoma/profil/spieler/504849"
          }
         ],
         "ret": {
          "FotMob": "Late December 2026",
          "FPL": "Unknown return date"
         },
-        "injury": "Hamstring injury",
+        "injury": null,
         "firstSeen": null
        },
        {
@@ -3119,7 +3128,7 @@
         "kind": "doubtful",
         "reason": "Lack of match fitness - 50% chance of playing",
         "since": "2026-07-23",
-        "returns": "Late December 2026",
+        "returns": "Doubtful",
         "chance": 50,
         "importance": 1,
         "key": [],
@@ -3135,7 +3144,7 @@
          }
         ],
         "ret": {
-         "FotMob": "Late December 2026"
+         "FotMob": "Doubtful"
         },
         "injury": null,
         "firstSeen": null
@@ -3772,14 +3781,14 @@
       },
       "homeAbsences": [
        {
-        "player": "Mendy",
+        "player": "Nobel Mendy",
         "full": "Nobel Mendy",
-        "position": "puolustaja",
-        "pos": "P",
+        "position": "keskipuolustaja",
+        "pos": "KP",
         "kind": "doubtful",
         "reason": "Thigh injury - 75% chance of playing",
         "since": "2026-12-26",
-        "returns": null,
+        "returns": "Doubtful",
         "chance": 75,
         "importance": 8,
         "key": [],
@@ -3788,9 +3797,16 @@
          {
           "name": "FPL",
           "url": "https://fantasy.premierleague.com/statistics"
+         },
+         {
+          "name": "FotMob",
+          "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
          }
         ],
-        "ret": {},
+        "ret": {
+         "FotMob": "Doubtful"
+        },
+        "injury": null,
         "firstSeen": null
        },
        {
@@ -3865,7 +3881,7 @@
         "kind": "doubtful",
         "reason": "Calf injury - 50% chance of playing",
         "since": "2026-12-17",
-        "returns": "Late December 2026",
+        "returns": "Doubtful",
         "chance": 50,
         "importance": 6,
         "key": [],
@@ -3881,7 +3897,7 @@
          }
         ],
         "ret": {
-         "FotMob": "Late December 2026"
+         "FotMob": "Doubtful"
         },
         "injury": null,
         "firstSeen": null
@@ -4015,18 +4031,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/eliot-matazo/profil/spieler/535834"
          }
         ],
         "ret": {
-         "Transfermarkt": "2027-02-19",
          "FotMob": "Late February 2027",
          "FPL": "Unknown return date"
         },
-        "injury": "Cruciate ligament tear",
+        "injury": null,
         "firstSeen": null
        },
        {
@@ -4072,18 +4083,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/hidemasa-morita/profil/spieler/524315"
          }
         ],
         "ret": {
-         "Transfermarkt": "2027-01-09",
-         "FotMob": "Early January 2027",
+         "FotMob": "Late December 2026",
          "FPL": "Unknown return date"
         },
-        "injury": "Calf problems",
+        "injury": null,
         "firstSeen": null
        },
        {
@@ -4110,7 +4116,7 @@
          }
         ],
         "ret": {
-         "FotMob": "Early January 2027",
+         "FotMob": "Late December 2026",
          "FPL": "Unknown return date"
         },
         "injury": null,
@@ -4229,18 +4235,13 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8463/overview/leeds-united"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/mateo-joseph/profil/spieler/834742"
          }
         ],
         "ret": {
-         "Transfermarkt": "2027-02-01",
          "FotMob": "Early January 2027",
          "FPL": "Unknown return date"
         },
-        "injury": "Cruciate ligament tear",
+        "injury": null,
         "firstSeen": null
        }
       ]
@@ -5604,29 +5605,6 @@
       },
       "homeAbsences": [
        {
-        "player": "Alfie Jones",
-        "full": "Alfie Jones",
-        "position": "keskipuolustaja",
-        "pos": "KP",
-        "kind": "injury",
-        "reason": "Calf injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/alfie-jones/profil/spieler/340990"
-         }
-        ],
-        "injury": "Calf injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
         "player": "Connor Barron",
         "full": "Connor Barron",
         "position": "puolustava keskikenttä",
@@ -5691,16 +5669,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8549/overview/middlesbrough"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/rokas-pukstas/profil/spieler/887816"
          }
         ],
         "ret": {
          "FotMob": "Unknown"
         },
-        "injury": "Hamstring injury",
         "firstSeen": null
        },
        {
@@ -5722,16 +5695,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8549/overview/middlesbrough"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/will-lankshear/profil/spieler/879768"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "Hamstring injury",
         "firstSeen": null
        }
       ],
@@ -6420,29 +6388,6 @@
       },
       "homeAbsences": [
        {
-        "player": "Daniel Bachmann",
-        "full": "Daniel Bachmann",
-        "position": "maalivahti",
-        "pos": "MV",
-        "kind": "injury",
-        "reason": "unknown injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/daniel-bachmann/profil/spieler/120186"
-         }
-        ],
-        "injury": "unknown injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
         "player": "Jeremy Ngakia",
         "full": "Jeremy Ngakia",
         "position": "oikea puolustaja",
@@ -6488,29 +6433,6 @@
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "firstSeen": null
-       },
-       {
-        "player": "Kwadwo Baah",
-        "full": "Kwadwo Baah",
-        "position": "oikea laitahyökkääjä",
-        "pos": "OH",
-        "kind": "injury",
-        "reason": "Hamstring injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/kwadwo-baah/profil/spieler/711247"
-         }
-        ],
-        "injury": "Hamstring injury",
-        "ret": {},
         "firstSeen": null
        },
        {
@@ -6613,29 +6535,6 @@
        }
       ],
       "awayAbsences": [
-       {
-        "player": "Ghislain Konan",
-        "full": "Ghislain Konan",
-        "position": "vasen puolustaja",
-        "pos": "VP",
-        "kind": "injury",
-        "reason": "unknown injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/ghislain-konan/profil/spieler/422850"
-         }
-        ],
-        "injury": "unknown injury",
-        "ret": {},
-        "firstSeen": null
-       },
        {
         "player": "Jordan James",
         "full": "Jordan James",
@@ -7422,52 +7321,6 @@
       },
       "homeAbsences": [
        {
-        "player": "Caspar Jander",
-        "full": "Caspar Jander",
-        "position": "keskikenttäpelaaja",
-        "pos": "KK",
-        "kind": "injury",
-        "reason": "Muscle injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/caspar-jander/profil/spieler/696116"
-         }
-        ],
-        "injury": "Muscle injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
-        "player": "Cyle Larin",
-        "full": "Cyle Larin",
-        "position": "keskushyökkääjä",
-        "pos": "KH",
-        "kind": "injury",
-        "reason": "Hamstring injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/cyle-larin/profil/spieler/343463"
-         }
-        ],
-        "injury": "Hamstring injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
         "player": "Flynn Downes",
         "full": "Flynn Downes",
         "position": "puolustava keskikenttä",
@@ -7489,29 +7342,6 @@
         "ret": {
          "FotMob": "Mid February 2027"
         },
-        "firstSeen": null
-       },
-       {
-        "player": "Keven Schlotterbeck",
-        "full": "Keven Schlotterbeck",
-        "position": "keskipuolustaja",
-        "pos": "KP",
-        "kind": "injury",
-        "reason": "Shoulder injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/keven-schlotterbeck/profil/spieler/413843"
-         }
-        ],
-        "injury": "Shoulder injury",
-        "ret": {},
         "firstSeen": null
        },
        {
@@ -8332,16 +8162,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10003/overview/swansea-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/adam-idah/profil/spieler/434223"
          }
         ],
         "ret": {
          "FotMob": "Late January 2027"
         },
-        "injury": "Injury to the ankle",
         "firstSeen": null
        },
        {
@@ -8361,16 +8186,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10003/overview/swansea-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/cameron-burgess/profil/spieler/255788"
          }
         ],
         "ret": {
          "FotMob": "Out for season"
         },
-        "injury": "Achilles tendon rupture",
         "firstSeen": null
        },
        {
@@ -8419,29 +8239,6 @@
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "firstSeen": null
-       },
-       {
-        "player": "Josh Key",
-        "full": "Josh Key",
-        "position": "oikea puolustaja",
-        "pos": "OP",
-        "kind": "injury",
-        "reason": "Hamstring muscle injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/josh-key/profil/spieler/533912"
-         }
-        ],
-        "injury": "Hamstring muscle injury",
-        "ret": {},
         "firstSeen": null
        },
        {
@@ -8635,16 +8432,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10172/overview/queens-park-rangers"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/jimmy-dunne/profil/spieler/396174"
          }
         ],
         "ret": {
          "FotMob": "Early March 2027"
         },
-        "injury": "Injury to the ankle",
         "firstSeen": null
        },
        {
@@ -9353,16 +9145,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8427/overview/bristol-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/cameron-pring/profil/spieler/547382"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "Ankle injury",
         "firstSeen": null
        },
        {
@@ -9384,16 +9171,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8427/overview/bristol-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/lorent-tolaj/profil/spieler/507498"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "unknown injury",
         "firstSeen": null
        },
        {
@@ -9471,29 +9253,6 @@
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "firstSeen": null
-       },
-       {
-        "player": "Junior Tchamadeu",
-        "full": "Junior Tchamadeu",
-        "position": "oikea puolustaja",
-        "pos": "OP",
-        "kind": "injury",
-        "reason": "Knee injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/junior-tchamadeu/profil/spieler/851991"
-         }
-        ],
-        "injury": "Knee injury",
-        "ret": {},
         "firstSeen": null
        },
        {
@@ -10182,29 +9941,6 @@
         "firstSeen": null
        },
        {
-        "player": "Mikey Johnston",
-        "full": "Mikey Johnston",
-        "position": "vasen laitahyökkääjä",
-        "pos": "VH",
-        "kind": "injury",
-        "reason": "fatigue fracture",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/mikey-johnston/profil/spieler/297257"
-         }
-        ],
-        "injury": "fatigue fracture",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
         "player": "Nolan Galves",
         "full": "Nolan Galves",
         "position": "oikea laitapuolustaja",
@@ -10281,29 +10017,6 @@
       ],
       "awayAbsences": [
        {
-        "player": "Ali McCann",
-        "full": "Ali McCann",
-        "position": "keskikenttäpelaaja",
-        "pos": "KK",
-        "kind": "injury",
-        "reason": "Fitness",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/ali-mccann/profil/spieler/450714"
-         }
-        ],
-        "injury": "Fitness",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
         "player": "Callum Lang",
         "full": "Callum Lang",
         "position": "hyökkääjä",
@@ -10346,16 +10059,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8411/overview/preston-north-end"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/harry-clarke/profil/spieler/528892"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "unknown injury",
         "firstSeen": null
        },
        {
@@ -10375,16 +10083,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8411/overview/preston-north-end"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/johnny-kenny/profil/spieler/875208"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "Knee injury",
         "firstSeen": null
        },
        {
@@ -10404,16 +10107,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8411/overview/preston-north-end"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/liam-gibbs/profil/spieler/724785"
          }
         ],
         "ret": {
          "FotMob": "Doubtful"
         },
-        "injury": "Muscle injury",
         "firstSeen": null
        },
        {
@@ -11202,29 +10900,6 @@
         "firstSeen": null
        },
        {
-        "player": "Lee Buchanan",
-        "full": "Lee Buchanan",
-        "position": "vasen puolustaja",
-        "pos": "VP",
-        "kind": "injury",
-        "reason": "Cruciate ligament injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/lee-buchanan/profil/spieler/532539"
-         }
-        ],
-        "injury": "Cruciate ligament injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
         "player": "Marc Leonard",
         "full": "Marc Leonard",
         "position": "puolustava keskikenttä",
@@ -11241,63 +10916,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8658/overview/birmingham-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/marc-leonard/profil/spieler/463751"
          }
         ],
         "ret": {
-         "Transfermarkt": "2026-12-31",
          "FotMob": "Early February 2027"
         },
-        "injury": "Achilles tendon rupture",
-        "firstSeen": null
-       },
-       {
-        "player": "Max Bird",
-        "full": "Max Bird",
-        "position": "keskikenttäpelaaja",
-        "pos": "KK",
-        "kind": "injury",
-        "reason": "Calf injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/max-bird/profil/spieler/486464"
-         }
-        ],
-        "injury": "Calf injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
-        "player": "Taylor Gardner-Hickman",
-        "full": "Taylor Gardner-Hickman",
-        "position": "puolustava keskikenttä",
-        "pos": "KK",
-        "kind": "injury",
-        "reason": "Hamstring muscle injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/taylor-gardner-hickman/profil/spieler/546944"
-         }
-        ],
-        "injury": "Hamstring muscle injury",
-        "ret": {},
         "firstSeen": null
        }
       ],
@@ -11343,39 +10966,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/8344/overview/cardiff-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/dylan-lawlor/profil/spieler/987074"
          }
         ],
         "ret": {
          "FotMob": "Late February 2027"
         },
-        "injury": "Knee injury",
-        "firstSeen": null
-       },
-       {
-        "player": "Isaak Davies",
-        "full": "Isaak Davies",
-        "position": "vasen laitahyökkääjä",
-        "pos": "VH",
-        "kind": "injury",
-        "reason": "Muscle injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/isaak-davies/profil/spieler/547039"
-         }
-        ],
-        "injury": "Muscle injury",
-        "ret": {},
         "firstSeen": null
        },
        {
@@ -12076,16 +11671,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10170/overview/derby-county"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/charlie-taylor/profil/spieler/195633"
          }
         ],
         "ret": {
          "FotMob": "Unknown"
         },
-        "injury": "Hamstring injury",
         "firstSeen": null
        },
        {
@@ -12105,16 +11695,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10170/overview/derby-county"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/craig-forsyth/profil/spieler/45492"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "Knee injury",
         "firstSeen": null
        },
        {
@@ -12158,85 +11743,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10170/overview/derby-county"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/derry-murkin/profil/spieler/457341"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "Hamstring injury",
-        "firstSeen": null
-       },
-       {
-        "player": "Henrik Meister",
-        "full": "Henrik Meister",
-        "position": "keskushyökkääjä",
-        "pos": "KH",
-        "kind": "injury",
-        "reason": "Shoulder injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/henrik-meister/profil/spieler/914934"
-         }
-        ],
-        "injury": "Shoulder injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
-        "player": "Joe Ward",
-        "full": "Joe Ward",
-        "position": "oikea laitakeskikenttä",
-        "pos": "OH",
-        "kind": "injury",
-        "reason": "Inflammation of the nerve roots in the back",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/joe-ward/profil/spieler/370559"
-         }
-        ],
-        "injury": "Inflammation of the nerve roots in the back",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
-        "player": "Matt Clarke",
-        "full": "Matt Clarke",
-        "position": "keskipuolustaja",
-        "pos": "KP",
-        "kind": "injury",
-        "reason": "Calf injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/matt-clarke/profil/spieler/307497"
-         }
-        ],
-        "injury": "Calf injury",
-        "ret": {},
         "firstSeen": null
        },
        {
@@ -12264,29 +11775,6 @@
         "firstSeen": null
        },
        {
-        "player": "Patrick Agyemang",
-        "full": "Patrick Agyemang",
-        "position": "keskushyökkääjä",
-        "pos": "KH",
-        "kind": "injury",
-        "reason": "Achilles tendon rupture",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/patrick-agyemang/profil/spieler/1089574"
-         }
-        ],
-        "injury": "Achilles tendon rupture",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
         "player": "Sondre Klingen Langås",
         "full": "Sondre Klingen Langås",
         "position": "keskipuolustaja",
@@ -12303,16 +11791,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/10170/overview/derby-county"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/sondre-langas/profil/spieler/737837"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "Groin surgery",
         "firstSeen": null
        }
       ],
@@ -12998,16 +12481,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/ali-ahmed/profil/spieler/995642"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "Cruciate ligament tear",
         "firstSeen": null
        },
        {
@@ -13051,16 +12529,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/mohamed-toure/profil/spieler/742770"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "Shoulder injury",
         "firstSeen": null
        },
        {
@@ -13080,62 +12553,11 @@
          {
           "name": "FotMob",
           "url": "https://www.fotmob.com/teams/9850/overview/norwich-city"
-         },
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/oscar-schwartau/profil/spieler/800925"
          }
         ],
         "ret": {
          "FotMob": "Early January 2027"
         },
-        "injury": "Hamstring injury",
-        "firstSeen": null
-       },
-       {
-        "player": "Papa Amadou Diallo",
-        "full": "Papa Amadou Diallo",
-        "position": "vasen laitahyökkääjä",
-        "pos": "VH",
-        "kind": "injury",
-        "reason": "Hamstring injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/papa-amadou-diallo/profil/spieler/1099726"
-         }
-        ],
-        "injury": "Hamstring injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
-        "player": "Pelle Mattsson",
-        "full": "Pelle Mattsson",
-        "position": "keskikenttäpelaaja",
-        "pos": "KK",
-        "kind": "injury",
-        "reason": "Thigh problems",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/pelle-mattsson/profil/spieler/587298"
-         }
-        ],
-        "injury": "Thigh problems",
-        "ret": {},
         "firstSeen": null
        }
       ],
@@ -13215,29 +12637,6 @@
         "firstSeen": null
        },
        {
-        "player": "Micah Mbick",
-        "full": "Micah Mbick",
-        "position": "keskushyökkääjä",
-        "pos": "KH",
-        "kind": "injury",
-        "reason": "Knee injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/micah-mbick/profil/spieler/1203715"
-         }
-        ],
-        "injury": "Knee injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
         "player": "Nathaniel Chalobah",
         "full": "Nathaniel Chalobah",
         "position": "puolustava keskikenttä",
@@ -13306,31 +12705,6 @@
         ],
         "ret": {
          "FotMob": "Early January 2027"
-        },
-        "firstSeen": null
-       },
-       {
-        "player": "Zach Mitchell",
-        "full": "Zach Mitchell",
-        "position": "keskipuolustaja",
-        "pos": "KP",
-        "kind": "injury",
-        "reason": "Knee surgery",
-        "since": null,
-        "returns": "2027-06-30",
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/zach-mitchell/profil/spieler/796307"
-         }
-        ],
-        "injury": "Knee surgery",
-        "ret": {
-         "Transfermarkt": "2027-06-30"
         },
         "firstSeen": null
        }
@@ -14040,52 +13414,6 @@
          "FotMob": "Early January 2027"
         },
         "firstSeen": null
-       },
-       {
-        "player": "Ryan Leonard",
-        "full": "Ryan Leonard",
-        "position": "oikea puolustaja",
-        "pos": "OP",
-        "kind": "injury",
-        "reason": "unknown injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/ryan-leonard/profil/spieler/145843"
-         }
-        ],
-        "injury": "unknown injury",
-        "ret": {},
-        "firstSeen": null
-       },
-       {
-        "player": "Tristan Crama",
-        "full": "Tristan Crama",
-        "position": "keskipuolustaja",
-        "pos": "KP",
-        "kind": "injury",
-        "reason": "Ankle injury",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/tristan-crama/profil/spieler/732529"
-         }
-        ],
-        "injury": "Ankle injury",
-        "ret": {},
-        "firstSeen": null
        }
       ],
       "awayAbsences": [
@@ -14159,29 +13487,6 @@
         "ret": {
          "FotMob": "Unknown"
         },
-        "firstSeen": null
-       },
-       {
-        "player": "Franco Umeh",
-        "full": "Franco Umeh",
-        "position": "oikea laitahyökkääjä",
-        "pos": "OH",
-        "kind": "injury",
-        "reason": "Tendon irritation",
-        "since": null,
-        "returns": null,
-        "chance": null,
-        "importance": null,
-        "key": [],
-        "source": "Transfermarkt",
-        "sources": [
-         {
-          "name": "Transfermarkt",
-          "url": "https://www.transfermarkt.com/franco-umeh/profil/spieler/943560"
-         }
-        ],
-        "injury": "Tendon irritation",
-        "ret": {},
         "firstSeen": null
        },
        {
@@ -14927,7 +14232,7 @@
    "date": "2026-12-28",
    "closesAt": "2026-12-28T14:58:00.000Z",
    "status": "open",
-   "turnoverEur": 5101,
+   "turnoverEur": 5442,
    "turnoverEstimated": false,
    "guaranteeEur": null,
    "bonusPoolEur": null,
@@ -14946,17 +14251,17 @@
      "home": "Worthing",
      "away": "Aldershot T",
      "crowd": [
-      0.7273,
-      0.1515,
-      0.1212
+      0.7129,
+      0.1584,
+      0.1287
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.7273,
-      0.1515,
-      0.1212
+      0.7129,
+      0.1584,
+      0.1287
      ],
      "basis": "crowd",
      "pLow": null,
@@ -14970,7 +14275,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 73 %, tasapeli 15 %, vierasvoitto 12 %.",
+       "Pelaajat veikkaavat: kotivoitto 71 %, tasapeli 16 %, vierasvoitto 13 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -15082,16 +14387,16 @@
      "away": "Barrow AFC",
      "crowd": [
       0.32,
-      0.24,
-      0.44
+      0.25,
+      0.43
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
       0.32,
-      0.24,
-      0.44
+      0.25,
+      0.43
      ],
      "basis": "crowd",
      "pLow": null,
@@ -15105,7 +14410,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 32 %, tasapeli 24 %, vierasvoitto 44 %.",
+       "Pelaajat veikkaavat: kotivoitto 32 %, tasapeli 25 %, vierasvoitto 43 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -15126,17 +14431,17 @@
      "home": "Sutton U",
      "away": "Southend U",
      "crowd": [
-      0.23,
-      0.21,
-      0.56
+      0.2222,
+      0.2121,
+      0.5657
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.23,
-      0.21,
-      0.56
+      0.2222,
+      0.2121,
+      0.5657
      ],
      "basis": "crowd",
      "pLow": null,
@@ -15150,7 +14455,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 23 %, tasapeli 21 %, vierasvoitto 56 %.",
+       "Pelaajat veikkaavat: kotivoitto 22 %, tasapeli 21 %, vierasvoitto 57 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -15171,17 +14476,17 @@
      "home": "Carlisle",
      "away": "Hartlepool",
      "crowd": [
-      0.7475,
-      0.1414,
-      0.1111
+      0.74,
+      0.14,
+      0.12
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.7475,
-      0.1414,
-      0.1111
+      0.74,
+      0.14,
+      0.12
      ],
      "basis": "crowd",
      "pLow": null,
@@ -15195,7 +14500,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 75 %, tasapeli 14 %, vierasvoitto 11 %.",
+       "Pelaajat veikkaavat: kotivoitto 74 %, tasapeli 14 %, vierasvoitto 12 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -15216,16 +14521,16 @@
      "home": "AFC Fylde",
      "away": "Gateshead",
      "crowd": [
-      0.7,
-      0.17,
+      0.71,
+      0.16,
       0.13
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.7,
-      0.17,
+      0.71,
+      0.16,
       0.13
      ],
      "basis": "crowd",
@@ -15240,7 +14545,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 70 %, tasapeli 17 %, vierasvoitto 13 %.",
+       "Pelaajat veikkaavat: kotivoitto 71 %, tasapeli 16 %, vierasvoitto 13 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -15262,16 +14567,16 @@
      "away": "Scunthorpe",
      "crowd": [
       0.57,
-      0.23,
-      0.2
+      0.24,
+      0.19
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
       0.57,
-      0.23,
-      0.2
+      0.24,
+      0.19
      ],
      "basis": "crowd",
      "pLow": null,
@@ -15285,7 +14590,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 57 %, tasapeli 23 %, vierasvoitto 20 %.",
+       "Pelaajat veikkaavat: kotivoitto 57 %, tasapeli 24 %, vierasvoitto 19 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -15351,17 +14656,17 @@
      "home": "Billerica.T",
      "away": "Chelmsfor.C",
      "crowd": [
-      0.57,
-      0.24,
-      0.19
+      0.5657,
+      0.2424,
+      0.1919
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.57,
-      0.24,
-      0.19
+      0.5657,
+      0.2424,
+      0.1919
      ],
      "basis": "crowd",
      "pLow": null,
@@ -15396,17 +14701,17 @@
      "home": "Farnha.Town",
      "away": "Dorking W",
      "crowd": [
-      0.27,
+      0.28,
       0.31,
-      0.42
+      0.41
      ],
      "crowdEstimated": false,
      "market": null,
      "model": null,
      "p": [
-      0.27,
+      0.28,
       0.31,
-      0.42
+      0.41
      ],
      "basis": "crowd",
      "pLow": null,
@@ -15420,7 +14725,7 @@
       "headline": "Ei omaa tietoa tästä ottelusta",
       "tone": "neutral",
       "lines": [
-       "Pelaajat veikkaavat: kotivoitto 27 %, tasapeli 31 %, vierasvoitto 42 %.",
+       "Pelaajat veikkaavat: kotivoitto 28 %, tasapeli 31 %, vierasvoitto 41 %.",
        "Tästä ottelusta ei ole kertoimia eikä omaa taulukkoa, joten emme tiedä ovatko pelaajat oikeassa. Laskenta pitää heidän arviotaan oikeana, eikä tästä ottelusta etsitä etua.",
        "Kertoimet haetaan automaattisesti kierroksen päivän aamuna ja vielä tuntia ennen sulkeutumista. Kun ne löytyvät, tähän ilmestyy oma arvio."
       ],
@@ -15488,7 +14793,7 @@
    "calibration": null,
    "oddsFetchedAt": null,
    "freshness": {
-    "crowd": "2026-12-27T21:35:04.964Z",
+    "crowd": "2026-12-28T01:42:07.301Z",
     "odds": null,
     "tables": null,
     "absences": null,
@@ -15501,7 +14806,7 @@
    "label": "Sunnuntaivakio 2 (krs 52)",
    "date": "2026-12-27",
    "closesAt": "2026-12-27T13:58:00.000Z",
-   "status": "open",
+   "status": "closed",
    "turnoverEur": 84760,
    "turnoverEstimated": false,
    "guaranteeEur": 50000,
@@ -16737,7 +16042,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-27T11:05:43.281Z",
    "freshness": {
-    "crowd": "2026-12-27T21:35:04.962Z",
+    "crowd": "2026-12-28T01:42:07.299Z",
     "odds": "2026-12-27T11:05:43.281Z",
     "tables": "2026-12-27T11:05:43.678Z",
     "absences": "2026-12-27T11:05:43.678Z",
@@ -34656,7 +33961,7 @@
    "calibration": null,
    "oddsFetchedAt": "2026-12-26T10:55:13.376Z",
    "freshness": {
-    "crowd": "2026-12-27T21:35:04.961Z",
+    "crowd": "2026-12-28T01:42:07.298Z",
     "odds": "2026-12-26T10:55:13.376Z",
     "tables": "2026-12-26T10:55:13.789Z",
     "absences": "2026-12-26T10:55:13.789Z",
