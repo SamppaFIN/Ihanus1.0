@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-29-futisvakio-6",
-  "fetchedAt": "2026-12-28T12:58:51.039Z",
+  "fetchedAt": "2026-12-28T23:19:45.080Z",
   "updated": {
-    "tables": "2026-12-28T12:58:51.039Z",
-    "absences": "2026-12-28T12:58:51.039Z"
+    "tables": "2026-12-28T23:19:45.080Z",
+    "absences": "2026-12-28T23:19:45.080Z"
   },
   "sources": [
     {
@@ -743,6 +743,30 @@
           "firstSeen": null
         },
         {
+          "player": "Dubravka",
+          "full": "Martin Dubravka",
+          "position": "maalivahti",
+          "pos": "MV",
+          "kind": "injury",
+          "reason": "Unspecified injury - Expected back 3 Jan",
+          "since": "2026-12-28",
+          "returns": "Expected back 3 Jan",
+          "chance": 0,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {
+            "FPL": "Expected back 3 Jan"
+          },
+          "firstSeen": "2026-12-28T23:19:45.080Z"
+        },
+        {
           "player": "Mykhaylo Mudryk",
           "full": "Mykhailo Mudryk",
           "position": "vasen laitahyökkääjä",
@@ -1004,7 +1028,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
+            "FotMob": "Back in training",
             "FPL": "Unknown return date"
           },
           "injury": "Hamstring injury",
@@ -1709,11 +1733,11 @@
           "full": "Lewie Coyle",
           "position": "oikea puolustaja",
           "pos": "OP",
-          "kind": "injury",
-          "reason": "Concussion - Expected back 29 Dec",
+          "kind": "doubtful",
+          "reason": "Concussion - 25% chance of playing",
           "since": "2026-12-23",
-          "returns": "Expected back 29 Dec",
-          "chance": 0,
+          "returns": "Late December 2026",
+          "chance": 25,
           "importance": 7,
           "key": [],
           "source": "FPL",
@@ -1728,8 +1752,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
-            "FPL": "Expected back 29 Dec"
+            "FotMob": "Late December 2026"
           },
           "injury": null,
           "firstSeen": null
