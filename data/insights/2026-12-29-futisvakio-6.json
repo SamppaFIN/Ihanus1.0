@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-29-futisvakio-6",
-  "fetchedAt": "2026-12-28T23:19:45.080Z",
+  "fetchedAt": "2026-12-29T12:22:54.776Z",
   "updated": {
-    "tables": "2026-12-28T23:19:45.080Z",
-    "absences": "2026-12-28T23:19:45.080Z"
+    "tables": "2026-12-29T12:22:54.776Z",
+    "absences": "2026-12-29T12:22:54.776Z"
   },
   "sources": [
     {
@@ -748,7 +748,7 @@
           "position": "maalivahti",
           "pos": "MV",
           "kind": "injury",
-          "reason": "Unspecified injury - Expected back 3 Jan",
+          "reason": "Knee injury - Expected back 3 Jan",
           "since": "2026-12-28",
           "returns": "Expected back 3 Jan",
           "chance": 0,
@@ -994,6 +994,7 @@
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-18",
             "FotMob": "Unknown",
             "FPL": "Unknown return date"
           },
@@ -5448,6 +5449,30 @@
           "firstSeen": null
         },
         {
+          "player": "James Bree",
+          "full": "James Bree",
+          "position": "oikea puolustaja",
+          "pos": "OP",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Late January 2027",
+          "since": null,
+          "returns": "Late January 2027",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8466/overview/southampton"
+            }
+          ],
+          "ret": {
+            "FotMob": "Late January 2027"
+          },
+          "firstSeen": "2026-12-29T12:22:54.776Z"
+        },
+        {
           "player": "Keven Schlotterbeck",
           "full": "Keven Schlotterbeck",
           "position": "keskipuolustaja",
@@ -5476,9 +5501,9 @@
           "position": "vasen puolustaja",
           "pos": "VP",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Early January 2027",
+          "reason": "Unavailable – expected return: Late January 2027",
           "since": null,
-          "returns": "Early January 2027",
+          "returns": "Late January 2027",
           "chance": null,
           "importance": null,
           "key": [],
@@ -5490,7 +5515,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early January 2027"
+            "FotMob": "Late January 2027"
           },
           "firstSeen": null
         }
@@ -6334,10 +6359,10 @@
           "full": "Gonçalo Franco",
           "position": "hyökkäävä keskikenttä",
           "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Early January 2027",
           "since": null,
-          "returns": "Doubtful",
+          "returns": "Early January 2027",
           "chance": null,
           "importance": null,
           "key": [],
@@ -6349,7 +6374,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "Early January 2027"
           },
           "firstSeen": null
         },
@@ -8114,10 +8139,10 @@
           "full": "Isaac Price",
           "position": "vasen laitakeskikenttä",
           "pos": "VH",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: Early January 2027",
+          "kind": "doubtful",
+          "reason": "Unavailable – expected return: Doubtful",
           "since": null,
-          "returns": "Early January 2027",
+          "returns": "Doubtful",
           "chance": null,
           "importance": null,
           "key": [
@@ -8133,7 +8158,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early January 2027"
+            "FotMob": "Doubtful"
           },
           "firstSeen": null
         },
@@ -8211,6 +8236,30 @@
           "firstSeen": null
         },
         {
+          "player": "Tammer Bany",
+          "full": "Tammer Bany",
+          "position": "vasen laitakeskikenttä",
+          "pos": "VH",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Mid January 2027",
+          "since": null,
+          "returns": "Mid January 2027",
+          "chance": null,
+          "importance": null,
+          "key": [],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8659/overview/west-bromwich-albion"
+            }
+          ],
+          "ret": {
+            "FotMob": "Mid January 2027"
+          },
+          "firstSeen": "2026-12-29T12:22:54.776Z"
+        },
+        {
           "player": "Toby Collyer",
           "full": "Toby Collyer",
           "position": "puolustava keskikenttä",
@@ -8258,6 +8307,32 @@
           "injury": "Fitness",
           "ret": {},
           "firstSeen": "2026-12-28T12:58:51.039Z"
+        },
+        {
+          "player": "Andrew Hughes",
+          "full": "Andrew Hughes",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Late January 2027",
+          "since": null,
+          "returns": "Late January 2027",
+          "chance": null,
+          "importance": null,
+          "key": [
+            "joukkueen maalikuninkaita"
+          ],
+          "source": "FotMob",
+          "sources": [
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8411/overview/preston-north-end"
+            }
+          ],
+          "ret": {
+            "FotMob": "Late January 2027"
+          },
+          "firstSeen": "2026-12-29T12:22:54.776Z"
         },
         {
           "player": "Callum Lang",
