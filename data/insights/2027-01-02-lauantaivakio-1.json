@@ -1,9 +1,9 @@
 {
   "couponId": "2027-01-02-lauantaivakio-1",
-  "fetchedAt": "2026-12-28T23:22:24.391Z",
+  "fetchedAt": "2026-12-29T20:27:53.260Z",
   "updated": {
-    "tables": "2026-12-28T23:22:24.391Z",
-    "absences": "2026-12-28T23:22:24.391Z"
+    "tables": "2026-12-29T20:27:53.260Z",
+    "absences": "2026-12-29T20:27:53.260Z"
   },
   "sources": [
     {
@@ -639,24 +639,20 @@
       "awayAbsences": [
         {
           "player": "Emersonn",
-          "full": "Emersonn Correia da Silva",
+          "full": "Emersonn",
           "position": "hyökkääjä",
           "pos": "K",
-          "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
-          "since": "2026-12-26",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Unknown",
+          "since": null,
           "returns": "Unknown",
-          "chance": 75,
+          "chance": null,
           "importance": 6,
           "key": [
             "joukkueen maalikuninkaita"
           ],
-          "source": "FPL",
+          "source": "FotMob",
           "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9902/overview/ipswich-town"
@@ -665,7 +661,6 @@
           "ret": {
             "FotMob": "Unknown"
           },
-          "injury": null,
           "firstSeen": null
         },
         {
@@ -1377,10 +1372,10 @@
           "position": "keskipuolustaja",
           "pos": "KP",
           "kind": "doubtful",
-          "reason": "Knee injury - 25% chance of playing",
+          "reason": "Knee injury - 50% chance of playing",
           "since": "2026-12-10",
           "returns": "Doubtful",
-          "chance": 25,
+          "chance": 50,
           "importance": 8,
           "key": [],
           "source": "FPL",
@@ -1535,6 +1530,7 @@
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-30",
             "FotMob": "Back in training"
           },
           "injury": "Knee surgery",
@@ -2382,6 +2378,30 @@
       },
       "homeAbsences": [
         {
+          "player": "Jensen",
+          "full": "Mathias Jensen",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Knock - Unknown return date",
+          "since": "2026-12-29",
+          "returns": "Unknown return date",
+          "chance": 0,
+          "importance": 3,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {
+            "FPL": "Unknown return date"
+          },
+          "firstSeen": "2026-12-29T20:27:53.260Z"
+        },
+        {
           "player": "Aaron Hickey",
           "full": "Aaron Hickey",
           "position": "oikea puolustaja",
@@ -2631,11 +2651,11 @@
           "full": "Ben Chilwell",
           "position": "vasen puolustaja",
           "pos": "VP",
-          "kind": "injury",
-          "reason": "Calf injury - Unknown return date",
+          "kind": "doubtful",
+          "reason": "Calf injury - 50% chance of playing",
           "since": "2026-12-20",
-          "returns": "Unknown return date",
-          "chance": 0,
+          "returns": "Late December 2026",
+          "chance": 50,
           "importance": 2,
           "key": [],
           "source": "FPL",
@@ -2654,8 +2674,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
-            "FPL": "Unknown return date"
+            "FotMob": "Late December 2026"
           },
           "injury": "Calf injury",
           "firstSeen": null
@@ -3579,10 +3598,10 @@
           "position": "oikea laitahyökkääjä",
           "pos": "OH",
           "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
+          "reason": "Unspecified injury - 50% chance of playing",
           "since": "2026-12-17",
           "returns": "Doubtful",
-          "chance": 75,
+          "chance": 50,
           "importance": 3,
           "key": [],
           "source": "FPL",
@@ -3735,11 +3754,11 @@
           "full": "Lewie Coyle",
           "position": "oikea puolustaja",
           "pos": "OP",
-          "kind": "doubtful",
-          "reason": "Concussion - 25% chance of playing",
+          "kind": "injury",
+          "reason": "Concussion - Expected back 2 Jan",
           "since": "2026-12-23",
-          "returns": "Late December 2026",
-          "chance": 25,
+          "returns": "Expected back 2 Jan",
+          "chance": 0,
           "importance": 7,
           "key": [],
           "source": "FPL",
@@ -3754,7 +3773,8 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026"
+            "FotMob": "Late December 2026",
+            "FPL": "Expected back 2 Jan"
           },
           "injury": null,
           "firstSeen": null
@@ -3794,18 +3814,14 @@
           "position": "vasen laitapuolustaja",
           "pos": "VP",
           "kind": "doubtful",
-          "reason": "Calf injury - 50% chance of playing",
-          "since": "2026-12-17",
+          "reason": "Unavailable – expected return: Doubtful",
+          "since": null,
           "returns": "Doubtful",
-          "chance": 50,
+          "chance": null,
           "importance": 6,
           "key": [],
-          "source": "FPL",
+          "source": "FotMob",
           "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
@@ -3814,7 +3830,6 @@
           "ret": {
             "FotMob": "Doubtful"
           },
-          "injury": null,
           "firstSeen": null
         },
         {
@@ -4779,10 +4794,10 @@
           "full": "Nicolás Domínguez",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
+          "kind": "injury",
+          "reason": "Unavailable – expected return: Late December 2026",
           "since": null,
-          "returns": "Doubtful",
+          "returns": "Late December 2026",
           "chance": null,
           "importance": 1,
           "key": [],
@@ -4794,7 +4809,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "Late December 2026"
           },
           "firstSeen": null
         },
@@ -5726,11 +5741,11 @@
           "full": "Victor Lindelöf",
           "position": "keskipuolustaja",
           "pos": "KP",
-          "kind": "injury",
-          "reason": "Hamstring injury - Expected back 2 Jan",
+          "kind": "doubtful",
+          "reason": "Hamstring injury - 50% chance of playing",
           "since": "2026-12-13",
-          "returns": "Expected back 2 Jan",
-          "chance": 0,
+          "returns": "Doubtful",
+          "chance": 50,
           "importance": 8,
           "key": [],
           "source": "FPL",
@@ -5745,8 +5760,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful",
-            "FPL": "Expected back 2 Jan"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
