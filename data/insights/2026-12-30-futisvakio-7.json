@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-30-futisvakio-7",
-  "fetchedAt": "2026-12-29T20:27:14.478Z",
+  "fetchedAt": "2026-12-30T01:34:41.658Z",
   "updated": {
-    "tables": "2026-12-29T20:27:14.478Z",
-    "absences": "2026-12-29T20:27:14.478Z"
+    "tables": "2026-12-30T01:34:41.658Z",
+    "absences": "2026-12-30T01:34:41.658Z"
   },
   "sources": [
     {
@@ -778,7 +778,7 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Aston Villa",
-        "pos": 5,
+        "pos": 6,
         "played": 17,
         "w": 7,
         "d": 7,
@@ -799,7 +799,7 @@
         },
         "season": {
           "all": {
-            "pos": 5,
+            "pos": 6,
             "played": 17,
             "w": 7,
             "d": 7,
@@ -819,7 +819,7 @@
             "pts": 13
           },
           "away": {
-            "pos": 3,
+            "pos": 4,
             "played": 8,
             "w": 4,
             "d": 3,
@@ -1107,7 +1107,7 @@
       },
       "away": {
         "name": "Liverpool",
-        "pos": 4,
+        "pos": 5,
         "played": 17,
         "w": 8,
         "d": 6,
@@ -1117,7 +1117,7 @@
         "pts": 30,
         "venue": {
           "kind": "away",
-          "pos": 4,
+          "pos": 6,
           "played": 8,
           "w": 4,
           "d": 3,
@@ -1128,7 +1128,7 @@
         },
         "season": {
           "all": {
-            "pos": 4,
+            "pos": 5,
             "played": 17,
             "w": 8,
             "d": 6,
@@ -1148,7 +1148,7 @@
             "pts": 15
           },
           "away": {
-            "pos": 4,
+            "pos": 6,
             "played": 8,
             "w": 4,
             "d": 3,
@@ -1395,7 +1395,7 @@
           "kind": "doubtful",
           "reason": "Hamstring injury - 50% chance of playing",
           "since": "2026-12-13",
-          "returns": "Doubtful",
+          "returns": "Late December 2026",
           "chance": 50,
           "importance": 8,
           "key": [],
@@ -1411,7 +1411,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "Late December 2026"
           },
           "injury": null,
           "firstSeen": null
@@ -1561,7 +1561,7 @@
           "kind": "doubtful",
           "reason": "Knee injury - 50% chance of playing",
           "since": "2026-12-10",
-          "returns": "Doubtful",
+          "returns": "Late December 2026",
           "chance": 50,
           "importance": 8,
           "key": [],
@@ -1581,7 +1581,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "Late December 2026"
           },
           "injury": "Inflammation in the knee",
           "firstSeen": null
@@ -2084,7 +2084,7 @@
         "pts": 26,
         "venue": {
           "kind": "away",
-          "pos": 9,
+          "pos": 10,
           "played": 8,
           "w": 3,
           "d": 1,
@@ -2115,7 +2115,7 @@
             "pts": 16
           },
           "away": {
-            "pos": 9,
+            "pos": 10,
             "played": 8,
             "w": 3,
             "d": 1,
@@ -2435,32 +2435,6 @@
       },
       "homeAbsences": [
         {
-          "player": "Emersonn",
-          "full": "Emersonn",
-          "position": "hyökkääjä",
-          "pos": "K",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: Unknown",
-          "since": null,
-          "returns": "Unknown",
-          "chance": null,
-          "importance": 6,
-          "key": [
-            "joukkueen maalikuninkaita"
-          ],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/9902/overview/ipswich-town"
-            }
-          ],
-          "ret": {
-            "FotMob": "Unknown"
-          },
-          "firstSeen": null
-        },
-        {
           "player": "Exequiel Palacios",
           "full": "Exequiel Palacios",
           "position": "keskikenttäpelaaja",
@@ -2532,12 +2506,11 @@
           "kind": "doubtful",
           "reason": "Knee injury - 75% chance of playing",
           "since": "2026-12-27",
-          "returns": "Early January 2027",
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 4,
           "key": [
-            "joukkueen maalikuninkaita",
-            "joukkueen parhaita arvosanalla"
+            "joukkueen maalikuninkaita"
           ],
           "source": "FPL",
           "sources": [
@@ -2551,7 +2524,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early January 2027"
+            "FotMob": "Doubtful"
           },
           "injury": null,
           "firstSeen": null
@@ -2627,10 +2600,10 @@
           "firstSeen": null
         },
         {
-          "player": "Palestra",
+          "player": "Marco Palestra",
           "full": "Marco Palestra",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "oikea laitakeskikenttä",
+          "pos": "OH",
           "kind": "injury",
           "reason": "Unspecified injury - Unknown return date",
           "since": "2026-12-29",
@@ -2643,11 +2616,17 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8455/overview/chelsea"
             }
           ],
           "ret": {
+            "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
+          "injury": null,
           "firstSeen": "2026-12-29T20:27:14.478Z"
         },
         {
@@ -4281,7 +4260,7 @@
         "pts": 26,
         "venue": {
           "kind": "away",
-          "pos": 7,
+          "pos": 8,
           "played": 8,
           "w": 2,
           "d": 5,
@@ -4302,7 +4281,7 @@
             "pts": 26
           },
           "home": {
-            "pos": 6,
+            "pos": 7,
             "played": 9,
             "w": 4,
             "d": 3,
@@ -4312,7 +4291,7 @@
             "pts": 15
           },
           "away": {
-            "pos": 7,
+            "pos": 8,
             "played": 8,
             "w": 2,
             "d": 5,
@@ -5229,7 +5208,7 @@
         "pts": 23,
         "venue": {
           "kind": "away",
-          "pos": 10,
+          "pos": 11,
           "played": 8,
           "w": 3,
           "d": 1,
@@ -5260,7 +5239,7 @@
             "pts": 13
           },
           "away": {
-            "pos": 10,
+            "pos": 11,
             "played": 8,
             "w": 3,
             "d": 1,
@@ -5861,7 +5840,7 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Newcastle",
-        "pos": 10,
+        "pos": 9,
         "played": 17,
         "w": 7,
         "d": 4,
@@ -5882,7 +5861,7 @@
         },
         "season": {
           "all": {
-            "pos": 10,
+            "pos": 9,
             "played": 17,
             "w": 7,
             "d": 4,
@@ -6206,7 +6185,7 @@
       },
       "away": {
         "name": "Nottingham",
-        "pos": 13,
+        "pos": 14,
         "played": 17,
         "w": 4,
         "d": 6,
@@ -6227,7 +6206,7 @@
         },
         "season": {
           "all": {
-            "pos": 13,
+            "pos": 14,
             "played": 17,
             "w": 4,
             "d": 6,
@@ -6628,12 +6607,12 @@
         {
           "player": "Jair Cunha",
           "full": "Jair Paula da Cunha Filho",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "keskipuolustaja",
+          "pos": "KP",
           "kind": "doubtful",
           "reason": "Knee injury - 75% chance of playing",
           "since": "2026-12-28",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 9,
           "key": [],
@@ -6642,53 +6621,78 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": null
         },
         {
-          "player": "Muñoz",
+          "player": "Daniel Muñoz",
           "full": "Daniel Muñoz Mejía",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "oikea laitapuolustaja",
+          "pos": "OP",
           "kind": "doubtful",
           "reason": "Knee injury - 75% chance of playing",
           "since": "2026-12-28",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 8,
-          "key": [],
+          "key": [
+            "joukkueen syöttökuninkaita"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": null
         },
         {
-          "player": "Schlager",
+          "player": "Xaver Schlager",
           "full": "Xaver Schlager",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "doubtful",
           "reason": "Knee injury - 75% chance of playing",
           "since": "2026-12-28",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 8,
-          "key": [],
+          "key": [
+            "joukkueen syöttökuninkaita"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -6749,30 +6753,6 @@
             "FPL": "Expected back 5 Jan"
           },
           "injury": "Thigh problems",
-          "firstSeen": null
-        },
-        {
-          "player": "Nicolás Domínguez",
-          "full": "Nicolás Domínguez",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "injury",
-          "reason": "Unavailable – expected return: Late December 2026",
-          "since": null,
-          "returns": "Late December 2026",
-          "chance": null,
-          "importance": 1,
-          "key": [],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
-            }
-          ],
-          "ret": {
-            "FotMob": "Late December 2026"
-          },
           "firstSeen": null
         },
         {
@@ -10110,7 +10090,7 @@
         },
         {
           "name": "Liverpool",
-          "pos": 4,
+          "pos": 5,
           "expected": 5,
           "surprises": 2,
           "drawsWeaker": 3,
@@ -10160,7 +10140,7 @@
         },
         {
           "name": "Newcastle",
-          "pos": 10,
+          "pos": 9,
           "expected": 4,
           "surprises": 4,
           "drawsWeaker": 1,
@@ -10180,7 +10160,7 @@
         },
         {
           "name": "Nottingham",
-          "pos": 13,
+          "pos": 14,
           "expected": 2,
           "surprises": 4,
           "drawsWeaker": 1,
@@ -10190,7 +10170,7 @@
         },
         {
           "name": "Aston Villa",
-          "pos": 5,
+          "pos": 6,
           "expected": 1,
           "surprises": 4,
           "drawsWeaker": 5,
@@ -10212,7 +10192,7 @@
         },
         {
           "name": "Newcastle",
-          "pos": 10,
+          "pos": 9,
           "expected": 4,
           "surprises": 4,
           "drawsWeaker": 1,
@@ -10222,7 +10202,7 @@
         },
         {
           "name": "Nottingham",
-          "pos": 13,
+          "pos": 14,
           "expected": 2,
           "surprises": 4,
           "drawsWeaker": 1,
@@ -10232,7 +10212,7 @@
         },
         {
           "name": "Aston Villa",
-          "pos": 5,
+          "pos": 6,
           "expected": 1,
           "surprises": 4,
           "drawsWeaker": 5,
@@ -10282,7 +10262,7 @@
         },
         {
           "name": "Liverpool",
-          "pos": 4,
+          "pos": 5,
           "expected": 5,
           "surprises": 2,
           "drawsWeaker": 3,
