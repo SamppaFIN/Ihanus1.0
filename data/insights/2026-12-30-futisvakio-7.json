@@ -1,9 +1,9 @@
 {
   "couponId": "2026-12-30-futisvakio-7",
-  "fetchedAt": "2026-12-30T01:34:41.658Z",
+  "fetchedAt": "2026-12-30T11:48:05.880Z",
   "updated": {
-    "tables": "2026-12-30T01:34:41.658Z",
-    "absences": "2026-12-30T01:34:41.658Z"
+    "tables": "2026-12-30T11:48:05.880Z",
+    "absences": "2026-12-30T11:48:05.880Z"
   },
   "sources": [
     {
@@ -747,16 +747,16 @@
           "firstSeen": null
         },
         {
-          "player": "Myles Lewis-Skelly",
-          "full": "Myles Lewis-Skelly",
-          "position": "puolustava keskikenttä",
-          "pos": "KK",
+          "player": "Jurriën Timber",
+          "full": "Jurriën Timber",
+          "position": "oikea puolustaja",
+          "pos": "OP",
           "kind": "doubtful",
           "reason": "Unavailable – expected return: Doubtful",
           "since": null,
           "returns": "Doubtful",
           "chance": null,
-          "importance": 3,
+          "importance": 4,
           "key": [],
           "source": "FotMob",
           "sources": [
@@ -768,7 +768,7 @@
           "ret": {
             "FotMob": "Doubtful"
           },
-          "firstSeen": null
+          "firstSeen": "2026-12-30T11:48:05.880Z"
         }
       ]
     },
@@ -1581,6 +1581,7 @@
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-02",
             "FotMob": "Late December 2026"
           },
           "injury": "Inflammation in the knee",
@@ -1647,16 +1648,12 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/cody-gakpo/profil/spieler/434675"
             }
           ],
           "ret": {
             "FotMob": "Doubtful"
           },
-          "injury": "muscular problems",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -1680,17 +1677,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/ryan-gravenberch/profil/spieler/478573"
             }
           ],
           "ret": {
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Heel injury",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -3332,14 +3325,14 @@
           "firstSeen": null
         },
         {
-          "player": "Lisandro Martínez",
+          "player": "Martinez",
           "full": "Lisandro Martínez",
-          "position": "keskipuolustaja",
-          "pos": "KP",
+          "position": "puolustaja",
+          "pos": "P",
           "kind": "doubtful",
           "reason": "Unspecified injury - 75% chance of playing",
           "since": "2026-12-07",
-          "returns": "Doubtful",
+          "returns": null,
           "chance": 75,
           "importance": 5,
           "key": [],
@@ -3348,16 +3341,9 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
             }
           ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "injury": null,
+          "ret": {},
           "firstSeen": null
         },
         {
@@ -3391,6 +3377,28 @@
           "firstSeen": null
         },
         {
+          "player": "Dorgu",
+          "full": "Patrick Dorgu",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Knock - 75% chance of playing",
+          "since": "2026-12-27",
+          "returns": null,
+          "chance": 75,
+          "importance": 3,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": null
+        },
+        {
           "player": "Mason Mount",
           "full": "Mason Mount",
           "position": "keskikenttäpelaaja",
@@ -3418,35 +3426,6 @@
           },
           "injury": null,
           "firstSeen": "2026-12-29T20:27:14.478Z"
-        },
-        {
-          "player": "Patrick Dorgu",
-          "full": "Patrick Dorgu",
-          "position": "vasen laitahyökkääjä",
-          "pos": "VH",
-          "kind": "doubtful",
-          "reason": "Knock - 75% chance of playing",
-          "since": "2026-12-27",
-          "returns": "Doubtful",
-          "chance": 75,
-          "importance": 3,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "injury": null,
-          "firstSeen": null
         },
         {
           "player": "Carlos Baleba",
