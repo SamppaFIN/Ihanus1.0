@@ -1,9 +1,9 @@
 {
   "couponId": "2027-01-01-valioliiga-vakio-10",
-  "fetchedAt": "2026-12-30T19:28:48.702Z",
+  "fetchedAt": "2026-12-31T12:12:47.198Z",
   "updated": {
-    "tables": "2026-12-30T19:28:48.702Z",
-    "absences": "2026-12-30T19:28:48.702Z"
+    "tables": "2026-12-31T12:12:47.198Z",
+    "absences": "2026-12-31T12:12:47.198Z"
   },
   "sources": [
     {
@@ -43,7 +43,7 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Leeds",
-        "pos": 4,
+        "pos": 5,
         "played": 18,
         "w": 8,
         "d": 6,
@@ -64,7 +64,7 @@
         },
         "season": {
           "all": {
-            "pos": 4,
+            "pos": 5,
             "played": 18,
             "w": 8,
             "d": 6,
@@ -84,7 +84,7 @@
             "pts": 18
           },
           "away": {
-            "pos": 7,
+            "pos": 10,
             "played": 10,
             "w": 3,
             "d": 3,
@@ -340,7 +340,7 @@
       },
       "away": {
         "name": "Everton",
-        "pos": 13,
+        "pos": 14,
         "played": 18,
         "w": 4,
         "d": 7,
@@ -361,7 +361,7 @@
         },
         "season": {
           "all": {
-            "pos": 13,
+            "pos": 14,
             "played": 18,
             "w": 4,
             "d": 7,
@@ -814,7 +814,7 @@
             "pts": 19
           },
           "away": {
-            "pos": 3,
+            "pos": 4,
             "played": 10,
             "w": 4,
             "d": 3,
@@ -1086,14 +1086,14 @@
       },
       "away": {
         "name": "Manchester Utd",
-        "pos": 17,
-        "played": 17,
-        "w": 3,
+        "pos": 15,
+        "played": 18,
+        "w": 4,
         "d": 5,
         "l": 9,
-        "gf": 23,
+        "gf": 25,
         "ga": 35,
-        "pts": 14,
+        "pts": 17,
         "venue": {
           "kind": "away",
           "pos": 20,
@@ -1107,24 +1107,24 @@
         },
         "season": {
           "all": {
-            "pos": 17,
-            "played": 17,
-            "w": 3,
+            "pos": 15,
+            "played": 18,
+            "w": 4,
             "d": 5,
             "l": 9,
-            "gf": 23,
+            "gf": 25,
             "ga": 35,
-            "pts": 14
+            "pts": 17
           },
           "home": {
-            "pos": 15,
-            "played": 8,
-            "w": 3,
+            "pos": 10,
+            "played": 9,
+            "w": 4,
             "d": 2,
             "l": 3,
-            "gf": 15,
+            "gf": 17,
             "ga": 16,
-            "pts": 11
+            "pts": 14
           },
           "away": {
             "pos": 20,
@@ -1138,6 +1138,22 @@
           }
         },
         "upsets": [
+          {
+            "date": "2026-12-30",
+            "venue": "K",
+            "opp": "Sunderland",
+            "gf": 2,
+            "ga": 0,
+            "res": "V",
+            "oppPos": 15,
+            "oppVenue": "V",
+            "oppVenuePos": 14,
+            "ownPos": 17,
+            "oppVenueGf": 10,
+            "oppVenueGa": 15,
+            "cls": "upset_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/manchester-united-sunderland/zgn0s2Cm/"
+          },
           {
             "date": "2026-12-27",
             "venue": "K",
@@ -1203,9 +1219,25 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/manchester-united-bournemouth/CjTS8DVs/"
           }
         ],
-        "formPts": 6,
+        "formPts": 9,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "K",
+            "opp": "Sunderland",
+            "gf": 2,
+            "ga": 0,
+            "res": "V",
+            "oppPos": 15,
+            "oppVenue": "V",
+            "oppVenuePos": 14,
+            "ownPos": 17,
+            "oppVenueGf": 10,
+            "oppVenueGa": 15,
+            "cls": "upset_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/manchester-united-sunderland/zgn0s2Cm/"
+          },
           {
             "date": "2026-12-27",
             "venue": "K",
@@ -1349,34 +1381,18 @@
             "oppVenueGa": 8,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/chelsea-manchester-united/OWc65atm/"
-          },
-          {
-            "date": "2026-10-25",
-            "venue": "K",
-            "opp": "Bournemouth",
-            "gf": 0,
-            "ga": 3,
-            "res": "H",
-            "oppPos": 17,
-            "oppVenue": "V",
-            "oppVenuePos": 20,
-            "ownPos": 15,
-            "oppVenueGf": 4,
-            "oppVenueGa": 9,
-            "cls": "upset_loss",
-            "url": "https://www.betexplorer.com/football/england/premier-league/manchester-united-bournemouth/CjTS8DVs/"
           }
         ],
         "expected": 5,
         "surprises": 4,
         "drawsWeaker": 0,
         "drawsStronger": 1,
-        "predictability": 0.2,
-        "volatility": 5.8,
+        "predictability": -0.2,
+        "volatility": 6,
         "seasonChar": {
-          "rated": 13,
+          "rated": 14,
           "expected": 5,
-          "surprises": 4,
+          "surprises": 5,
           "drawsWeaker": 2,
           "drawsStronger": 2
         }
@@ -1410,6 +1426,7 @@
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-18",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
@@ -1444,6 +1461,7 @@
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-18",
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
@@ -1513,6 +1531,7 @@
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-18",
             "FotMob": "Back in training",
             "FPL": "Unknown return date"
           },
@@ -1581,38 +1600,6 @@
       ],
       "awayAbsences": [
         {
-          "player": "Matheus Cunha",
-          "full": "Matheus Santos Carneiro da Cunha",
-          "position": "vasen laitahyökkääjä",
-          "pos": "VH",
-          "kind": "doubtful",
-          "reason": "Unspecified injury - 50% chance of playing",
-          "since": "2026-12-27",
-          "returns": "Early January 2027",
-          "chance": 50,
-          "importance": 6,
-          "key": [
-            "joukkueen maalikuninkaita",
-            "joukkueen syöttökuninkaita"
-          ],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
-            }
-          ],
-          "ret": {
-            "FotMob": "Early January 2027"
-          },
-          "injury": null,
-          "firstSeen": null
-        },
-        {
           "player": "Martinez",
           "full": "Lisandro Martínez",
           "position": "puolustaja",
@@ -1633,6 +1620,61 @@
           ],
           "ret": {},
           "firstSeen": null
+        },
+        {
+          "player": "Matheus Cunha",
+          "full": "Matheus Santos Carneiro da Cunha",
+          "position": "vasen laitahyökkääjä",
+          "pos": "VH",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 50% chance of playing",
+          "since": "2026-12-27",
+          "returns": "Early January 2027",
+          "chance": 50,
+          "importance": 5,
+          "key": [
+            "joukkueen maalikuninkaita"
+          ],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
+            }
+          ],
+          "ret": {
+            "FotMob": "Early January 2027"
+          },
+          "injury": null,
+          "firstSeen": null
+        },
+        {
+          "player": "Andrey Santos",
+          "full": "Andrey Nascimento dos Santos",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "suspension",
+          "reason": "Suspended until 7 Jan",
+          "since": "2026-12-30",
+          "returns": "Suspended until 7 Jan",
+          "chance": 0,
+          "importance": 4,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {
+            "FPL": "Suspended until 7 Jan"
+          },
+          "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
           "player": "Leny Yoro",
@@ -1669,11 +1711,11 @@
           "full": "Mason Mount",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
+          "kind": "injury",
+          "reason": "Unspecified injury - Unknown return date",
           "since": "2026-12-29",
-          "returns": "Doubtful",
-          "chance": 75,
+          "returns": "Unknown return date",
+          "chance": 0,
           "importance": 3,
           "key": [],
           "source": "FPL",
@@ -1688,63 +1730,10 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "Late January 2027",
+            "FPL": "Unknown return date"
           },
           "injury": null,
-          "firstSeen": null
-        },
-        {
-          "player": "Carlos Baleba",
-          "full": "Carlos Baleba",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "injury",
-          "reason": "Hamstring injury - Expected back 1 Feb",
-          "since": "2026-11-03",
-          "returns": "Expected back 1 Feb",
-          "chance": 0,
-          "importance": 2,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
-            }
-          ],
-          "ret": {
-            "FotMob": "Mid January 2027",
-            "FPL": "Expected back 1 Feb"
-          },
-          "injury": null,
-          "firstSeen": null
-        },
-        {
-          "player": "Joshua Zirkzee",
-          "full": "Joshua Zirkzee",
-          "position": "hyökkääjä",
-          "pos": "K",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": 2,
-          "key": [],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
           "firstSeen": null
         },
         {
@@ -1812,6 +1801,36 @@
           "firstSeen": null
         },
         {
+          "player": "Carlos Baleba",
+          "full": "Carlos Baleba",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Hamstring injury - Expected back 1 Feb",
+          "since": "2026-11-03",
+          "returns": "Expected back 1 Feb",
+          "chance": 0,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10260/overview/manchester-united"
+            }
+          ],
+          "ret": {
+            "FotMob": "Mid January 2027",
+            "FPL": "Expected back 1 Feb"
+          },
+          "injury": null,
+          "firstSeen": null
+        },
+        {
           "player": "Manuel Ugarte",
           "full": "Manuel Ugarte Ribeiro",
           "position": "keskikenttäpelaaja",
@@ -1855,13 +1874,13 @@
       "home": {
         "name": "Arsenal",
         "pos": 1,
-        "played": 17,
-        "w": 11,
+        "played": 18,
+        "w": 12,
         "d": 5,
         "l": 1,
-        "gf": 29,
-        "ga": 15,
-        "pts": 38,
+        "gf": 31,
+        "ga": 16,
+        "pts": 41,
         "venue": {
           "kind": "home",
           "pos": 1,
@@ -1876,13 +1895,13 @@
         "season": {
           "all": {
             "pos": 1,
-            "played": 17,
-            "w": 11,
+            "played": 18,
+            "w": 12,
             "d": 5,
             "l": 1,
-            "gf": 29,
-            "ga": 15,
-            "pts": 38
+            "gf": 31,
+            "ga": 16,
+            "pts": 41
           },
           "home": {
             "pos": 1,
@@ -1895,14 +1914,14 @@
             "pts": 22
           },
           "away": {
-            "pos": 2,
-            "played": 9,
-            "w": 4,
+            "pos": 1,
+            "played": 10,
+            "w": 5,
             "d": 4,
             "l": 1,
-            "gf": 10,
-            "ga": 8,
-            "pts": 16
+            "gf": 12,
+            "ga": 9,
+            "pts": 19
           }
         },
         "upsets": [
@@ -1923,9 +1942,25 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/brighton-arsenal/j52jHsN8/"
           }
         ],
-        "formPts": 9,
+        "formPts": 11,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "V",
+            "opp": "Fulham",
+            "gf": 2,
+            "ga": 1,
+            "res": "V",
+            "oppPos": 18,
+            "oppVenue": "K",
+            "oppVenuePos": 20,
+            "ownPos": 1,
+            "oppVenueGf": 8,
+            "oppVenueGa": 16,
+            "cls": "expected_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/fulham-arsenal/K8jyRtS6/"
+          },
           {
             "date": "2026-12-27",
             "venue": "V",
@@ -2069,33 +2104,17 @@
             "oppVenueGa": 5,
             "cls": "expected_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/liverpool-arsenal/xxDTaeAO/"
-          },
-          {
-            "date": "2026-10-24",
-            "venue": "K",
-            "opp": "Everton",
-            "gf": 2,
-            "ga": 0,
-            "res": "V",
-            "oppPos": 8,
-            "oppVenue": "V",
-            "oppVenuePos": 12,
-            "ownPos": 2,
-            "oppVenueGf": 3,
-            "oppVenueGa": 3,
-            "cls": "expected_win",
-            "url": "https://www.betexplorer.com/football/england/premier-league/arsenal-everton/G0XLh1up/"
           }
         ],
         "expected": 5,
         "surprises": 0,
         "drawsWeaker": 5,
         "drawsStronger": 0,
-        "predictability": 0.4,
-        "volatility": 2.8,
+        "predictability": 0.7,
+        "volatility": 2.7,
         "seasonChar": {
-          "rated": 13,
-          "expected": 7,
+          "rated": 14,
+          "expected": 8,
           "surprises": 1,
           "drawsWeaker": 5,
           "drawsStronger": 0
@@ -2104,12 +2123,12 @@
       "away": {
         "name": "Ipswich",
         "pos": 20,
-        "played": 17,
+        "played": 18,
         "w": 3,
         "d": 4,
-        "l": 10,
+        "l": 11,
         "gf": 18,
-        "ga": 35,
+        "ga": 39,
         "pts": 13,
         "venue": {
           "kind": "away",
@@ -2125,22 +2144,22 @@
         "season": {
           "all": {
             "pos": 20,
-            "played": 17,
+            "played": 18,
             "w": 3,
             "d": 4,
-            "l": 10,
+            "l": 11,
             "gf": 18,
-            "ga": 35,
+            "ga": 39,
             "pts": 13
           },
           "home": {
-            "pos": 17,
-            "played": 8,
+            "pos": 18,
+            "played": 9,
             "w": 2,
             "d": 3,
-            "l": 3,
+            "l": 4,
             "gf": 8,
-            "ga": 12,
+            "ga": 16,
             "pts": 9
           },
           "away": {
@@ -2175,6 +2194,22 @@
         "formPts": 1,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "K",
+            "opp": "Chelsea",
+            "gf": 0,
+            "ga": 4,
+            "res": "H",
+            "oppPos": 8,
+            "oppVenue": "V",
+            "oppVenuePos": 10,
+            "ownPos": 20,
+            "oppVenueGf": 14,
+            "oppVenueGa": 15,
+            "cls": "expected_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/ipswich-chelsea/KStVnOlQ/"
+          },
           {
             "date": "2026-12-26",
             "venue": "K",
@@ -2318,33 +2353,17 @@
             "oppVenueGa": 3,
             "cls": "draw_stronger",
             "url": "https://www.betexplorer.com/football/england/premier-league/hull-city-ipswich/4OEL1HuC/"
-          },
-          {
-            "date": "2026-10-23",
-            "venue": "K",
-            "opp": "Nottingham",
-            "gf": 1,
-            "ga": 1,
-            "res": "T",
-            "oppPos": 19,
-            "oppVenue": "V",
-            "oppVenuePos": 8,
-            "ownPos": 10,
-            "oppVenueGf": 5,
-            "oppVenueGa": 6,
-            "cls": "draw_weaker",
-            "url": "https://www.betexplorer.com/football/england/premier-league/ipswich-nottingham/lEkBjWFD/"
           }
         ],
-        "expected": 5,
+        "expected": 6,
         "surprises": 1,
-        "drawsWeaker": 1,
+        "drawsWeaker": 0,
         "drawsStronger": 3,
-        "predictability": 3.8,
-        "volatility": 1.3,
+        "predictability": 5,
+        "volatility": 1,
         "seasonChar": {
-          "rated": 13,
-          "expected": 8,
+          "rated": 14,
+          "expected": 9,
           "surprises": 1,
           "drawsWeaker": 1,
           "drawsStronger": 3
@@ -2379,38 +2398,36 @@
             }
           ],
           "ret": {
-            "FotMob": "Back in training",
+            "FotMob": "Doubtful",
             "FPL": "Expected back 2 Jan"
           },
           "injury": "Thigh problems",
           "firstSeen": null
-        },
-        {
-          "player": "Jurriën Timber",
-          "full": "Jurriën Timber",
-          "position": "oikea puolustaja",
-          "pos": "OP",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": 4,
-          "key": [],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/9825/overview/arsenal"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "firstSeen": null
         }
       ],
       "awayAbsences": [
+        {
+          "player": "Lukić",
+          "full": "Saša Lukić",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 75% chance of playing",
+          "since": "2026-12-30",
+          "returns": null,
+          "chance": 75,
+          "importance": 6,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-31T12:12:47.198Z"
+        },
         {
           "player": "Exequiel Palacios",
           "full": "Exequiel Palacios",
@@ -2421,7 +2438,7 @@
           "since": "2026-12-04",
           "returns": "Unknown return date",
           "chance": 0,
-          "importance": 6,
+          "importance": 5,
           "key": [
             "joukkueen parhaita arvosanalla"
           ],
@@ -2437,7 +2454,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
+            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -2467,7 +2484,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
+            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -2481,14 +2498,14 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Liverpool",
-        "pos": 5,
-        "played": 17,
-        "w": 8,
+        "pos": 4,
+        "played": 18,
+        "w": 9,
         "d": 6,
         "l": 3,
-        "gf": 24,
-        "ga": 17,
-        "pts": 30,
+        "gf": 29,
+        "ga": 19,
+        "pts": 33,
         "venue": {
           "kind": "home",
           "pos": 8,
@@ -2502,14 +2519,14 @@
         },
         "season": {
           "all": {
-            "pos": 5,
-            "played": 17,
-            "w": 8,
+            "pos": 4,
+            "played": 18,
+            "w": 9,
             "d": 6,
             "l": 3,
-            "gf": 24,
-            "ga": 17,
-            "pts": 30
+            "gf": 29,
+            "ga": 19,
+            "pts": 33
           },
           "home": {
             "pos": 8,
@@ -2522,14 +2539,14 @@
             "pts": 15
           },
           "away": {
-            "pos": 6,
-            "played": 8,
-            "w": 4,
+            "pos": 2,
+            "played": 9,
+            "w": 5,
             "d": 3,
             "l": 1,
-            "gf": 12,
-            "ga": 9,
-            "pts": 15
+            "gf": 17,
+            "ga": 11,
+            "pts": 18
           }
         },
         "upsets": [
@@ -2585,6 +2602,22 @@
         "formPts": 8,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "V",
+            "opp": "Aston Villa",
+            "gf": 5,
+            "ga": 2,
+            "res": "V",
+            "oppPos": 6,
+            "oppVenue": "K",
+            "oppVenuePos": 11,
+            "ownPos": 5,
+            "oppVenueGf": 13,
+            "oppVenueGa": 11,
+            "cls": "expected_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/aston-villa-liverpool/2kB3CsDD/"
+          },
           {
             "date": "2026-12-26",
             "venue": "V",
@@ -2728,33 +2761,17 @@
             "oppVenueGa": 3,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/liverpool-arsenal/xxDTaeAO/"
-          },
-          {
-            "date": "2026-10-25",
-            "venue": "K",
-            "opp": "Brighton",
-            "gf": 2,
-            "ga": 0,
-            "res": "V",
-            "oppPos": 3,
-            "oppVenue": "V",
-            "oppVenuePos": 5,
-            "ownPos": 5,
-            "oppVenueGf": 10,
-            "oppVenueGa": 4,
-            "cls": "upset_win",
-            "url": "https://www.betexplorer.com/football/england/premier-league/liverpool-brighton/t8xcEZ7K/"
           }
         ],
-        "expected": 5,
-        "surprises": 2,
+        "expected": 6,
+        "surprises": 1,
         "drawsWeaker": 3,
         "drawsStronger": 0,
-        "predictability": 0.4,
-        "volatility": 5.1,
+        "predictability": 1.7,
+        "volatility": 3.4,
         "seasonChar": {
-          "rated": 13,
-          "expected": 7,
+          "rated": 14,
+          "expected": 8,
           "surprises": 3,
           "drawsWeaker": 3,
           "drawsStronger": 0
@@ -2762,13 +2779,13 @@
       },
       "away": {
         "name": "Coventry",
-        "pos": 16,
-        "played": 17,
+        "pos": 17,
+        "played": 18,
         "w": 5,
         "d": 1,
-        "l": 11,
-        "gf": 18,
-        "ga": 37,
+        "l": 12,
+        "gf": 19,
+        "ga": 40,
         "pts": 16,
         "venue": {
           "kind": "away",
@@ -2783,23 +2800,23 @@
         },
         "season": {
           "all": {
-            "pos": 16,
-            "played": 17,
+            "pos": 17,
+            "played": 18,
             "w": 5,
             "d": 1,
-            "l": 11,
-            "gf": 18,
-            "ga": 37,
+            "l": 12,
+            "gf": 19,
+            "ga": 40,
             "pts": 16
           },
           "home": {
-            "pos": 13,
-            "played": 9,
+            "pos": 14,
+            "played": 10,
             "w": 4,
             "d": 0,
-            "l": 5,
-            "gf": 13,
-            "ga": 20,
+            "l": 6,
+            "gf": 14,
+            "ga": 23,
             "pts": 12
           },
           "away": {
@@ -2911,9 +2928,25 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/nottingham-coventry/YqbwSbyR/"
           }
         ],
-        "formPts": 4,
+        "formPts": 1,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "K",
+            "opp": "Brentford",
+            "gf": 1,
+            "ga": 3,
+            "res": "H",
+            "oppPos": 7,
+            "oppVenue": "V",
+            "oppVenuePos": 8,
+            "ownPos": 16,
+            "oppVenueGf": 12,
+            "oppVenueGa": 8,
+            "cls": "expected_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/coventry-brentford/Ue3kzo5K/"
+          },
           {
             "date": "2026-12-27",
             "venue": "K",
@@ -3057,63 +3090,23 @@
             "oppVenueGa": 10,
             "cls": "expected_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/coventry-sunderland/dbBD3wBa/"
-          },
-          {
-            "date": "2026-10-24",
-            "venue": "K",
-            "opp": "Fulham",
-            "gf": 0,
-            "ga": 1,
-            "res": "H",
-            "oppPos": 19,
-            "oppVenue": "V",
-            "oppVenuePos": 18,
-            "ownPos": 18,
-            "oppVenueGf": 1,
-            "oppVenueGa": 3,
-            "cls": "upset_loss",
-            "url": "https://www.betexplorer.com/football/england/premier-league/coventry-fulham/OpRNCMWF/"
           }
         ],
-        "expected": 6,
-        "surprises": 3,
+        "expected": 7,
+        "surprises": 2,
         "drawsWeaker": 0,
         "drawsStronger": 1,
-        "predictability": 1.6,
-        "volatility": 5.6,
+        "predictability": 2.9,
+        "volatility": 4.9,
         "seasonChar": {
-          "rated": 13,
-          "expected": 6,
+          "rated": 14,
+          "expected": 7,
           "surprises": 6,
           "drawsWeaker": 0,
           "drawsStronger": 1
         }
       },
       "homeAbsences": [
-        {
-          "player": "Kerkez",
-          "full": "Milos Kerkez",
-          "position": "puolustaja",
-          "pos": "P",
-          "kind": "suspension",
-          "reason": "Suspended until 2 Jan",
-          "since": "2026-12-26",
-          "returns": "Suspended until 2 Jan",
-          "chance": 0,
-          "importance": 9,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {
-            "FPL": "Suspended until 2 Jan"
-          },
-          "firstSeen": null
-        },
         {
           "player": "Virgil van Dijk",
           "full": "Virgil van Dijk",
@@ -3149,39 +3142,28 @@
           "firstSeen": null
         },
         {
-          "player": "Bradley Barcola",
+          "player": "Barcola",
           "full": "Bradley Barcola",
-          "position": "vasen laitahyökkääjä",
-          "pos": "VH",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
           "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
-          "since": "2026-12-26",
+          "reason": "Leg injury - 75% chance of playing",
+          "since": "2026-12-30",
           "returns": "Unknown return date",
           "chance": 75,
           "importance": 6,
-          "key": [
-            "joukkueen syöttökuninkaita"
-          ],
+          "key": [],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/bradley-barcola/profil/spieler/708265"
             }
           ],
           "ret": {
-            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
-          "injury": "muscular problems",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -3196,8 +3178,6 @@
           "chance": 75,
           "importance": 5,
           "key": [
-            "joukkueen maalikuninkaita",
-            "joukkueen syöttökuninkaita",
             "joukkueen parhaita arvosanalla"
           ],
           "source": "FPL",
@@ -3216,6 +3196,28 @@
           },
           "injury": null,
           "firstSeen": null
+        },
+        {
+          "player": "Munoz",
+          "full": "Victor Munoz",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Illness - 75% chance of playing",
+          "since": "2026-12-30",
+          "returns": null,
+          "chance": 75,
+          "importance": 5,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
           "player": "Ryan Gravenberch",
@@ -3374,44 +3376,16 @@
       ],
       "awayAbsences": [
         {
-          "player": "Jack Rudoni",
-          "full": "Jack Rudoni",
-          "position": "hyökkäävä keskikenttä",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": 8,
-          "key": [
-            "joukkueen maalikuninkaita",
-            "joukkueen syöttökuninkaita",
-            "joukkueen parhaita arvosanalla"
-          ],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "firstSeen": null
-        },
-        {
-          "player": "Yirenkyi",
-          "full": "Caleb Yirenkyi",
+          "player": "Onyeka",
+          "full": "Frank Onyeka",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "suspension",
-          "reason": "Suspended until 2 Jan",
-          "since": "2026-12-27",
-          "returns": "Suspended until 2 Jan",
+          "reason": "Suspended until 6 Jan",
+          "since": "2026-12-30",
+          "returns": "Suspended until 6 Jan",
           "chance": 0,
-          "importance": 5,
+          "importance": 4,
           "key": [],
           "source": "FPL",
           "sources": [
@@ -3421,9 +3395,9 @@
             }
           ],
           "ret": {
-            "FPL": "Suspended until 2 Jan"
+            "FPL": "Suspended until 6 Jan"
           },
-          "firstSeen": null
+          "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
           "player": "Taiwo Awoniyi",
@@ -3557,14 +3531,14 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Brentford",
-        "pos": 7,
-        "played": 17,
-        "w": 6,
+        "pos": 6,
+        "played": 18,
+        "w": 7,
         "d": 8,
         "l": 3,
-        "gf": 29,
-        "ga": 17,
-        "pts": 26,
+        "gf": 32,
+        "ga": 18,
+        "pts": 29,
         "venue": {
           "kind": "home",
           "pos": 7,
@@ -3578,14 +3552,14 @@
         },
         "season": {
           "all": {
-            "pos": 7,
-            "played": 17,
-            "w": 6,
+            "pos": 6,
+            "played": 18,
+            "w": 7,
             "d": 8,
             "l": 3,
-            "gf": 29,
-            "ga": 17,
-            "pts": 26
+            "gf": 32,
+            "ga": 18,
+            "pts": 29
           },
           "home": {
             "pos": 7,
@@ -3598,14 +3572,14 @@
             "pts": 15
           },
           "away": {
-            "pos": 8,
-            "played": 8,
-            "w": 2,
+            "pos": 7,
+            "played": 9,
+            "w": 3,
             "d": 5,
             "l": 1,
-            "gf": 12,
-            "ga": 8,
-            "pts": 11
+            "gf": 15,
+            "ga": 9,
+            "pts": 14
           }
         },
         "upsets": [
@@ -3674,9 +3648,25 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/brentford-chelsea/ObA4gvV1/"
           }
         ],
-        "formPts": 6,
+        "formPts": 8,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "V",
+            "opp": "Coventry",
+            "gf": 3,
+            "ga": 1,
+            "res": "V",
+            "oppPos": 16,
+            "oppVenue": "K",
+            "oppVenuePos": 13,
+            "ownPos": 7,
+            "oppVenueGf": 13,
+            "oppVenueGa": 20,
+            "cls": "expected_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/coventry-brentford/Ue3kzo5K/"
+          },
           {
             "date": "2026-12-26",
             "venue": "V",
@@ -3820,33 +3810,17 @@
             "oppVenueGa": 7,
             "cls": "expected_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/brentford-nottingham/S0CzBLIP/"
-          },
-          {
-            "date": "2026-10-25",
-            "venue": "V",
-            "opp": "Hull",
-            "gf": 1,
-            "ga": 1,
-            "res": "T",
-            "oppPos": 11,
-            "oppVenue": "K",
-            "oppVenuePos": 9,
-            "ownPos": 7,
-            "oppVenueGf": 4,
-            "oppVenueGa": 2,
-            "cls": "draw_weaker",
-            "url": "https://www.betexplorer.com/football/england/premier-league/hull-city-brentford/tln3hho1/"
           }
         ],
-        "expected": 4,
+        "expected": 5,
         "surprises": 2,
-        "drawsWeaker": 2,
+        "drawsWeaker": 1,
         "drawsStronger": 2,
-        "predictability": -1.1,
-        "volatility": 5.2,
+        "predictability": 0.3,
+        "volatility": 4.8,
         "seasonChar": {
-          "rated": 13,
-          "expected": 4,
+          "rated": 14,
+          "expected": 5,
           "surprises": 4,
           "drawsWeaker": 3,
           "drawsStronger": 2
@@ -3855,12 +3829,12 @@
       "away": {
         "name": "Crystal Palace",
         "pos": 19,
-        "played": 17,
+        "played": 18,
         "w": 3,
         "d": 4,
-        "l": 10,
+        "l": 11,
         "gf": 23,
-        "ga": 39,
+        "ga": 41,
         "pts": 13,
         "venue": {
           "kind": "away",
@@ -3876,22 +3850,22 @@
         "season": {
           "all": {
             "pos": 19,
-            "played": 17,
+            "played": 18,
             "w": 3,
             "d": 4,
-            "l": 10,
+            "l": 11,
             "gf": 23,
-            "ga": 39,
+            "ga": 41,
             "pts": 13
           },
           "home": {
             "pos": 19,
-            "played": 8,
+            "played": 9,
             "w": 2,
             "d": 1,
-            "l": 5,
+            "l": 6,
             "gf": 12,
-            "ga": 18,
+            "ga": 20,
             "pts": 7
           },
           "away": {
@@ -3942,6 +3916,22 @@
         "formPts": 6,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "K",
+            "opp": "Bournemouth",
+            "gf": 0,
+            "ga": 2,
+            "res": "H",
+            "oppPos": 12,
+            "oppVenue": "V",
+            "oppVenuePos": 11,
+            "ownPos": 19,
+            "oppVenueGf": 12,
+            "oppVenueGa": 16,
+            "cls": "expected_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/crystal-palace-bournemouth/QRlLUOSs/"
+          },
           {
             "date": "2026-12-27",
             "venue": "K",
@@ -4085,33 +4075,17 @@
             "oppVenueGa": 6,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/tottenham-crystal-palace/6BggGGf5/"
-          },
-          {
-            "date": "2026-10-25",
-            "venue": "K",
-            "opp": "Newcastle",
-            "gf": 0,
-            "ga": 2,
-            "res": "H",
-            "oppPos": 14,
-            "oppVenue": "V",
-            "oppVenuePos": 17,
-            "ownPos": 16,
-            "oppVenueGf": 4,
-            "oppVenueGa": 8,
-            "cls": "expected_loss",
-            "url": "https://www.betexplorer.com/football/england/premier-league/crystal-palace-newcastle-utd/fXmefEGl/"
           }
         ],
         "expected": 6,
         "surprises": 1,
         "drawsWeaker": 0,
         "drawsStronger": 3,
-        "predictability": 4.5,
+        "predictability": 4.7,
         "volatility": 1.2,
         "seasonChar": {
-          "rated": 13,
-          "expected": 7,
+          "rated": 14,
+          "expected": 8,
           "surprises": 2,
           "drawsWeaker": 0,
           "drawsStronger": 4
@@ -4208,16 +4182,16 @@
           "firstSeen": null
         },
         {
-          "player": "Nathan Collins",
-          "full": "Nathan Collins",
-          "position": "keskipuolustaja",
-          "pos": "KP",
+          "player": "Callum Wilson",
+          "full": "Callum Wilson",
+          "position": "hyökkääjä",
+          "pos": "K",
           "kind": "injury",
-          "reason": "Knee injury - Unknown return date",
-          "since": "2026-11-16",
+          "reason": "Hamstring injury - Unknown return date",
+          "since": "2026-11-28",
           "returns": "Unknown return date",
           "chance": 0,
-          "importance": 2,
+          "importance": 1,
           "key": [],
           "source": "FPL",
           "sources": [
@@ -4238,13 +4212,13 @@
           "firstSeen": null
         },
         {
-          "player": "Callum Wilson",
-          "full": "Callum Wilson",
-          "position": "hyökkääjä",
-          "pos": "K",
+          "player": "Nathan Collins",
+          "full": "Nathan Collins",
+          "position": "keskipuolustaja",
+          "pos": "KP",
           "kind": "injury",
-          "reason": "Hamstring injury - Unknown return date",
-          "since": "2026-11-28",
+          "reason": "Knee injury - Unknown return date",
+          "since": "2026-11-16",
           "returns": "Unknown return date",
           "chance": 0,
           "importance": 1,
@@ -4299,6 +4273,30 @@
         }
       ],
       "awayAbsences": [
+        {
+          "player": "Kamada",
+          "full": "Daichi Kamada",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "suspension",
+          "reason": "Suspended until 6 Jan",
+          "since": "2026-12-30",
+          "returns": "Suspended until 6 Jan",
+          "chance": 0,
+          "importance": 10,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {
+            "FPL": "Suspended until 6 Jan"
+          },
+          "firstSeen": "2026-12-31T12:12:47.198Z"
+        },
         {
           "player": "Quinten Timber",
           "full": "Quinten Timber",
@@ -4534,17 +4532,17 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Sunderland",
-        "pos": 15,
-        "played": 17,
+        "pos": 16,
+        "played": 18,
         "w": 4,
         "d": 5,
-        "l": 8,
+        "l": 9,
         "gf": 16,
-        "ga": 25,
+        "ga": 27,
         "pts": 17,
         "venue": {
           "kind": "home",
-          "pos": 18,
+          "pos": 17,
           "played": 8,
           "w": 2,
           "d": 3,
@@ -4555,17 +4553,17 @@
         },
         "season": {
           "all": {
-            "pos": 15,
-            "played": 17,
+            "pos": 16,
+            "played": 18,
             "w": 4,
             "d": 5,
-            "l": 8,
+            "l": 9,
             "gf": 16,
-            "ga": 25,
+            "ga": 27,
             "pts": 17
           },
           "home": {
-            "pos": 18,
+            "pos": 17,
             "played": 8,
             "w": 2,
             "d": 3,
@@ -4575,17 +4573,33 @@
             "pts": 9
           },
           "away": {
-            "pos": 14,
-            "played": 9,
+            "pos": 15,
+            "played": 10,
             "w": 2,
             "d": 2,
-            "l": 5,
+            "l": 6,
             "gf": 10,
-            "ga": 15,
+            "ga": 17,
             "pts": 8
           }
         },
         "upsets": [
+          {
+            "date": "2026-12-30",
+            "venue": "V",
+            "opp": "Manchester Utd",
+            "gf": 0,
+            "ga": 2,
+            "res": "H",
+            "oppPos": 17,
+            "oppVenue": "K",
+            "oppVenuePos": 15,
+            "ownPos": 15,
+            "oppVenueGf": 15,
+            "oppVenueGa": 16,
+            "cls": "upset_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/manchester-united-sunderland/zgn0s2Cm/"
+          },
           {
             "date": "2026-12-26",
             "venue": "V",
@@ -4654,6 +4668,22 @@
         "formPts": 8,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "V",
+            "opp": "Manchester Utd",
+            "gf": 0,
+            "ga": 2,
+            "res": "H",
+            "oppPos": 17,
+            "oppVenue": "K",
+            "oppVenuePos": 15,
+            "ownPos": 15,
+            "oppVenueGf": 15,
+            "oppVenueGa": 16,
+            "cls": "upset_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/manchester-united-sunderland/zgn0s2Cm/"
+          },
           {
             "date": "2026-12-26",
             "venue": "V",
@@ -4797,41 +4827,25 @@
             "oppVenueGa": 8,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/coventry-sunderland/dbBD3wBa/"
-          },
-          {
-            "date": "2026-10-25",
-            "venue": "K",
-            "opp": "Leeds",
-            "gf": 0,
-            "ga": 0,
-            "res": "T",
-            "oppPos": 8,
-            "oppVenue": "V",
-            "oppVenuePos": 9,
-            "ownPos": 20,
-            "oppVenueGf": 3,
-            "oppVenueGa": 3,
-            "cls": "draw_stronger",
-            "url": "https://www.betexplorer.com/football/england/premier-league/sunderland-leeds/ImWz7i0f/"
           }
         ],
         "expected": 3,
-        "surprises": 3,
+        "surprises": 4,
         "drawsWeaker": 1,
-        "drawsStronger": 3,
-        "predictability": -0.5,
-        "volatility": 4.4,
+        "drawsStronger": 2,
+        "predictability": -1.4,
+        "volatility": 6.1,
         "seasonChar": {
-          "rated": 13,
+          "rated": 14,
           "expected": 5,
-          "surprises": 4,
+          "surprises": 5,
           "drawsWeaker": 1,
           "drawsStronger": 3
         }
       },
       "away": {
         "name": "Hull",
-        "pos": 10,
+        "pos": 11,
         "played": 18,
         "w": 6,
         "d": 7,
@@ -4841,7 +4855,7 @@
         "pts": 25,
         "venue": {
           "kind": "away",
-          "pos": 9,
+          "pos": 11,
           "played": 8,
           "w": 3,
           "d": 1,
@@ -4852,7 +4866,7 @@
         },
         "season": {
           "all": {
-            "pos": 10,
+            "pos": 11,
             "played": 18,
             "w": 6,
             "d": 7,
@@ -4872,7 +4886,7 @@
             "pts": 15
           },
           "away": {
-            "pos": 9,
+            "pos": 11,
             "played": 8,
             "w": 3,
             "d": 1,
@@ -5128,58 +5142,6 @@
       },
       "homeAbsences": [
         {
-          "player": "Enzo Le Fée",
-          "full": "Enzo Le Fée",
-          "position": "hyökkäävä keskikenttä",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": 7,
-          "key": [
-            "joukkueen maalikuninkaita",
-            "joukkueen syöttökuninkaita",
-            "joukkueen parhaita arvosanalla"
-          ],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "firstSeen": null
-        },
-        {
-          "player": "N.Angulo",
-          "full": "Nilson Angulo",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "suspension",
-          "reason": "Suspended until 2 Jan",
-          "since": "2026-12-26",
-          "returns": "Suspended until 2 Jan",
-          "chance": 0,
-          "importance": 6,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {
-            "FPL": "Suspended until 2 Jan"
-          },
-          "firstSeen": null
-        },
-        {
           "player": "Granit Xhaka",
           "full": "Granit Xhaka",
           "position": "keskikenttäpelaaja",
@@ -5207,35 +5169,6 @@
           "ret": {
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
-          },
-          "injury": null,
-          "firstSeen": null
-        },
-        {
-          "player": "Thomas Meunier",
-          "full": "Thomas Meunier",
-          "position": "oikea puolustaja",
-          "pos": "OP",
-          "kind": "doubtful",
-          "reason": "Muscular injury - 25% chance of playing",
-          "since": "2026-12-26",
-          "returns": "Early January 2027",
-          "chance": 25,
-          "importance": 5,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
-            }
-          ],
-          "ret": {
-            "FotMob": "Early January 2027"
           },
           "injury": null,
           "firstSeen": null
@@ -5274,6 +5207,35 @@
             "FPL": "Unknown return date"
           },
           "injury": "Muscle injury",
+          "firstSeen": null
+        },
+        {
+          "player": "Thomas Meunier",
+          "full": "Thomas Meunier",
+          "position": "oikea puolustaja",
+          "pos": "OP",
+          "kind": "doubtful",
+          "reason": "Muscular injury - 25% chance of playing",
+          "since": "2026-12-26",
+          "returns": "Early January 2027",
+          "chance": 25,
+          "importance": 4,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8472/overview/sunderland"
+            }
+          ],
+          "ret": {
+            "FotMob": "Early January 2027"
+          },
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -5336,28 +5298,6 @@
           "firstSeen": null
         },
         {
-          "player": "Diarra",
-          "full": "Habib Diarra",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
-          "since": "2026-12-30",
-          "returns": null,
-          "chance": 75,
-          "importance": 2,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {},
-          "firstSeen": null
-        },
-        {
           "player": "Alan Browne",
           "full": "Alan Browne",
           "position": "keskikenttäpelaaja",
@@ -5386,6 +5326,50 @@
           },
           "injury": null,
           "firstSeen": null
+        },
+        {
+          "player": "Diarra",
+          "full": "Habib Diarra",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 50% chance of playing",
+          "since": "2026-12-30",
+          "returns": null,
+          "chance": 50,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": null
+        },
+        {
+          "player": "Methalie",
+          "full": "Dayann Méthalie",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 50% chance of playing",
+          "since": "2026-12-30",
+          "returns": null,
+          "chance": 50,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
           "player": "Omar Alderete",
@@ -5452,6 +5436,36 @@
       ],
       "awayAbsences": [
         {
+          "player": "Nobel Mendy",
+          "full": "Nobel Mendy",
+          "position": "keskipuolustaja",
+          "pos": "KP",
+          "kind": "injury",
+          "reason": "Hamstring injury - Expected back 31 Jan",
+          "since": "2026-12-26",
+          "returns": "Expected back 31 Jan",
+          "chance": 0,
+          "importance": 7,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful",
+            "FPL": "Expected back 31 Jan"
+          },
+          "injury": null,
+          "firstSeen": null
+        },
+        {
           "player": "Oli McBurnie",
           "full": "Oli McBurnie",
           "position": "hyökkääjä",
@@ -5461,7 +5475,7 @@
           "since": "2026-12-14",
           "returns": "Unknown return date",
           "chance": 0,
-          "importance": 8,
+          "importance": 7,
           "key": [
             "joukkueen maalikuninkaita",
             "joukkueen syöttökuninkaita",
@@ -5495,7 +5509,7 @@
           "since": "2026-12-23",
           "returns": "Expected back 2 Jan",
           "chance": 0,
-          "importance": 7,
+          "importance": 6,
           "key": [],
           "source": "FPL",
           "sources": [
@@ -5516,35 +5530,6 @@
           "firstSeen": null
         },
         {
-          "player": "Nobel Mendy",
-          "full": "Nobel Mendy",
-          "position": "keskipuolustaja",
-          "pos": "KP",
-          "kind": "doubtful",
-          "reason": "Thigh injury - 75% chance of playing",
-          "since": "2026-12-26",
-          "returns": "Doubtful",
-          "chance": 75,
-          "importance": 7,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8667/overview/hull-city"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "injury": null,
-          "firstSeen": null
-        },
-        {
           "player": "Elliot Stroud",
           "full": "Elliot Stroud",
           "position": "vasen laitakeskikenttä",
@@ -5554,7 +5539,7 @@
           "since": "2026-12-03",
           "returns": "Unknown return date",
           "chance": 0,
-          "importance": 5,
+          "importance": 4,
           "key": [],
           "source": "FPL",
           "sources": [
@@ -5734,17 +5719,17 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Nottingham",
-        "pos": 14,
-        "played": 17,
+        "pos": 13,
+        "played": 18,
         "w": 4,
-        "d": 6,
+        "d": 7,
         "l": 7,
-        "gf": 17,
-        "ga": 23,
-        "pts": 18,
+        "gf": 19,
+        "ga": 25,
+        "pts": 19,
         "venue": {
           "kind": "home",
-          "pos": 14,
+          "pos": 15,
           "played": 8,
           "w": 3,
           "d": 2,
@@ -5755,17 +5740,17 @@
         },
         "season": {
           "all": {
-            "pos": 14,
-            "played": 17,
+            "pos": 13,
+            "played": 18,
             "w": 4,
-            "d": 6,
+            "d": 7,
             "l": 7,
-            "gf": 17,
-            "ga": 23,
-            "pts": 18
+            "gf": 19,
+            "ga": 25,
+            "pts": 19
           },
           "home": {
-            "pos": 14,
+            "pos": 15,
             "played": 8,
             "w": 3,
             "d": 2,
@@ -5775,14 +5760,14 @@
             "pts": 11
           },
           "away": {
-            "pos": 15,
-            "played": 9,
+            "pos": 14,
+            "played": 10,
             "w": 1,
-            "d": 4,
+            "d": 5,
             "l": 4,
-            "gf": 9,
-            "ga": 16,
-            "pts": 7
+            "gf": 11,
+            "ga": 18,
+            "pts": 8
           }
         },
         "upsets": [
@@ -5886,6 +5871,22 @@
         "formPts": 6,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "V",
+            "opp": "Newcastle",
+            "gf": 2,
+            "ga": 2,
+            "res": "T",
+            "oppPos": 9,
+            "oppVenue": "K",
+            "oppVenuePos": 16,
+            "ownPos": 14,
+            "oppVenueGf": 11,
+            "oppVenueGa": 13,
+            "cls": "draw_stronger",
+            "url": "https://www.betexplorer.com/football/england/premier-league/newcastle-utd-nottingham/86p8uts0/"
+          },
           {
             "date": "2026-12-27",
             "venue": "V",
@@ -6029,47 +6030,31 @@
             "oppVenueGa": 3,
             "cls": "expected_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/brentford-nottingham/S0CzBLIP/"
-          },
-          {
-            "date": "2026-10-23",
-            "venue": "V",
-            "opp": "Ipswich",
-            "gf": 1,
-            "ga": 1,
-            "res": "T",
-            "oppPos": 10,
-            "oppVenue": "K",
-            "oppVenuePos": 8,
-            "ownPos": 19,
-            "oppVenueGf": 4,
-            "oppVenueGa": 4,
-            "cls": "draw_stronger",
-            "url": "https://www.betexplorer.com/football/england/premier-league/ipswich-nottingham/lEkBjWFD/"
           }
         ],
         "expected": 2,
         "surprises": 4,
         "drawsWeaker": 1,
         "drawsStronger": 3,
-        "predictability": -3,
-        "volatility": 7.3,
+        "predictability": -2.9,
+        "volatility": 7,
         "seasonChar": {
-          "rated": 13,
+          "rated": 14,
           "expected": 3,
           "surprises": 6,
           "drawsWeaker": 1,
-          "drawsStronger": 3
+          "drawsStronger": 4
         }
       },
       "away": {
         "name": "Fulham",
         "pos": 18,
-        "played": 17,
+        "played": 18,
         "w": 2,
         "d": 7,
-        "l": 8,
-        "gf": 15,
-        "ga": 27,
+        "l": 9,
+        "gf": 16,
+        "ga": 29,
         "pts": 13,
         "venue": {
           "kind": "away",
@@ -6085,22 +6070,22 @@
         "season": {
           "all": {
             "pos": 18,
-            "played": 17,
+            "played": 18,
             "w": 2,
             "d": 7,
-            "l": 8,
-            "gf": 15,
-            "ga": 27,
+            "l": 9,
+            "gf": 16,
+            "ga": 29,
             "pts": 13
           },
           "home": {
             "pos": 20,
-            "played": 8,
+            "played": 9,
             "w": 1,
             "d": 2,
-            "l": 5,
-            "gf": 8,
-            "ga": 16,
+            "l": 6,
+            "gf": 9,
+            "ga": 18,
             "pts": 5
           },
           "away": {
@@ -6148,9 +6133,25 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/fulham-hull-city/A3lBopYG/"
           }
         ],
-        "formPts": 2,
+        "formPts": 1,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "K",
+            "opp": "Arsenal",
+            "gf": 1,
+            "ga": 2,
+            "res": "H",
+            "oppPos": 1,
+            "oppVenue": "V",
+            "oppVenuePos": 2,
+            "ownPos": 18,
+            "oppVenueGf": 10,
+            "oppVenueGa": 8,
+            "cls": "expected_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/fulham-arsenal/K8jyRtS6/"
+          },
           {
             "date": "2026-12-26",
             "venue": "K",
@@ -6294,63 +6295,23 @@
             "oppVenueGa": 6,
             "cls": "draw_stronger",
             "url": "https://www.betexplorer.com/football/england/premier-league/aston-villa-fulham/bRXj39aJ/"
-          },
-          {
-            "date": "2026-10-24",
-            "venue": "V",
-            "opp": "Coventry",
-            "gf": 1,
-            "ga": 0,
-            "res": "V",
-            "oppPos": 18,
-            "oppVenue": "K",
-            "oppVenuePos": 16,
-            "ownPos": 19,
-            "oppVenueGf": 4,
-            "oppVenueGa": 7,
-            "cls": "upset_win",
-            "url": "https://www.betexplorer.com/football/england/premier-league/coventry-fulham/OpRNCMWF/"
           }
         ],
-        "expected": 4,
-        "surprises": 1,
+        "expected": 5,
+        "surprises": 0,
         "drawsWeaker": 0,
         "drawsStronger": 5,
-        "predictability": 2.7,
-        "volatility": 1.4,
+        "predictability": 4,
+        "volatility": 0.9,
         "seasonChar": {
-          "rated": 13,
-          "expected": 5,
+          "rated": 14,
+          "expected": 6,
           "surprises": 2,
           "drawsWeaker": 0,
           "drawsStronger": 6
         }
       },
       "homeAbsences": [
-        {
-          "player": "Jair Cunha",
-          "full": "Jair Cunha",
-          "position": "keskipuolustaja",
-          "pos": "KP",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": 9,
-          "key": [],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "firstSeen": null
-        },
         {
           "player": "Daniel Muñoz",
           "full": "Daniel Muñoz Mejía",
@@ -6361,7 +6322,7 @@
           "since": "2026-12-28",
           "returns": "Doubtful",
           "chance": 75,
-          "importance": 8,
+          "importance": 7,
           "key": [
             "joukkueen syöttökuninkaita"
           ],
@@ -6380,32 +6341,6 @@
             "FotMob": "Doubtful"
           },
           "injury": null,
-          "firstSeen": null
-        },
-        {
-          "player": "Xaver Schlager",
-          "full": "Xaver Schlager",
-          "position": "puolustava keskikenttä",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": 8,
-          "key": [
-            "joukkueen syöttökuninkaita"
-          ],
-          "source": "FotMob",
-          "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
           "firstSeen": null
         },
         {
@@ -6434,33 +6369,72 @@
           "firstSeen": null
         },
         {
+          "player": "Ndoye",
+          "full": "Dan Ndoye",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "doubtful",
+          "reason": "Thigh injury - 25% chance of playing",
+          "since": "2026-12-30",
+          "returns": null,
+          "chance": 25,
+          "importance": 6,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-31T12:12:47.198Z"
+        },
+        {
+          "player": "Diomande",
+          "full": "Ousmane Diomande",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "doubtful",
+          "reason": "Illness - 75% chance of playing",
+          "since": "2026-12-30",
+          "returns": null,
+          "chance": 75,
+          "importance": 5,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-31T12:12:47.198Z"
+        },
+        {
           "player": "Chris Wood",
           "full": "Chris Wood",
-          "position": "hyökkääjä",
-          "pos": "K",
+          "position": "keskushyökkääjä",
+          "pos": "KH",
           "kind": "injury",
-          "reason": "Unavailable – expected return: Early January 2027",
+          "reason": "Thigh problems",
           "since": null,
-          "returns": "Early January 2027",
+          "returns": "2027-01-16",
           "chance": null,
           "importance": 1,
           "key": [],
-          "source": "FotMob",
+          "source": "Transfermarkt",
           "sources": [
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
-            },
             {
               "name": "Transfermarkt",
               "url": "https://www.transfermarkt.com/chris-wood/profil/spieler/108725"
             }
           ],
-          "ret": {
-            "Transfermarkt": "2027-01-16",
-            "FotMob": "Early January 2027"
-          },
           "injury": "Thigh problems",
+          "ret": {
+            "Transfermarkt": "2027-01-16"
+          },
           "firstSeen": null
         },
         {
@@ -6582,7 +6556,7 @@
           "since": "2026-12-06",
           "returns": "Unknown return date",
           "chance": 0,
-          "importance": 3,
+          "importance": 2,
           "key": [],
           "source": "FPL",
           "sources": [
@@ -6650,17 +6624,17 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Bournemouth",
-        "pos": 12,
-        "played": 17,
-        "w": 6,
+        "pos": 10,
+        "played": 18,
+        "w": 7,
         "d": 5,
         "l": 6,
-        "gf": 22,
+        "gf": 24,
         "ga": 23,
-        "pts": 23,
+        "pts": 26,
         "venue": {
           "kind": "home",
-          "pos": 10,
+          "pos": 11,
           "played": 9,
           "w": 3,
           "d": 4,
@@ -6671,17 +6645,17 @@
         },
         "season": {
           "all": {
-            "pos": 12,
-            "played": 17,
-            "w": 6,
+            "pos": 10,
+            "played": 18,
+            "w": 7,
             "d": 5,
             "l": 6,
-            "gf": 22,
+            "gf": 24,
             "ga": 23,
-            "pts": 23
+            "pts": 26
           },
           "home": {
-            "pos": 10,
+            "pos": 11,
             "played": 9,
             "w": 3,
             "d": 4,
@@ -6691,14 +6665,14 @@
             "pts": 13
           },
           "away": {
-            "pos": 11,
-            "played": 8,
-            "w": 3,
+            "pos": 9,
+            "played": 9,
+            "w": 4,
             "d": 1,
             "l": 4,
-            "gf": 12,
+            "gf": 14,
             "ga": 16,
-            "pts": 10
+            "pts": 13
           }
         },
         "upsets": [
@@ -6783,9 +6757,25 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/bournemouth-sunderland/Y34wXpJN/"
           }
         ],
-        "formPts": 2,
+        "formPts": 4,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "V",
+            "opp": "Crystal Palace",
+            "gf": 2,
+            "ga": 0,
+            "res": "V",
+            "oppPos": 19,
+            "oppVenue": "K",
+            "oppVenuePos": 19,
+            "ownPos": 12,
+            "oppVenueGf": 12,
+            "oppVenueGa": 18,
+            "cls": "expected_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/crystal-palace-bournemouth/QRlLUOSs/"
+          },
           {
             "date": "2026-12-26",
             "venue": "V",
@@ -6929,33 +6919,17 @@
             "oppVenueGa": 3,
             "cls": "upset_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/bournemouth-leeds/j1Ur5VU6/"
-          },
-          {
-            "date": "2026-10-25",
-            "venue": "V",
-            "opp": "Manchester Utd",
-            "gf": 3,
-            "ga": 0,
-            "res": "V",
-            "oppPos": 15,
-            "oppVenue": "K",
-            "oppVenuePos": 12,
-            "ownPos": 17,
-            "oppVenueGf": 6,
-            "oppVenueGa": 4,
-            "cls": "upset_win",
-            "url": "https://www.betexplorer.com/football/england/premier-league/manchester-united-bournemouth/CjTS8DVs/"
           }
         ],
-        "expected": 4,
-        "surprises": 4,
+        "expected": 5,
+        "surprises": 3,
         "drawsWeaker": 1,
         "drawsStronger": 1,
-        "predictability": -0.5,
-        "volatility": 6.3,
+        "predictability": 0.9,
+        "volatility": 5.6,
         "seasonChar": {
-          "rated": 13,
-          "expected": 6,
+          "rated": 14,
+          "expected": 7,
           "surprises": 5,
           "drawsWeaker": 1,
           "drawsStronger": 1
@@ -6963,17 +6937,17 @@
       },
       "away": {
         "name": "Aston Villa",
-        "pos": 6,
-        "played": 17,
+        "pos": 8,
+        "played": 18,
         "w": 7,
         "d": 7,
-        "l": 3,
-        "gf": 31,
-        "ga": 23,
+        "l": 4,
+        "gf": 33,
+        "ga": 28,
         "pts": 28,
         "venue": {
           "kind": "away",
-          "pos": 4,
+          "pos": 5,
           "played": 8,
           "w": 4,
           "d": 3,
@@ -6984,27 +6958,27 @@
         },
         "season": {
           "all": {
-            "pos": 6,
-            "played": 17,
+            "pos": 8,
+            "played": 18,
             "w": 7,
             "d": 7,
-            "l": 3,
-            "gf": 31,
-            "ga": 23,
+            "l": 4,
+            "gf": 33,
+            "ga": 28,
             "pts": 28
           },
           "home": {
-            "pos": 11,
-            "played": 9,
+            "pos": 13,
+            "played": 10,
             "w": 3,
             "d": 4,
-            "l": 2,
-            "gf": 13,
-            "ga": 11,
+            "l": 3,
+            "gf": 15,
+            "ga": 16,
             "pts": 13
           },
           "away": {
-            "pos": 4,
+            "pos": 5,
             "played": 8,
             "w": 4,
             "d": 3,
@@ -7112,9 +7086,25 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/tottenham-aston-villa/4Sl9Mxal/"
           }
         ],
-        "formPts": 13,
+        "formPts": 10,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "K",
+            "opp": "Liverpool",
+            "gf": 2,
+            "ga": 5,
+            "res": "H",
+            "oppPos": 5,
+            "oppVenue": "V",
+            "oppVenuePos": 6,
+            "ownPos": 6,
+            "oppVenueGf": 12,
+            "oppVenueGa": 9,
+            "cls": "expected_loss",
+            "url": "https://www.betexplorer.com/football/england/premier-league/aston-villa-liverpool/2kB3CsDD/"
+          },
           {
             "date": "2026-12-26",
             "venue": "K",
@@ -7258,33 +7248,17 @@
             "oppVenueGa": 3,
             "cls": "draw_weaker",
             "url": "https://www.betexplorer.com/football/england/premier-league/aston-villa-fulham/bRXj39aJ/"
-          },
-          {
-            "date": "2026-10-24",
-            "venue": "K",
-            "opp": "Manchester City",
-            "gf": 2,
-            "ga": 1,
-            "res": "V",
-            "oppPos": 1,
-            "oppVenue": "V",
-            "oppVenuePos": 2,
-            "ownPos": 12,
-            "oppVenueGf": 8,
-            "oppVenueGa": 1,
-            "cls": "upset_win",
-            "url": "https://www.betexplorer.com/football/england/premier-league/aston-villa-manchester-city/lEVTjuAd/"
           }
         ],
-        "expected": 1,
-        "surprises": 4,
+        "expected": 2,
+        "surprises": 3,
         "drawsWeaker": 5,
         "drawsStronger": 0,
-        "predictability": -7.9,
-        "volatility": 7.1,
+        "predictability": -6.2,
+        "volatility": 6.1,
         "seasonChar": {
-          "rated": 13,
-          "expected": 1,
+          "rated": 14,
+          "expected": 2,
           "surprises": 6,
           "drawsWeaker": 5,
           "drawsStronger": 1
@@ -7292,15 +7266,15 @@
       },
       "homeAbsences": [
         {
-          "player": "Truffert",
-          "full": "Adrien Truffert",
+          "player": "Hill",
+          "full": "James Hill",
           "position": "puolustaja",
           "pos": "P",
-          "kind": "suspension",
-          "reason": "Suspended until 2 Jan",
-          "since": "2026-12-26",
-          "returns": "Suspended until 2 Jan",
-          "chance": 0,
+          "kind": "doubtful",
+          "reason": "Head injury - 75% chance of playing",
+          "since": "2026-12-30",
+          "returns": null,
+          "chance": 75,
           "importance": 10,
           "key": [],
           "source": "FPL",
@@ -7310,10 +7284,32 @@
               "url": "https://fantasy.premierleague.com/statistics"
             }
           ],
+          "ret": {},
+          "firstSeen": "2026-12-31T12:12:47.198Z"
+        },
+        {
+          "player": "Christie",
+          "full": "Ryan Christie",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "suspension",
+          "reason": "Suspended until 5 Jan",
+          "since": "2026-12-30",
+          "returns": "Suspended until 5 Jan",
+          "chance": 0,
+          "importance": 4,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
           "ret": {
-            "FPL": "Suspended until 2 Jan"
+            "FPL": "Suspended until 5 Jan"
           },
-          "firstSeen": null
+          "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
           "player": "Juanlu Sánchez",
@@ -7416,39 +7412,15 @@
           "firstSeen": null
         },
         {
-          "player": "Gomes",
-          "full": "Joao Gomes",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
+          "player": "Mings",
+          "full": "Tyrone Mings",
+          "position": "puolustaja",
+          "pos": "P",
           "kind": "suspension",
-          "reason": "Suspended until 2 Jan",
-          "since": "2026-12-21",
-          "returns": "Suspended until 2 Jan",
+          "reason": "Suspended until 16 Jan",
+          "since": "2026-12-30",
+          "returns": "Suspended until 16 Jan",
           "chance": 0,
-          "importance": 5,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {
-            "FPL": "Suspended until 2 Jan"
-          },
-          "firstSeen": null
-        },
-        {
-          "player": "Alysson",
-          "full": "Alysson Edward Franco da Rocha dos Santos",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
-          "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
-          "since": "2026-12-26",
-          "returns": null,
-          "chance": 75,
           "importance": 4,
           "key": [],
           "source": "FPL",
@@ -7458,8 +7430,10 @@
               "url": "https://fantasy.premierleague.com/statistics"
             }
           ],
-          "ret": {},
-          "firstSeen": null
+          "ret": {
+            "FPL": "Suspended until 16 Jan"
+          },
+          "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
           "player": "Leon Goretzka",
@@ -7534,14 +7508,14 @@
       "leagueLabel": "Valioliiga",
       "home": {
         "name": "Chelsea",
-        "pos": 8,
-        "played": 17,
-        "w": 8,
+        "pos": 7,
+        "played": 18,
+        "w": 9,
         "d": 2,
         "l": 7,
-        "gf": 33,
+        "gf": 37,
         "ga": 30,
-        "pts": 26,
+        "pts": 29,
         "venue": {
           "kind": "home",
           "pos": 5,
@@ -7555,14 +7529,14 @@
         },
         "season": {
           "all": {
-            "pos": 8,
-            "played": 17,
-            "w": 8,
+            "pos": 7,
+            "played": 18,
+            "w": 9,
             "d": 2,
             "l": 7,
-            "gf": 33,
+            "gf": 37,
             "ga": 30,
-            "pts": 26
+            "pts": 29
           },
           "home": {
             "pos": 5,
@@ -7575,14 +7549,14 @@
             "pts": 16
           },
           "away": {
-            "pos": 10,
-            "played": 8,
-            "w": 3,
+            "pos": 8,
+            "played": 9,
+            "w": 4,
             "d": 1,
             "l": 4,
-            "gf": 14,
+            "gf": 18,
             "ga": 15,
-            "pts": 10
+            "pts": 13
           }
         },
         "upsets": [
@@ -7718,6 +7692,22 @@
         "formPts": 10,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "V",
+            "opp": "Ipswich",
+            "gf": 4,
+            "ga": 0,
+            "res": "V",
+            "oppPos": 20,
+            "oppVenue": "K",
+            "oppVenuePos": 17,
+            "ownPos": 8,
+            "oppVenueGf": 8,
+            "oppVenueGa": 12,
+            "cls": "expected_win",
+            "url": "https://www.betexplorer.com/football/england/premier-league/ipswich-chelsea/KStVnOlQ/"
+          },
           {
             "date": "2026-12-27",
             "venue": "V",
@@ -7861,33 +7851,17 @@
             "oppVenueGa": 6,
             "cls": "expected_win",
             "url": "https://www.betexplorer.com/football/england/premier-league/chelsea-manchester-united/OWc65atm/"
-          },
-          {
-            "date": "2026-10-24",
-            "venue": "K",
-            "opp": "Tottenham",
-            "gf": 0,
-            "ga": 2,
-            "res": "H",
-            "oppPos": 17,
-            "oppVenue": "V",
-            "oppVenuePos": 17,
-            "ownPos": 4,
-            "oppVenueGf": 1,
-            "oppVenueGa": 4,
-            "cls": "upset_loss",
-            "url": "https://www.betexplorer.com/football/england/premier-league/chelsea-tottenham/GKNFEr23/"
           }
         ],
-        "expected": 3,
-        "surprises": 6,
+        "expected": 4,
+        "surprises": 5,
         "drawsWeaker": 0,
         "drawsStronger": 1,
-        "predictability": -3,
-        "volatility": 8.9,
+        "predictability": -1.6,
+        "volatility": 7.8,
         "seasonChar": {
-          "rated": 13,
-          "expected": 4,
+          "rated": 14,
+          "expected": 5,
           "surprises": 8,
           "drawsWeaker": 0,
           "drawsStronger": 1
@@ -7896,16 +7870,16 @@
       "away": {
         "name": "Newcastle",
         "pos": 9,
-        "played": 17,
+        "played": 18,
         "w": 7,
-        "d": 4,
+        "d": 5,
         "l": 6,
-        "gf": 26,
-        "ga": 23,
-        "pts": 25,
+        "gf": 28,
+        "ga": 25,
+        "pts": 26,
         "venue": {
           "kind": "away",
-          "pos": 1,
+          "pos": 3,
           "played": 8,
           "w": 5,
           "d": 1,
@@ -7917,26 +7891,26 @@
         "season": {
           "all": {
             "pos": 9,
-            "played": 17,
+            "played": 18,
             "w": 7,
-            "d": 4,
+            "d": 5,
             "l": 6,
-            "gf": 26,
-            "ga": 23,
-            "pts": 25
+            "gf": 28,
+            "ga": 25,
+            "pts": 26
           },
           "home": {
             "pos": 16,
-            "played": 9,
+            "played": 10,
             "w": 2,
-            "d": 3,
+            "d": 4,
             "l": 4,
-            "gf": 11,
-            "ga": 13,
-            "pts": 9
+            "gf": 13,
+            "ga": 15,
+            "pts": 10
           },
           "away": {
-            "pos": 1,
+            "pos": 3,
             "played": 8,
             "w": 5,
             "d": 1,
@@ -8060,9 +8034,25 @@
             "url": "https://www.betexplorer.com/football/england/premier-league/newcastle-utd-hull-city/nTaVTK6E/"
           }
         ],
-        "formPts": 9,
+        "formPts": 7,
         "formMax": 15,
         "last10": [
+          {
+            "date": "2026-12-30",
+            "venue": "K",
+            "opp": "Nottingham",
+            "gf": 2,
+            "ga": 2,
+            "res": "T",
+            "oppPos": 14,
+            "oppVenue": "V",
+            "oppVenuePos": 15,
+            "ownPos": 9,
+            "oppVenueGf": 9,
+            "oppVenueGa": 16,
+            "cls": "draw_weaker",
+            "url": "https://www.betexplorer.com/football/england/premier-league/newcastle-utd-nottingham/86p8uts0/"
+          },
           {
             "date": "2026-12-26",
             "venue": "K",
@@ -8206,70 +8196,23 @@
             "oppVenueGa": 5,
             "cls": "upset_loss",
             "url": "https://www.betexplorer.com/football/england/premier-league/newcastle-utd-everton/YceoIxQh/"
-          },
-          {
-            "date": "2026-10-25",
-            "venue": "V",
-            "opp": "Crystal Palace",
-            "gf": 2,
-            "ga": 0,
-            "res": "V",
-            "oppPos": 16,
-            "oppVenue": "K",
-            "oppVenuePos": 16,
-            "ownPos": 14,
-            "oppVenueGf": 6,
-            "oppVenueGa": 8,
-            "cls": "expected_win",
-            "url": "https://www.betexplorer.com/football/england/premier-league/crystal-palace-newcastle-utd/fXmefEGl/"
           }
         ],
-        "expected": 4,
+        "expected": 3,
         "surprises": 4,
-        "drawsWeaker": 1,
+        "drawsWeaker": 2,
         "drawsStronger": 1,
-        "predictability": -2,
-        "volatility": 8,
+        "predictability": -3.3,
+        "volatility": 8.2,
         "seasonChar": {
-          "rated": 13,
+          "rated": 14,
           "expected": 4,
           "surprises": 7,
-          "drawsWeaker": 1,
+          "drawsWeaker": 2,
           "drawsStronger": 1
         }
       },
       "homeAbsences": [
-        {
-          "player": "João Pedro",
-          "full": "João Pedro Junqueira de Jesus",
-          "position": "hyökkääjä",
-          "pos": "K",
-          "kind": "doubtful",
-          "reason": "Knee injury - 75% chance of playing",
-          "since": "2026-12-27",
-          "returns": "Doubtful",
-          "chance": 75,
-          "importance": 4,
-          "key": [
-            "joukkueen maalikuninkaita"
-          ],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            },
-            {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/8455/overview/chelsea"
-            }
-          ],
-          "ret": {
-            "FotMob": "Doubtful"
-          },
-          "injury": null,
-          "firstSeen": null
-        },
         {
           "player": "Jorrel Hato",
           "full": "Jorrel Hato",
@@ -8303,6 +8246,28 @@
           },
           "injury": "Back problems",
           "firstSeen": null
+        },
+        {
+          "player": "Welbeck",
+          "full": "Danny Welbeck",
+          "position": "hyökkääjä",
+          "pos": "H",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 75% chance of playing",
+          "since": "2026-12-30",
+          "returns": null,
+          "chance": 75,
+          "importance": 3,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {},
+          "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
           "player": "Emanuel Emegha",
@@ -8361,13 +8326,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8455/overview/chelsea"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/marco-palestra/profil/spieler/895937"
             }
           ],
           "ret": {
             "FotMob": "Early January 2027",
             "FPL": "Unknown return date"
           },
-          "injury": null,
+          "injury": "unknown injury",
           "firstSeen": null
         },
         {
@@ -8442,28 +8411,28 @@
       ],
       "awayAbsences": [
         {
-          "player": "Malick Thiaw",
-          "full": "Malick Thiaw",
-          "position": "keskipuolustaja",
-          "pos": "KP",
-          "kind": "doubtful",
-          "reason": "Unavailable – expected return: Doubtful",
-          "since": null,
-          "returns": "Doubtful",
-          "chance": null,
-          "importance": 9,
+          "player": "Burn",
+          "full": "Dan Burn",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "suspension",
+          "reason": "Suspended until 16 Jan",
+          "since": "2026-12-30",
+          "returns": "Suspended until 16 Jan",
+          "chance": 0,
+          "importance": 6,
           "key": [],
-          "source": "FotMob",
+          "source": "FPL",
           "sources": [
             {
-              "name": "FotMob",
-              "url": "https://www.fotmob.com/teams/10261/overview/newcastle-united"
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FPL": "Suspended until 16 Jan"
           },
-          "firstSeen": null
+          "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
           "player": "Ewen Jaouen",
@@ -8574,7 +8543,7 @@
             "pts": 20
           },
           "away": {
-            "pos": 5,
+            "pos": 6,
             "played": 9,
             "w": 4,
             "d": 3,
@@ -8814,7 +8783,7 @@
       },
       "away": {
         "name": "Tottenham",
-        "pos": 11,
+        "pos": 12,
         "played": 18,
         "w": 6,
         "d": 6,
@@ -8835,7 +8804,7 @@
         },
         "season": {
           "all": {
-            "pos": 11,
+            "pos": 12,
             "played": 18,
             "w": 6,
             "d": 6,
@@ -9168,7 +9137,7 @@
           "since": "2026-12-29",
           "returns": null,
           "chance": 75,
-          "importance": 9,
+          "importance": 8,
           "key": [],
           "source": "FPL",
           "sources": [
@@ -9424,53 +9393,63 @@
       "label": "Valioliiga",
       "predictable": [
         {
+          "name": "Ipswich",
+          "pos": 20,
+          "expected": 6,
+          "surprises": 1,
+          "drawsWeaker": 0,
+          "predictability": 5,
+          "volatility": 1,
+          "games": 10
+        },
+        {
           "name": "Crystal Palace",
           "pos": 19,
           "expected": 6,
           "surprises": 1,
           "drawsWeaker": 0,
-          "predictability": 4.5,
+          "predictability": 4.7,
           "volatility": 1.2,
-          "games": 10
-        },
-        {
-          "name": "Ipswich",
-          "pos": 20,
-          "expected": 5,
-          "surprises": 1,
-          "drawsWeaker": 1,
-          "predictability": 3.8,
-          "volatility": 1.3,
           "games": 10
         },
         {
           "name": "Fulham",
           "pos": 18,
-          "expected": 4,
-          "surprises": 1,
+          "expected": 5,
+          "surprises": 0,
           "drawsWeaker": 0,
-          "predictability": 2.7,
-          "volatility": 1.4,
+          "predictability": 4,
+          "volatility": 0.9,
           "games": 10
         },
         {
           "name": "Coventry",
-          "pos": 16,
-          "expected": 6,
-          "surprises": 3,
+          "pos": 17,
+          "expected": 7,
+          "surprises": 2,
           "drawsWeaker": 0,
-          "predictability": 1.6,
-          "volatility": 5.6,
+          "predictability": 2.9,
+          "volatility": 4.9,
           "games": 10
         },
         {
-          "name": "Tottenham",
-          "pos": 11,
+          "name": "Liverpool",
+          "pos": 4,
+          "expected": 6,
+          "surprises": 1,
+          "drawsWeaker": 3,
+          "predictability": 1.7,
+          "volatility": 3.4,
+          "games": 10
+        },
+        {
+          "name": "Bournemouth",
+          "pos": 10,
           "expected": 5,
-          "surprises": 2,
+          "surprises": 3,
           "drawsWeaker": 1,
-          "predictability": 0.7,
-          "volatility": 4.4,
+          "predictability": 0.9,
+          "volatility": 5.6,
           "games": 10
         },
         {
@@ -9479,23 +9458,33 @@
           "expected": 5,
           "surprises": 0,
           "drawsWeaker": 5,
-          "predictability": 0.4,
-          "volatility": 2.8,
+          "predictability": 0.7,
+          "volatility": 2.7,
           "games": 10
         },
         {
-          "name": "Liverpool",
-          "pos": 5,
+          "name": "Tottenham",
+          "pos": 12,
           "expected": 5,
           "surprises": 2,
-          "drawsWeaker": 3,
-          "predictability": 0.4,
-          "volatility": 5.1,
+          "drawsWeaker": 1,
+          "predictability": 0.7,
+          "volatility": 4.4,
+          "games": 10
+        },
+        {
+          "name": "Brentford",
+          "pos": 6,
+          "expected": 5,
+          "surprises": 2,
+          "drawsWeaker": 1,
+          "predictability": 0.3,
+          "volatility": 4.8,
           "games": 10
         },
         {
           "name": "Hull",
-          "pos": 10,
+          "pos": 11,
           "expected": 5,
           "surprises": 2,
           "drawsWeaker": 2,
@@ -9505,7 +9494,7 @@
         },
         {
           "name": "Leeds",
-          "pos": 4,
+          "pos": 5,
           "expected": 5,
           "surprises": 4,
           "drawsWeaker": 0,
@@ -9515,42 +9504,32 @@
         },
         {
           "name": "Manchester Utd",
-          "pos": 17,
+          "pos": 15,
           "expected": 5,
           "surprises": 4,
           "drawsWeaker": 0,
-          "predictability": 0.2,
-          "volatility": 5.8,
-          "games": 10
-        },
-        {
-          "name": "Bournemouth",
-          "pos": 12,
-          "expected": 4,
-          "surprises": 4,
-          "drawsWeaker": 1,
-          "predictability": -0.5,
-          "volatility": 6.3,
+          "predictability": -0.2,
+          "volatility": 6,
           "games": 10
         },
         {
           "name": "Sunderland",
-          "pos": 15,
+          "pos": 16,
           "expected": 3,
-          "surprises": 3,
+          "surprises": 4,
           "drawsWeaker": 1,
-          "predictability": -0.5,
-          "volatility": 4.4,
+          "predictability": -1.4,
+          "volatility": 6.1,
           "games": 10
         },
         {
-          "name": "Brentford",
+          "name": "Chelsea",
           "pos": 7,
           "expected": 4,
-          "surprises": 2,
-          "drawsWeaker": 2,
-          "predictability": -1.1,
-          "volatility": 5.2,
+          "surprises": 5,
+          "drawsWeaker": 0,
+          "predictability": -1.6,
+          "volatility": 7.8,
           "games": 10
         },
         {
@@ -9574,38 +9553,28 @@
           "games": 10
         },
         {
-          "name": "Newcastle",
-          "pos": 9,
-          "expected": 4,
-          "surprises": 4,
-          "drawsWeaker": 1,
-          "predictability": -2,
-          "volatility": 8,
-          "games": 10
-        },
-        {
-          "name": "Chelsea",
-          "pos": 8,
-          "expected": 3,
-          "surprises": 6,
-          "drawsWeaker": 0,
-          "predictability": -3,
-          "volatility": 8.9,
-          "games": 10
-        },
-        {
           "name": "Nottingham",
-          "pos": 14,
+          "pos": 13,
           "expected": 2,
           "surprises": 4,
           "drawsWeaker": 1,
-          "predictability": -3,
-          "volatility": 7.3,
+          "predictability": -2.9,
+          "volatility": 7,
+          "games": 10
+        },
+        {
+          "name": "Newcastle",
+          "pos": 9,
+          "expected": 3,
+          "surprises": 4,
+          "drawsWeaker": 2,
+          "predictability": -3.3,
+          "volatility": 8.2,
           "games": 10
         },
         {
           "name": "Everton",
-          "pos": 13,
+          "pos": 14,
           "expected": 2,
           "surprises": 5,
           "drawsWeaker": 1,
@@ -9615,54 +9584,44 @@
         },
         {
           "name": "Aston Villa",
-          "pos": 6,
-          "expected": 1,
-          "surprises": 4,
+          "pos": 8,
+          "expected": 2,
+          "surprises": 3,
           "drawsWeaker": 5,
-          "predictability": -7.9,
-          "volatility": 7.1,
+          "predictability": -6.2,
+          "volatility": 6.1,
           "games": 10
         }
       ],
       "volatile": [
         {
-          "name": "Chelsea",
-          "pos": 8,
+          "name": "Newcastle",
+          "pos": 9,
           "expected": 3,
-          "surprises": 6,
-          "drawsWeaker": 0,
-          "predictability": -3,
-          "volatility": 8.9,
+          "surprises": 4,
+          "drawsWeaker": 2,
+          "predictability": -3.3,
+          "volatility": 8.2,
           "games": 10
         },
         {
-          "name": "Newcastle",
-          "pos": 9,
+          "name": "Chelsea",
+          "pos": 7,
           "expected": 4,
-          "surprises": 4,
-          "drawsWeaker": 1,
-          "predictability": -2,
-          "volatility": 8,
+          "surprises": 5,
+          "drawsWeaker": 0,
+          "predictability": -1.6,
+          "volatility": 7.8,
           "games": 10
         },
         {
           "name": "Nottingham",
-          "pos": 14,
+          "pos": 13,
           "expected": 2,
           "surprises": 4,
           "drawsWeaker": 1,
-          "predictability": -3,
-          "volatility": 7.3,
-          "games": 10
-        },
-        {
-          "name": "Aston Villa",
-          "pos": 6,
-          "expected": 1,
-          "surprises": 4,
-          "drawsWeaker": 5,
-          "predictability": -7.9,
-          "volatility": 7.1,
+          "predictability": -2.9,
+          "volatility": 7,
           "games": 10
         },
         {
@@ -9677,7 +9636,7 @@
         },
         {
           "name": "Everton",
-          "pos": 13,
+          "pos": 14,
           "expected": 2,
           "surprises": 5,
           "drawsWeaker": 1,
@@ -9686,38 +9645,48 @@
           "games": 10
         },
         {
-          "name": "Bournemouth",
-          "pos": 12,
-          "expected": 4,
+          "name": "Sunderland",
+          "pos": 16,
+          "expected": 3,
           "surprises": 4,
           "drawsWeaker": 1,
-          "predictability": -0.5,
-          "volatility": 6.3,
+          "predictability": -1.4,
+          "volatility": 6.1,
+          "games": 10
+        },
+        {
+          "name": "Aston Villa",
+          "pos": 8,
+          "expected": 2,
+          "surprises": 3,
+          "drawsWeaker": 5,
+          "predictability": -6.2,
+          "volatility": 6.1,
           "games": 10
         },
         {
           "name": "Manchester Utd",
-          "pos": 17,
+          "pos": 15,
           "expected": 5,
           "surprises": 4,
           "drawsWeaker": 0,
-          "predictability": 0.2,
-          "volatility": 5.8,
+          "predictability": -0.2,
+          "volatility": 6,
           "games": 10
         },
         {
-          "name": "Coventry",
-          "pos": 16,
-          "expected": 6,
+          "name": "Bournemouth",
+          "pos": 10,
+          "expected": 5,
           "surprises": 3,
-          "drawsWeaker": 0,
-          "predictability": 1.6,
+          "drawsWeaker": 1,
+          "predictability": 0.9,
           "volatility": 5.6,
           "games": 10
         },
         {
           "name": "Leeds",
-          "pos": 4,
+          "pos": 5,
           "expected": 5,
           "surprises": 4,
           "drawsWeaker": 0,
@@ -9726,43 +9695,33 @@
           "games": 10
         },
         {
-          "name": "Brentford",
-          "pos": 7,
-          "expected": 4,
+          "name": "Coventry",
+          "pos": 17,
+          "expected": 7,
           "surprises": 2,
-          "drawsWeaker": 2,
-          "predictability": -1.1,
-          "volatility": 5.2,
+          "drawsWeaker": 0,
+          "predictability": 2.9,
+          "volatility": 4.9,
           "games": 10
         },
         {
-          "name": "Liverpool",
-          "pos": 5,
+          "name": "Brentford",
+          "pos": 6,
           "expected": 5,
           "surprises": 2,
-          "drawsWeaker": 3,
-          "predictability": 0.4,
-          "volatility": 5.1,
+          "drawsWeaker": 1,
+          "predictability": 0.3,
+          "volatility": 4.8,
           "games": 10
         },
         {
           "name": "Hull",
-          "pos": 10,
+          "pos": 11,
           "expected": 5,
           "surprises": 2,
           "drawsWeaker": 2,
           "predictability": 0.2,
           "volatility": 4.5,
-          "games": 10
-        },
-        {
-          "name": "Sunderland",
-          "pos": 15,
-          "expected": 3,
-          "surprises": 3,
-          "drawsWeaker": 1,
-          "predictability": -0.5,
-          "volatility": 4.4,
           "games": 10
         },
         {
@@ -9777,7 +9736,7 @@
         },
         {
           "name": "Tottenham",
-          "pos": 11,
+          "pos": 12,
           "expected": 5,
           "surprises": 2,
           "drawsWeaker": 1,
@@ -9786,33 +9745,23 @@
           "games": 10
         },
         {
+          "name": "Liverpool",
+          "pos": 4,
+          "expected": 6,
+          "surprises": 1,
+          "drawsWeaker": 3,
+          "predictability": 1.7,
+          "volatility": 3.4,
+          "games": 10
+        },
+        {
           "name": "Arsenal",
           "pos": 1,
           "expected": 5,
           "surprises": 0,
           "drawsWeaker": 5,
-          "predictability": 0.4,
-          "volatility": 2.8,
-          "games": 10
-        },
-        {
-          "name": "Fulham",
-          "pos": 18,
-          "expected": 4,
-          "surprises": 1,
-          "drawsWeaker": 0,
-          "predictability": 2.7,
-          "volatility": 1.4,
-          "games": 10
-        },
-        {
-          "name": "Ipswich",
-          "pos": 20,
-          "expected": 5,
-          "surprises": 1,
-          "drawsWeaker": 1,
-          "predictability": 3.8,
-          "volatility": 1.3,
+          "predictability": 0.7,
+          "volatility": 2.7,
           "games": 10
         },
         {
@@ -9821,8 +9770,28 @@
           "expected": 6,
           "surprises": 1,
           "drawsWeaker": 0,
-          "predictability": 4.5,
+          "predictability": 4.7,
           "volatility": 1.2,
+          "games": 10
+        },
+        {
+          "name": "Ipswich",
+          "pos": 20,
+          "expected": 6,
+          "surprises": 1,
+          "drawsWeaker": 0,
+          "predictability": 5,
+          "volatility": 1,
+          "games": 10
+        },
+        {
+          "name": "Fulham",
+          "pos": 18,
+          "expected": 5,
+          "surprises": 0,
+          "drawsWeaker": 0,
+          "predictability": 4,
+          "volatility": 0.9,
           "games": 10
         }
       ]
