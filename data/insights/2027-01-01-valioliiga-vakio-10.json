@@ -1,9 +1,9 @@
 {
   "couponId": "2027-01-01-valioliiga-vakio-10",
-  "fetchedAt": "2026-12-31T12:12:47.198Z",
+  "fetchedAt": "2026-12-31T20:13:09.685Z",
   "updated": {
-    "tables": "2026-12-31T12:12:47.198Z",
-    "absences": "2026-12-31T12:12:47.198Z"
+    "tables": "2026-12-31T20:13:09.685Z",
+    "absences": "2026-12-31T20:13:09.685Z"
   },
   "sources": [
     {
@@ -3115,7 +3115,7 @@
           "kind": "doubtful",
           "reason": "Knee injury - 50% chance of playing",
           "since": "2026-12-10",
-          "returns": "Late December 2026",
+          "returns": "Doubtful",
           "chance": 50,
           "importance": 8,
           "key": [],
@@ -3136,31 +3136,38 @@
           ],
           "ret": {
             "Transfermarkt": "2027-01-02",
-            "FotMob": "Late December 2026"
+            "FotMob": "Doubtful"
           },
           "injury": "Inflammation in the knee",
           "firstSeen": null
         },
         {
-          "player": "Barcola",
+          "player": "Bradley Barcola",
           "full": "Bradley Barcola",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
+          "position": "vasen laitahyökkääjä",
+          "pos": "VH",
           "kind": "doubtful",
           "reason": "Leg injury - 75% chance of playing",
           "since": "2026-12-30",
           "returns": "Unknown return date",
           "chance": 75,
           "importance": 6,
-          "key": [],
+          "key": [
+            "joukkueen syöttökuninkaita"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
             }
           ],
           "ret": {
+            "FotMob": "Mid January 2027",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -3198,14 +3205,14 @@
           "firstSeen": null
         },
         {
-          "player": "Munoz",
+          "player": "Víctor Muñoz",
           "full": "Victor Munoz",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
+          "position": "vasen laitahyökkääjä",
+          "pos": "VH",
           "kind": "doubtful",
           "reason": "Illness - 75% chance of playing",
           "since": "2026-12-30",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 5,
           "key": [],
@@ -3214,9 +3221,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8650/overview/liverpool"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
@@ -3243,7 +3257,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
+            "FotMob": "Doubtful",
             "FPL": "Unknown return date"
           },
           "injury": null,
@@ -4302,11 +4316,11 @@
           "full": "Quinten Timber",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
-          "kind": "injury",
-          "reason": "Ankle injury - Expected back 2 Jan",
+          "kind": "doubtful",
+          "reason": "Ankle injury - 50% chance of playing",
           "since": "2026-12-18",
-          "returns": "Expected back 2 Jan",
-          "chance": 0,
+          "returns": "Early January 2027",
+          "chance": 50,
           "importance": 4,
           "key": [],
           "source": "FPL",
@@ -4321,8 +4335,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Early January 2027",
-            "FPL": "Expected back 2 Jan"
+            "FotMob": "Early January 2027"
           },
           "injury": null,
           "firstSeen": null
@@ -4368,11 +4381,11 @@
           "full": "Ben Chilwell",
           "position": "vasen puolustaja",
           "pos": "VP",
-          "kind": "doubtful",
-          "reason": "Calf injury - 50% chance of playing",
+          "kind": "injury",
+          "reason": "Calf injury - Expected back 24 Jan",
           "since": "2026-12-20",
-          "returns": "Late December 2026",
-          "chance": 50,
+          "returns": "Expected back 24 Jan",
+          "chance": 0,
           "importance": 2,
           "key": [],
           "source": "FPL",
@@ -4391,7 +4404,8 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026"
+            "FotMob": "Late December 2026",
+            "FPL": "Expected back 24 Jan"
           },
           "injury": "Calf injury",
           "firstSeen": null
@@ -5504,11 +5518,11 @@
           "full": "Lewie Coyle",
           "position": "oikea puolustaja",
           "pos": "OP",
-          "kind": "injury",
-          "reason": "Concussion - Expected back 2 Jan",
+          "kind": "doubtful",
+          "reason": "Concussion - 75% chance of playing",
           "since": "2026-12-23",
-          "returns": "Expected back 2 Jan",
-          "chance": 0,
+          "returns": "Late December 2026",
+          "chance": 75,
           "importance": 6,
           "key": [],
           "source": "FPL",
@@ -5523,8 +5537,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Late December 2026",
-            "FPL": "Expected back 2 Jan"
+            "FotMob": "Late December 2026"
           },
           "injury": null,
           "firstSeen": null
@@ -6369,15 +6382,46 @@
           "firstSeen": null
         },
         {
-          "player": "Ndoye",
+          "player": "Dan Ndoye",
           "full": "Dan Ndoye",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "doubtful",
           "reason": "Thigh injury - 25% chance of playing",
           "since": "2026-12-30",
-          "returns": null,
+          "returns": "Late January 2027",
           "chance": 25,
+          "importance": 6,
+          "key": [
+            "joukkueen maalikuninkaita"
+          ],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
+            }
+          ],
+          "ret": {
+            "FotMob": "Late January 2027"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-31T12:12:47.198Z"
+        },
+        {
+          "player": "Milenković",
+          "full": "Nikola Milenković",
+          "position": "puolustaja",
+          "pos": "P",
+          "kind": "doubtful",
+          "reason": "Ankle injury - 75% chance of playing",
+          "since": "2026-12-31",
+          "returns": null,
+          "chance": 75,
           "importance": 6,
           "key": [],
           "source": "FPL",
@@ -6388,17 +6432,17 @@
             }
           ],
           "ret": {},
-          "firstSeen": "2026-12-31T12:12:47.198Z"
+          "firstSeen": "2026-12-31T20:13:09.685Z"
         },
         {
-          "player": "Diomande",
+          "player": "Ousmane Diomande",
           "full": "Ousmane Diomande",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "keskipuolustaja",
+          "pos": "KP",
           "kind": "doubtful",
           "reason": "Illness - 75% chance of playing",
           "since": "2026-12-30",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 5,
           "key": [],
@@ -6407,9 +6451,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/10203/overview/nottingham-forest"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
@@ -7266,25 +7317,34 @@
       },
       "homeAbsences": [
         {
-          "player": "Hill",
+          "player": "James Hill",
           "full": "James Hill",
-          "position": "puolustaja",
-          "pos": "P",
+          "position": "keskipuolustaja",
+          "pos": "KP",
           "kind": "doubtful",
           "reason": "Head injury - 75% chance of playing",
           "since": "2026-12-30",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 10,
-          "key": [],
+          "key": [
+            "joukkueen syöttökuninkaita"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8678/overview/afc-bournemouth"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
@@ -7310,6 +7370,30 @@
             "FPL": "Suspended until 5 Jan"
           },
           "firstSeen": "2026-12-31T12:12:47.198Z"
+        },
+        {
+          "player": "Gannon-Doak",
+          "full": "Ben Gannon-Doak",
+          "position": "keskikenttäpelaaja",
+          "pos": "KK",
+          "kind": "injury",
+          "reason": "Concussion - Expected back 5 Jan",
+          "since": "2026-12-31",
+          "returns": "Expected back 5 Jan",
+          "chance": 0,
+          "importance": 1,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            }
+          ],
+          "ret": {
+            "FPL": "Expected back 5 Jan"
+          },
+          "firstSeen": "2026-12-31T20:13:09.685Z"
         },
         {
           "player": "Juanlu Sánchez",
@@ -8214,6 +8298,35 @@
       },
       "homeAbsences": [
         {
+          "player": "Danny Welbeck",
+          "full": "Danny Welbeck",
+          "position": "hyökkääjä",
+          "pos": "K",
+          "kind": "doubtful",
+          "reason": "Unspecified injury - 75% chance of playing",
+          "since": "2026-12-30",
+          "returns": "Doubtful",
+          "chance": 75,
+          "importance": 3,
+          "key": [],
+          "source": "FPL",
+          "sources": [
+            {
+              "name": "FPL",
+              "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8455/overview/chelsea"
+            }
+          ],
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
+          "firstSeen": "2026-12-31T12:12:47.198Z"
+        },
+        {
           "player": "Jorrel Hato",
           "full": "Jorrel Hato",
           "position": "vasen puolustaja",
@@ -8246,28 +8359,6 @@
           },
           "injury": "Back problems",
           "firstSeen": null
-        },
-        {
-          "player": "Welbeck",
-          "full": "Danny Welbeck",
-          "position": "hyökkääjä",
-          "pos": "H",
-          "kind": "doubtful",
-          "reason": "Unspecified injury - 75% chance of playing",
-          "since": "2026-12-30",
-          "returns": null,
-          "chance": 75,
-          "importance": 3,
-          "key": [],
-          "source": "FPL",
-          "sources": [
-            {
-              "name": "FPL",
-              "url": "https://fantasy.premierleague.com/statistics"
-            }
-          ],
-          "ret": {},
-          "firstSeen": "2026-12-31T12:12:47.198Z"
         },
         {
           "player": "Emanuel Emegha",
@@ -9128,47 +9219,65 @@
       ],
       "awayAbsences": [
         {
-          "player": "Tonali",
+          "player": "Sandro Tonali",
           "full": "Sandro Tonali",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
           "kind": "doubtful",
           "reason": "Illness - 75% chance of playing",
           "since": "2026-12-29",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 8,
-          "key": [],
+          "key": [
+            "joukkueen parhaita arvosanalla"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": null
         },
         {
-          "player": "Kudus",
+          "player": "Mohammed Kudus",
           "full": "Mohammed Kudus",
-          "position": "keskikenttäpelaaja",
-          "pos": "KK",
+          "position": "oikea laitahyökkääjä",
+          "pos": "OH",
           "kind": "doubtful",
           "reason": "Knee injury - 75% chance of playing",
           "since": "2026-12-29",
-          "returns": null,
+          "returns": "Doubtful",
           "chance": 75,
           "importance": 7,
-          "key": [],
+          "key": [
+            "joukkueen syöttökuninkaita"
+          ],
           "source": "FPL",
           "sources": [
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "FotMob",
+              "url": "https://www.fotmob.com/teams/8586/overview/tottenham-hotspur"
             }
           ],
-          "ret": {},
+          "ret": {
+            "FotMob": "Doubtful"
+          },
+          "injury": null,
           "firstSeen": null
         },
         {
