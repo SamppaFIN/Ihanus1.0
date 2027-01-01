@@ -1,21 +1,11 @@
 {
   "couponId": "2027-01-01-futisvakio-9",
-  "fetchedAt": "2026-12-31T20:11:23.881Z",
+  "fetchedAt": "2027-01-01T01:38:22.521Z",
   "updated": {
     "tables": "2026-12-31T20:11:23.881Z",
-    "absences": "2026-12-31T20:11:23.881Z"
+    "absences": "2027-01-01T01:38:22.521Z"
   },
   "sources": [
-    {
-      "label": "BetExplorer — Valioliiga (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/premier-league/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — Championship (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/championship/results/",
-      "part": "tables"
-    },
     {
       "label": "Fantasy Premier League (poissaolot, pelatut minuutit)",
       "url": "https://fantasy.premierleague.com/statistics",
@@ -43,10 +33,19 @@
     }
   ],
   "notes": [
+    "Valioliiga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+    "Valioliiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 20:11 UTC)",
+    "Championship: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+    "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 20:11 UTC)",
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [],
+    "tables": [
+      "Valioliiga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+      "Valioliiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 20:11 UTC)",
+      "Championship: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+      "Championship: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 20:11 UTC)"
+    ],
     "absences": [
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
     ]

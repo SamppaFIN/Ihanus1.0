@@ -1,16 +1,11 @@
 {
   "couponId": "2027-01-01-valioliiga-vakio-10",
-  "fetchedAt": "2026-12-31T20:13:09.685Z",
+  "fetchedAt": "2027-01-01T01:40:01.118Z",
   "updated": {
     "tables": "2026-12-31T20:13:09.685Z",
-    "absences": "2026-12-31T20:13:09.685Z"
+    "absences": "2027-01-01T01:40:01.118Z"
   },
   "sources": [
-    {
-      "label": "BetExplorer — Valioliiga (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/premier-league/results/",
-      "part": "tables"
-    },
     {
       "label": "Fantasy Premier League (poissaolot, pelatut minuutit)",
       "url": "https://fantasy.premierleague.com/statistics",
@@ -28,10 +23,15 @@
     }
   ],
   "notes": [
+    "Valioliiga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+    "Valioliiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 20:13 UTC)",
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [],
+    "tables": [
+      "Valioliiga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+      "Valioliiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 20:13 UTC)"
+    ],
     "absences": [
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
     ]
@@ -3499,18 +3499,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/josh-eccles/profil/spieler/618903"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-01-01",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Ankle surgery",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -8433,8 +8428,8 @@
         {
           "player": "Reece James",
           "full": "Reece James",
-          "position": "oikea puolustaja",
-          "pos": "OP",
+          "position": "puolustaja",
+          "pos": "P",
           "kind": "injury",
           "reason": "Knee injury - Unknown return date",
           "since": "2026-10-10",
@@ -8451,18 +8446,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8455/overview/chelsea"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/reece-james/profil/spieler/472423"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-01-01",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Knee surgery",
+          "injury": null,
           "firstSeen": null
         },
         {

@@ -1,31 +1,11 @@
 {
   "couponId": "2027-01-02-lauantaivakio-1",
-  "fetchedAt": "2026-12-31T20:14:55.822Z",
+  "fetchedAt": "2027-01-01T01:41:10.831Z",
   "updated": {
     "tables": "2026-12-31T12:13:29.257Z",
-    "absences": "2026-12-31T20:14:55.822Z"
+    "absences": "2027-01-01T01:41:10.831Z"
   },
   "sources": [
-    {
-      "label": "BetExplorer — Valioliiga (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/premier-league/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — League One (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/league-one/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — League Two (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/england/league-two/results/",
-      "part": "tables"
-    },
-    {
-      "label": "BetExplorer — spain/laliga (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/football/spain/laliga/results/",
-      "part": "tables"
-    },
     {
       "label": "Fantasy Premier League (poissaolot, pelatut minuutit)",
       "url": "https://fantasy.premierleague.com/statistics",
@@ -63,11 +43,28 @@
     }
   ],
   "notes": [
+    "Valioliiga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+    "Valioliiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 12:13 UTC)",
+    "League One: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/league-one/)",
+    "League One: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 12:13 UTC)",
+    "League Two: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+    "League Two: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 12:13 UTC)",
+    "spain/laliga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+    "spain/laliga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 12:13 UTC)",
     "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
     "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
   ],
   "notesBy": {
-    "tables": [],
+    "tables": [
+      "Valioliiga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+      "Valioliiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 12:13 UTC)",
+      "League One: sarjataulukko/tulokset puuttuvat (HTTP 429 https://www.betexplorer.com/football/england/league-one/)",
+      "League One: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 12:13 UTC)",
+      "League Two: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+      "League Two: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 12:13 UTC)",
+      "spain/laliga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+      "spain/laliga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 12:13 UTC)"
+    ],
     "absences": [
       "spain/laliga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)",
       "Poissaolot yhdistetään useasta lähteestä (Valioliiga: FPL, FotMob ja Transfermarkt; muut sarjat: FotMob ja Transfermarkt), koska yksikään lähde ei listaa kaikkia. \"Tiedon lisäyspäivä\" on lähteen ilmoittama päivä, ei välttämättä vamman todellinen alkupäivä. \"Uusi\" = ilmestyi listalle viimeisen 36 tunnin aikana oman seurantamme mukaan. Tärkeys 1–10 on laskettu pelatuista minuuteista vain Valioliigalle; muille sarjoille lähde ei anna peliaikaa."
@@ -1706,18 +1703,13 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/8669/overview/coventry-city"
-            },
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/josh-eccles/profil/spieler/618903"
             }
           ],
           "ret": {
-            "Transfermarkt": "2027-01-01",
             "FotMob": "Late December 2026",
             "FPL": "Unknown return date"
           },
-          "injury": "Ankle surgery",
+          "injury": null,
           "firstSeen": null
         },
         {
@@ -8490,33 +8482,7 @@
         }
       },
       "homeAbsences": [],
-      "awayAbsences": [
-        {
-          "player": "Ed Turns",
-          "full": "Ed Turns",
-          "position": "keskipuolustaja",
-          "pos": "KP",
-          "kind": "injury",
-          "reason": "Hip injury",
-          "since": null,
-          "returns": "2027-01-01",
-          "chance": null,
-          "importance": null,
-          "key": [],
-          "source": "Transfermarkt",
-          "sources": [
-            {
-              "name": "Transfermarkt",
-              "url": "https://www.transfermarkt.com/ed-turns/profil/spieler/580809"
-            }
-          ],
-          "injury": "Hip injury",
-          "ret": {
-            "Transfermarkt": "2027-01-01"
-          },
-          "firstSeen": null
-        }
-      ]
+      "awayAbsences": []
     },
     {
       "n": 11,
