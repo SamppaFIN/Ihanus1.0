@@ -1,22 +1,21 @@
 {
   "couponId": "2027-01-02-liiga-vakio-11",
-  "fetchedAt": "2026-12-31T20:13:56.011Z",
+  "fetchedAt": "2027-01-01T12:44:46.111Z",
   "updated": {
     "tables": "2026-12-31T20:13:56.011Z",
     "absences": null
   },
-  "sources": [
-    {
-      "label": "BetExplorer — Liiga (taulukot, tulokset)",
-      "url": "https://www.betexplorer.com/hockey/finland/liiga/results/",
-      "part": "tables"
-    }
-  ],
+  "sources": [],
   "notes": [
+    "Liiga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+    "Liiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 20:13 UTC)",
     "Liiga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)"
   ],
   "notesBy": {
-    "tables": [],
+    "tables": [
+      "Liiga: sarjataulukko/tulokset puuttuvat (tyhjä taulukko tai tulosluettelo)",
+      "Liiga: taulukoiden päivitys epäonnistui, näytetään edellinen haku (2026-12-31 20:13 UTC)"
+    ],
     "absences": [
       "Liiga: poissaolojen lähdettä ei ole (vammat ja pelikiellot eivät ole saatavilla ilman maksullista rajapintaa tai selainta)"
     ]
