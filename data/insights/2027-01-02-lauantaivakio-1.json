@@ -1,9 +1,9 @@
 {
   "couponId": "2027-01-02-lauantaivakio-1",
-  "fetchedAt": "2027-01-02T01:57:06.995Z",
+  "fetchedAt": "2027-01-02T11:22:18.888Z",
   "updated": {
     "tables": "2026-12-31T12:13:29.257Z",
-    "absences": "2027-01-02T01:57:06.995Z"
+    "absences": "2027-01-02T11:22:18.888Z"
   },
   "sources": [
     {
@@ -515,7 +515,7 @@
           "kind": "doubtful",
           "reason": "Knee injury - 25% chance of playing",
           "since": "2026-12-10",
-          "returns": "Doubtful",
+          "returns": "Mid January 2027",
           "chance": 25,
           "importance": 8,
           "key": [],
@@ -531,7 +531,7 @@
             }
           ],
           "ret": {
-            "FotMob": "Doubtful"
+            "FotMob": "Mid January 2027"
           },
           "injury": null,
           "firstSeen": null
@@ -1301,12 +1301,17 @@
             {
               "name": "FotMob",
               "url": "https://www.fotmob.com/teams/9826/overview/crystal-palace"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/quinten-timber/profil/spieler/420213"
             }
           ],
           "ret": {
+            "Transfermarkt": "2027-01-03",
             "FotMob": "Early January 2027"
           },
-          "injury": null,
+          "injury": "Ankle injury",
           "firstSeen": null
         },
         {
@@ -1843,7 +1848,7 @@
           "firstSeen": null
         },
         {
-          "player": "Diarra",
+          "player": "Habib Diarra",
           "full": "Habib Diarra",
           "position": "keskikenttäpelaaja",
           "pos": "KK",
@@ -1859,11 +1864,16 @@
             {
               "name": "FPL",
               "url": "https://fantasy.premierleague.com/statistics"
+            },
+            {
+              "name": "Transfermarkt",
+              "url": "https://www.transfermarkt.com/habib-diarra/profil/spieler/876631"
             }
           ],
           "ret": {
             "FPL": "Unknown return date"
           },
+          "injury": "Knock",
           "firstSeen": "2026-12-30T19:29:49.792Z"
         },
         {
